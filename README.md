@@ -47,5 +47,6 @@ This video identifies the problem, shows the project’s hardware and intended u
 
 At the end of the class, a short awards ceremony is held to honor those who, in the course staff's opinions, have managed to deliver exemplary projects during the semester. Our project won Honorable Mention. 
 
-[Picture at Award Ceremony with Prof. Arne Fliflet (Instructor), XP, Tim Jiang (TA), and Sahil Jain](docs/Award-Ceremony.png)
-[Honorable Mention Certificate](docs\Honorable_Mention_Award.pdf)
+[Picture at Award Ceremony with Prof. Arne Fliflet (Instructor), XP, Tim Jiang (TA), and Sahil Jain](docs/images/Award-Ceremony.png)
+
+[Honorable Mention Certificate](docs/Honorable_Mention_Award.pdf)
