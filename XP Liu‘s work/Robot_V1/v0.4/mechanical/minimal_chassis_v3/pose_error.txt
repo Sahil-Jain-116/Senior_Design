@@ -1,3 +1,0 @@
-Traceback (most recent call last):
-  File "pose.py", line 16, in <module>
-StopIteration

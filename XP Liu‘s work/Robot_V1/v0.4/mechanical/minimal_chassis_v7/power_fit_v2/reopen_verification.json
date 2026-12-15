@@ -1,6 +1,0 @@
-{
-  "native_reopened": true,
-  "feature_errors": [],
-  "nominal_hardware_interferences": [],
-  "scope": "Footprint and metal plate only. Actual battery assembly and converter electronics, clip spring behavior and printed fit require physical test."
-}

@@ -1,8 +1,0 @@
-__pycache__/
-.venv/
-session-backups/
-
-*.png
-evaluation.json
-__pycache__/
-*.pyc

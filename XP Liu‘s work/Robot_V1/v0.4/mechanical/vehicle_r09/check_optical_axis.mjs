@@ -1,5 +1,0 @@
-import{createRequire}from'node:module';import{pathToFileURL}from'node:url';import fs from'node:fs';
-globalThis.robotManifold=await(await import(pathToFileURL(process.env.MANIFOLD_MODULE))).default();globalThis.robotManifold.setup();process.env.JSCAD_MODELING=new URL('./manifold_adapter.js',import.meta.url).pathname.replace(/^\/([A-Z]:)/,'$1');
-const req=createRequire(import.meta.url),M=globalThis.robotManifold.Manifold,p=req('./robot_shell').build().parts;const probe=M.cylinder(55,.25,.25,16,true).rotate([90,0,0]).translate([30,-138.5,92.145]);
-const hits=p.filter(x=>!['reference','clearance','coupon'].includes(x.group)&&(x.tagId===undefined||x.tagId<6)).map(x=>({part:x.name,overlap_mm3:x.shape.intersect(probe).volume()})).filter(x=>x.overlap_mm3>.001);
-fs.writeFileSync('optical_axis_check.json',JSON.stringify({nominal_phone_axis_only:true,full_field_of_view_qualified:false,probe_diameter_mm:.5,forward_segment_y_mm:[-166,-111],hits},null,2));console.log(hits);if(hits.length)process.exitCode=1;

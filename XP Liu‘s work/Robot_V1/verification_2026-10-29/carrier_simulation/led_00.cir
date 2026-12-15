@@ -1,5 +1,0 @@
-led_00
-Vs src 0 3.2
-Rled src led 2178.0
-Vforward led 0 1.6
-.end

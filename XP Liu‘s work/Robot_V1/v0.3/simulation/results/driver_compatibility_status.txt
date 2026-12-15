@@ -1,1 +1,0 @@
-NOT VALIDATED: with XSPICE libraries loaded, the TI model probe did not complete within the 30-second execution budget. No valid transient result is claimed.

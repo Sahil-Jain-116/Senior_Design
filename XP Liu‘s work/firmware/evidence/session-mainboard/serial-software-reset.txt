@@ -1,3 +1,0 @@
-[  0.03s] COM8 opened
-[  2.16s] HOST sent information command
-[  8.28s] HOST sent software reset command

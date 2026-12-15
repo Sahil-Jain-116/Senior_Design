@@ -1,1 +1,0 @@
-HOLD FULL CHASSIS PRINT. Native M07 and STL exports updated to V4 1.6 mm sensor slots. Existing M07_01_BASE_A2L.3mf and gcode.3mf are stale 2.8 mm slot files; regenerate and reslice before use. Full chassis not submitted. Two V4 sensor coupons prepared separately in ../sensor_fit_v4.

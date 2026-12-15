@@ -1,5 +1,0 @@
-Traceback (most recent call last):
-  File "C:/Users/xpliu/ECE445/ECE445/Robot_V1/v0.4/mechanical/vehicle_r08/fusion_build.py", line 184, in run
-    DESIGN.unitsManager.defaultLengthUnits='mm'
-    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AttributeError: property '_get_defaultLengthUnits' of 'FusionUnitsManager' object has no setter

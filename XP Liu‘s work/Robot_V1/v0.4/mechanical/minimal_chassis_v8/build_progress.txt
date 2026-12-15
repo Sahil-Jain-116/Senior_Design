@@ -1,7 +1,0 @@
-Removed phone supports and old base in independent M08 copy
-Final centered PCB supports and UWB sockets built
-Final caster, sensors, power locators and Tag reliefs built
-Built two side snap clips on right
-Built two side snap clips on left
-Four compact PCB post-top hooks built; no separate spring arms or release tabs
-Phone-free base and four 1.5 mm PCB hooks built

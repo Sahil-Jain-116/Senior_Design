@@ -1,1 +1,0 @@
-SENSOR FIT V4: ToF and ESP32-CAM coupons only. Exact Boolean crops of revised native M07 chassis. Both PCB-thickness slots are 1.6 mm for nominal 1.5 mm boards. Lateral widths unchanged. PLA, 0.20 mm layers, 4 walls, 25% infill, no support or brim. Physical fit pending. See slicing_status.json for actual printer submission.

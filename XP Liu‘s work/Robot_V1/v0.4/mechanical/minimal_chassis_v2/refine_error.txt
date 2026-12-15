@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "refine.py", line 12, in <module>
-  File "C:\Users/xpliu/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 117572, in _set_participantBodies
-    return _fusion.ExtrudeFeature__set_participantBodies(self, value)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-RuntimeError: 2 : InternalValidationError : lastError.code() == adsk::core::Ok

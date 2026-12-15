@@ -1,6 +1,0 @@
-Traceback (most recent call last):
-  File "final_base.py", line 22, in <module>
-  File "C:\Users/xpliu/appdata/local/autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 16466, in _set_name
-    return _fusion.BaseComponent__set_name(self, value)
-           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
-RuntimeError: 3 : root component name cannot be changed

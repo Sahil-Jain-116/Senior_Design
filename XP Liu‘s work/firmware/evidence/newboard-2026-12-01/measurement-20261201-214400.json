@@ -1,6 +1,0 @@
-{
-  "mode": 0,
-  "host_timeout_check": false,
-  "stopped": false,
-  "error": "TimeoutError('Missing {\"firmware\"')"
-}

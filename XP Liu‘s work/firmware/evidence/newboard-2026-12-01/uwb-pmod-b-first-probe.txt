@@ -1,4 +1,0 @@
-COM3 115200 8N1
-AT? => OK
-AT+GETVER? => AT+GETVER=software:v01_01_006,hardware:v01_03_000
-AT+GETCFG? => AT+GETCFG=7,1,1,1

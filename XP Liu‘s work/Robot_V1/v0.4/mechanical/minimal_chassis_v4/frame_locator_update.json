@@ -1,7 +1,0 @@
-{
-  "front_locators": 2,
-  "rear_locators": 0,
-  "bearing_ears": 4,
-  "retention_ties": 4,
-  "reason": "Two widely spaced front locators constrain XY/yaw. Rear ears and ties support and retain without changing the locked Tag bottom bearing surface."
-}

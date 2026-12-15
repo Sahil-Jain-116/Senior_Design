@@ -1,6 +1,0 @@
-{
-  "accepted": false,
-  "reason": "The candidate collided during the pre-existing recorded operator replay. Synthetic holdout success is insufficient. Defaults and deployment remain unchanged.",
-  "evidence": "recorded-replay.json",
-  "superseded_by": "../refined-20261102/result.json"
-}

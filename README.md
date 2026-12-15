@@ -1,36 +1,38 @@
-# Leader–Follower Robot Testbed
+# Leader–Follower Robots
 
-**University of Illinois Urbana-Champaign · ECE 445 Senior Design · Fall 2026 · Team 55**  
-Xiuping Liu · Sahil Jain · Yuxiang Xing
+**University of Illinois Urbana-Champaign · ECE 445 Senior Design · Fall 2026 · Team 55**
 
-Two differential-drive robots take turns leading and following. The follower uses AprilTags to find the leader, ultra-wideband (UWB) radio to estimate their separation, and wheel encoders to keep tracking when tags leave the camera’s field of view. The final approach targets a **100 mm bumper gap**. In the documented 250 mm approach trial, the robot stopped at **178 mm on the left and 187 mm on the right**. The revised controller still needs a repeat with physical gap measurements.
+Two differential-drive robots take turns following each other. A front camera tracks AprilTags on the leader. When a tag leaves view, the follower uses wheel travel and four ultra-wideband (UWB) radio links to estimate the leader’s position. Two front time-of-flight sensors measure clearance during the final approach.
 
-| Assembled robot | Electronics inside the chassis |
+| Assembled vehicle | Controller installed between the drive wheels |
 | :---: | :---: |
-| ![White robot with front sensor openings and a side AprilTag](docs/images/assembled-robot.webp) | ![Populated controller PCB installed between the drive wheels](docs/images/controller-board.webp) |
-| Front camera, dual time-of-flight sensors and chassis-mounted tags | Four-layer ESP32-S3 controller with dual DRV8874 motor drivers |
+| ![Assembled robot with a front sensor opening and a side AprilTag](docs/images/assembled-robot.webp) | ![Populated four-layer controller PCB in the chassis](docs/images/controller-board.webp) |
 
-[Faculty handout (PDF)](https://github.com/UILPX/ECE445/blob/UILPX/integrated_robot/ECE445_Team55_Faculty_Handout.pdf) · [System design and test results](docs/system-and-validation.md) · [Run the demo](docs/demo.md)
+## Electrical design and bring-up
 
-## Explore the project
+**Xiuping Liu** designed the four-layer controller PCB and carried out the sensor selection, integration and testing. GPS coverage indoors and under obstructions was a concern, and lidar cost ruled it out for this build. The implemented system combines UART-connected UWB radios, a forward camera, wheel encoders and short-range ToF sensors.
 
-| To review | Start here |
+| Design files | What to look for |
 | --- | --- |
-| Proposal and design review | [Request for approval](ECE_445_RFA_Heterogeneous_Multi_Robot_Testbed.docx) · [October design review (PDF)](design-review/ECE445_Design_Document_2026-10-02.pdf). The proposal describes a three-robot platform. The field build documented here uses two. |
-| Electrical design | [v0.4 KiCad project](https://github.com/UILPX/ECE445/blob/UILPX/Robot_V1/v0.4/Robot_V1.kicad_pro) · [Schematic (PDF)](https://github.com/UILPX/ECE445/blob/UILPX/Robot_V1/v0.4/review/Schematic.pdf) · [PCB layers (PDF)](https://github.com/UILPX/ECE445/blob/UILPX/Robot_V1/v0.4/review/PCB_Layers.pdf) · [PCB wiring and bench guide (中文)](XP%20Liu%E2%80%98s%20work/Robot_V1/v0.4/PCB_GUIDE_zh.md) |
-| Mechanical design | [M13 chassis, STEP assembly and print files](https://github.com/UILPX/ECE445/tree/UILPX/Robot_V1/v0.4/mechanical/minimal_chassis_v13) |
-| Firmware and controls | [Motor board](https://github.com/UILPX/ECE445/blob/UILPX/integrated_robot/esp32bot/esp32bot.ino) · [Camera](https://github.com/UILPX/ECE445/blob/UILPX/integrated_robot/esp32cam/esp32cam.ino) · [Host control station](https://github.com/UILPX/ECE445/blob/UILPX/integrated_robot/README.md) · [Simulator](https://github.com/UILPX/ECE445/blob/UILPX/simulator/README.md) |
-| Physical testing | [Motor-driver diagnosis](docs/system-and-validation.md#motor-driver-bring-up) · [Sensor calibration and drive trials](docs/system-and-validation.md#test-results) |
-| Demo and setup | [Setup and offline test instructions](docs/demo.md) · [December 3 field handoff](https://github.com/UILPX/ECE445/blob/UILPX/integrated_robot/DEMO_HANDOFF.md) |
+| [Schematic](hardware/drawings/Schematic.pdf) · [PCB layers](hardware/drawings/PCB_Layers.pdf) · [Editable KiCad project](hardware/pcb/Robot_V1.kicad_pro) | ESP32-S3, two DRV8874 motor channels, encoder inputs, sensor interfaces and test connections |
+| [Bill of materials](hardware/pcb/BOM.csv) · [GPIO assignments](hardware/pcb/GPIO.csv) | Component references, package choices and signal mapping |
+| [M13 chassis assembly (STEP)](hardware/chassis/M13_assembly.step) · [Printable parts](hardware/chassis) | Motor, PCB and UWB mounting geometry |
+| [Mainboard firmware](firmware/esp32bot) · [Camera firmware](firmware/esp32cam) · [UWB processing](controls/convoy_uwb.py) | UART range parsing, encoder feedback, camera streaming and cross-car range fitting |
 
-`main` is the course archive and project overview. The working field software lives on [the UILPX branch](https://github.com/UILPX/ECE445/tree/UILPX). The [October v0.3 design baseline](Robot_V1/v0.3/) and [earlier repository guide](https://github.com/UILPX/ECE445/blob/27ee60d033cef88f00cfe7457011b64691ccfd92/README.md) are available for design history.
+**Tracing a dead motor output.** Both motors ran on J9, and neither ran on J10. Swapping the motor plugs localized the fault to one board channel. Continuity from driver U3 to J10 was good, and the unplugged connector measured 25 MΩ across its terminals. The working driver’s charge pump measured +5 V across C6. The failed channel measured −0.11 V across C11. Replacing U3 restored +5 V and the motor ran in both directions during unloaded pulse tests.
 
-## Team and project records
+![Motor controller, gearmotor and test leads during bench testing](docs/images/motor-bench.webp)
 
-| Team member | Work documented in this repository |
+## What the robots achieved
+
+| Test | Measurement |
 | --- | --- |
-| Xiuping Liu | [Hardware and integration collection](XP%20Liu%E2%80%98s%20work/README.md): controller PCB, sensor interfaces, chassis, bench validation and two-car integration. |
-| Sahil Jain | [Lab notebook](Lab%20Notebooks/sahil/LabNotebook.md): Wi-Fi joystick control, encoder experiments, AprilTag distance and bearing tests. |
-| Yuxiang Xing | [Controller and camera work](Lab%20Notebooks/yuxiang): host-side control, robot Wi-Fi sketches and AprilTag steering experiments. |
+| [Wheel travel against a laser reference](measurements/encoder-travel.json) | On a 500 mm reverse move, the laser measured 500 mm. The encoders reported 502.35 mm and 502.62 mm. |
+| [UWB calibration](measurements/uwb-lane-calibration.json) | Four links were fitted at five stationary positions on one straight lane. At a sixth position, the bumper-gap estimate was 538.15 mm against a 515.94 mm reference, about 22 mm high. Accuracy at other orientations remains unmeasured by this test. |
+| [Final approach](measurements/bumper-gap.json) | From an initial 250 mm gap, the follower stopped at 178 mm on the left and 187 mm on the right. The 100 mm target still needs a measured repeat with the revised controller. |
 
-For the Wi-Fi experiments under `Lab Notebooks/`, copy the adjacent `lab_wifi.example.h` to `lab_wifi.h` and enter the SSID and password for your own test network. The integrated robot uses the `wifi_credentials.h` template in its setup guide.
+## Team
+
+Xiuping Liu built the PCB and sensor subsystem, integrated them into the chassis and debugged the motor outputs. Sahil Jain worked on Wi-Fi joystick control, encoder experiments and AprilTag distance and bearing tests. Yuxiang Xing worked on host-side control, camera integration and AprilTag steering experiments.
+
+[Board setup and offline checks](docs/setup.md)

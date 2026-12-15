@@ -1,8 +1,0 @@
-battery_1.01_0.99
-* Extracted passives; all active models are explicit approximations.
-Vbat BAT_SW 0 PULSE(0 8.4 1m 1u 1u 100m 200m)
-R22 BAT_SW VBAT_SENSE 101000
-R23 VBAT_SENSE 0 32670
-C22 VBAT_SENSE 0 1e-07
-.tran 20u 30m 0 20u
-.end

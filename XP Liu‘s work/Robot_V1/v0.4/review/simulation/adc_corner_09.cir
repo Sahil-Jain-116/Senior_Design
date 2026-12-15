@@ -1,8 +1,0 @@
-adc_corner_09
-Vbat bat 0 8.4
-R22 bat mid 101000.0
-R65 mid raw 99000.0
-R23 raw 0 99000.0
-Rtmux raw adc 2
-R47 adc 0 101000.0
-.end

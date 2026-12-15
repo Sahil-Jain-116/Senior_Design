@@ -1,9 +1,0 @@
-interface,main_on,peripheral_on,status,basis
-UWB,False,False,NO_POWER,JP4 isolates power only; native UART connections remain direct
-Camera,False,False,OFF_ISOLATION_TOPOLOGY,TMUX on each power domain; up to 2uA specified off leakage; intermediate ramps not certified
-UWB,False,True,UNSUPPORTED_DIRECT_UART,JP4 isolates power only; native UART connections remain direct
-Camera,False,True,OFF_ISOLATION_TOPOLOGY,TMUX on each power domain; up to 2uA specified off leakage; intermediate ramps not certified
-UWB,True,False,UNSUPPORTED_DIRECT_UART,JP4 isolates power only; native UART connections remain direct
-Camera,True,False,OFF_ISOLATION_TOPOLOGY,TMUX on each power domain; up to 2uA specified off leakage; intermediate ramps not certified
-UWB,True,True,QUALIFY_LEVELS,JP4 isolates power only; native UART connections remain direct
-Camera,True,True,VALID_RAIL_PATH,TMUX on each power domain; up to 2uA specified off leakage; intermediate ramps not certified

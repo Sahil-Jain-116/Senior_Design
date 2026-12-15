@@ -1,3 +1,0 @@
-# Preserve original capture bytes so SHA256SUMS remains valid across platforms.
-session-mainboard/** -text -whitespace
-v4-unlocked/** -text -whitespace
