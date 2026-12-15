@@ -1,0 +1,1478 @@
+rr=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2066 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST status
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+BENCH idL=ebaa errL=0 idR=ebaa errR=0 bat=7520 faults=1,1 usbN=0 run=0 pwm=0,0 enc=0,0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST query
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT?
+J15 TX AT?
+J14 RX OK
+J15 RX OK
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETVER?
+J15 TX AT+GETVER?
+J14 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+J15 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETCFG?
+J15 TX AT+GETCFG?
+J14 RX AT+GETCFG=0,0,1,1
+J15 RX AT+GETCFG=0,0,1,1
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETPAN?
+J15 TX AT+GETPAN?
+J14 RX AT+GETPAN=1111
+J15 RX AT+GETPAN=1111
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+J14 TX AT+GETRPT?
+J15 TX AT+GETRPT?
+J14 RX AT+GETRPT=1
+J15 RX AT+GETRPT=1
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST left-forward
+PULSE side=0 dir=0 reason=complete ms=350 deltaL=531 deltaR=0 minBat=7580 faultSeen=1
+BENCH idL=ebaa errL=0 idR=ebaa errR=0 bat=7675 faults=1,1 usbN=0 run=0 pwm=0,0 enc=531,0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-forward
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+PULSE side=1 dir=0 reason=complete ms=350 deltaL=0 deltaR=467 minBat=7630 faultSeen=1
+BENCH idL=ebaa errL=0 idR=ebaa errR=0 bat=7675 faults=1,1 usbN=0 run=0 pwm=0,0 enc=541,467
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+HOST left-reverse
+TOF side=1 mm=0 status=0 err=0
+PULSE side=0 dir=1 reason=complete ms=350 deltaL=-570 deltaR=0 minBat=7630 faultSeen=1
+BENCH idL=ebaa errL=0 idR=ebaa errR=0 bat=7675 faults=1,1 usbN=0 run=0 pwm=0,0 enc=-29,467
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+HOST right-reverse
+TOF side=1 mm=0 status=0 err=0
+PULSE side=1 dir=1 reason=complete ms=350 deltaL=0 deltaR=-472 minBat=7630 faultSeen=1
+BENCH idL=ebaa errL=0 idR=ebaa errR=0 bat=7655 faults=1,1 usbN=0 run=0 pwm=0,0 enc=-39,-5
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+rr=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2063 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2085 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-anchor
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX OK
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-save
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX OK
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-restart
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2087 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST query
+J14 TX AT?
+J15 TX AT?
+J14 RX OK
+J15 RX OK
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETVER?
+J15 TX AT+GETVER?
+J14 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+J15 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+J14 TX AT+GETCFG?
+J15 TX AT+GETCFG?
+J14 RX AT+GETCFG=0,0,1,1
+J15 RX AT+GETCFG=7,1,1,1
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2067 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETPAN?
+J15 TX AT+GETPAN?
+J14 RX AT+GETPAN=1111
+J15 RX AT+GETPAN=1111
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2062 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETRPT?
+J15 TX AT+GETRPT?
+J14 RX AT+GETRPT=1
+J15 RX AT+GETRPT=1
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2088 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+tus=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2066 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2085 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-anchor
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX OK
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-save
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX OK
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-restart
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX OK
+TOF side=0 mm=2087 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2065 status=4 err=0
+HOST query
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT?
+J15 TX AT?
+J14 RX OK
+J15 RX Master/Slaver flash normal
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX *******************System Parameter*******************
+J15 RX    UWB Module Compile:11:15:58 Nov 12 2025
+J15 RX    UWB Module Software:v01_01_006
+J15 RX    UWB Module Hardware:v01_03_000
+J15 RX    UWB Module Flag:AAAA
+J15 RX    UWB Module BootT:22
+J15 RX    UWB Module Error_Bit1:0, Error_Bit2:0, Error_Bit3:0, Error_Bit4:1, Error_Bit5:1
+J15 RX ******************************************************
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETVER?
+J15 TX AT+GETVER?
+J14 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2085 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETCAP?
+J15 TX AT+GETCAP?
+J14 RX AT+GETCAP=10,10,0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX portGetTickCnt:1433, scale:0.859, rtcCount1707
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2085 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+J14 TX AT+GETCFG?
+J15 TX AT+GETCFG?
+J14 RX AT+GETCFG=0,0,1,1
+TOF side=0 mm=2085 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX Anc start run, Id:0, Rate:6.8M
+J15 RX OK
+J15 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+J15 RX AT+GETCAP=10,10,0
+J15 RX AT+GETCFG=0,1,1,1
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:221,range:(0,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:221,range:(0,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:222,range:(1,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:222,range:(1,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:223,range:(3,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:223,range:(3,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 TX AT+GETPAN?
+J15 TX AT+GETPAN?
+J14 RX AT+GETPAN=1111
+J15 RX AT+GETPAN=1111
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:224,range:(6,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:224,range:(6,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:225,range:(9,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:225,range:(9,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2090 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:226,range:(13,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:226,range:(13,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:227,range:(16,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:227,range:(16,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 TX AT+GETRPT?
+J15 TX AT+GETRPT?
+J14 RX AT+GETRPT=1
+J15 RX AT+GETRPT=1
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:228,range:(20,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:228,range:(20,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:229,range:(23,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:229,range:(23,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:230,range:(25,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:230,range:(25,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:231,range:(27,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:231,range:(27,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2057 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:232,range:(28,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:232,range:(28,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:233,range:(29,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:233,range:(29,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:234,range:(30,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:234,range:(30,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:235,range:(32,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:235,range:(32,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:236,range:(32,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:236,range:(32,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:237,range:(33,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:237,range:(33,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:238,range:(33,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:238,range:(33,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:239,range:(34,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:239,range:(34,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST only-left
+J14 RX AT+RANGE=tid:0,mask:01,seq:240,range:(34,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:240,range:(34,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:241,range:(34,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:241,range:(34,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2084 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:242,range:(35,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:242,range:(35,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:243,range:(35,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:243,range:(35,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2076 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:244,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:244,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:245,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:245,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2080 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:246,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:246,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:247,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:247,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+HOST only-right
+TOF side=0 mm=2069 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:248,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:248,range:(36,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:249,range:(37,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:249,range:(37,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:250,range:(38,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:250,range:(38,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:251,range:(40,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:251,range:(40,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:252,range:(40,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:252,range:(40,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:253,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:253,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:254,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:254,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+HOST both
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:255,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:255,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:0,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:0,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:1,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:1,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2067 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:2,range:(45,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:2,range:(45,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:3,range:(45,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:3,range:(45,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:4,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:4,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:5,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:5,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+HOST left-forward
+TOF side=0 mm=2078 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:6,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:6,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+PULSE side=0 dir=0 reason=complete ms=350 deltaL=600 deltaR=0 minBat=7615 edgeBeforeStop=0 edgeAfterStop=1
+BENCH idL=ebaa errL=0 idR=ebaa errR=0 bat=7655 faults=1,1 usbN=0 run=0 pwm=0,0 enc=600,0
+J14 RX AT+RANGE=tid:0,mask:01,seq:7,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:8,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:7,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:8,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:9,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:10,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:11,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:9,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:10,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:11,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:12,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:12,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:13,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:13,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:14,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:14,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:15,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:15,range:(49,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST right-forward
+PULSE side=1 dir=0 reason=complete ms=350 deltaL=0 deltaR=503 minBat=7615 edgeBeforeStop=0 edgeAfterStop=1
+BENCH idL=ebaa errL=0 idR=ebaa errR=0 bat=7655 faults=1,1 usbN=0 run=0 pwm=0,0 enc=615,503
+J14 RX AT+RANGE=tid:0,mask:01,seq:16,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:17,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:16,range:(48,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:17,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:18,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:19,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:20,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:18,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:19,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:20,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:21,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:22,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:21,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:22,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:23,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:23,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:24,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:24,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:25,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:25,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+,-1,-1,-1,-1)
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:67,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J14 RX AT+RANGE=tid:0,mask:01,seq:68,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:68,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:69,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:69,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:70,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:70,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:71,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:71,range:(41,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:72,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:72,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:73,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:73,range:(42,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:74,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:74,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:75,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:75,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:76,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:76,range:(43,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:77,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:77,range:(46,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:78,range:(45,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:78,range:(45,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:79,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:79,range:(47,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:80,range:(50,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:80,range:(50,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:81,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:81,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:82,range:(56,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:82,range:(56,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:83,range:(57,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:83,range:(57,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:84,range:(60,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:84,range:(60,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:85,range:(62,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:85,range:(62,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:86,range:(63,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:86,range:(63,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+HOST right-tag
+J15 RX OK
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:87,range:(65,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:87,range:(65,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2085 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:88,range:(67,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:88,range:(67,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:89,range:(67,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:89,range:(67,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:90,range:(64,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:90,range:(64,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:91,range:(58,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:91,range:(58,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:92,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:92,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+HOST right-save
+J15 RX OK
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX send resp fault
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:94,range:(51,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:94,range:(51,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:95,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:95,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:96,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:96,range:(54,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 RX AT+RANGE=tid:0,mask:01,seq:97,range:(50,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+J15 RX AT+RANGE=tid:0,mask:01,seq:97,range:(50,0,0,0,0,0,0,0),ancid:(0,-1,-1,-1,-1,-1,-1,-1)
+TOF side=0 mm=2078 status=4 err=0
+HOST right-restart
+TOF side=1 mm=0 status=0 err=0
+J15 RX OK
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+HOST query
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT?
+J15 TX AT?
+J14 RX OK
+J15 RX Master/Slaver flash normal
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX *******************System Parameter*******************
+J15 RX    UWB Module Compile:11:15:58 Nov 12 2025
+J15 RX    UWB Module Software:v01_01_006
+J15 RX    UWB Module Hardware:v01_03_000
+J15 RX    UWB Module Flag:AAAA
+J15 RX    UWB Module BootT:23
+J15 RX    UWB Module Error_Bit1:0, Error_Bit2:0, Error_Bit3:0, Error_Bit4:1, Error_Bit5:1
+J15 RX ******************************************************
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETVER?
+J15 TX AT+GETVER?
+J14 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETCAP?
+J15 TX AT+GETCAP?
+J14 RX AT+GETCAP=10,10,0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX portGetTickCnt:1432, scale:0.858, rtcCount1707
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETCFG?
+J15 TX AT+GETCFG?
+J14 RX AT+GETCFG=0,0,1,1
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX Tag start run, Id:0, Rate:6.8M
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J15 RX OK
+J15 RX AT+GETVER=software:v01_01_006,hardware:v01_03_000
+J15 RX AT+GETCAP=10,10,0
+J15 RX AT+GETCFG=0,0,1,1
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETPAN?
+J15 TX AT+GETPAN?
+J14 RX AT+GETPAN=1111
+J15 RX AT+GETPAN=1111
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+J14 TX AT+GETRPT?
+J15 TX AT+GETRPT?
+J14 RX AT+GETRPT=1
+J15 RX AT+GETRPT=1
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+OF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2064 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2066 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2084 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2069 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2085 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2065 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2086 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2091 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2070 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2081 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2068 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2079 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2090 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2076 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2073 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2075 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2074 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2083 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2067 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2072 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2071 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2082 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2078 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2077 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=2080 status=4 err=0
+TOF side=1 mm=0 status=0 err=0
+TOF side=0 mm=0 status=4 err=0

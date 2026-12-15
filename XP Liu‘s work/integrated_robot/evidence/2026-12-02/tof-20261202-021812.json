@@ -1,0 +1,209 @@
+{
+ "measured_bumper_gap_mm": 100.0,
+ "target": "repeat",
+ "rows": [
+  {
+   "encoders": [
+    12128,
+    -16064
+   ],
+   "boot_id": "d2fc1af57040ec72",
+   "uptime_ms": 1164730,
+   "tof": [
+    {
+     "state": "valid",
+     "mm": 124,
+     "status": 0,
+     "signal_kcps": 9840,
+     "ambient_kcps": 64,
+     "sigma_mm": 1.25,
+     "age_ms": 6
+    },
+    {
+     "state": "valid",
+     "mm": 128,
+     "status": 0,
+     "signal_kcps": 9368,
+     "ambient_kcps": 48,
+     "sigma_mm": 1.25,
+     "age_ms": 46
+    }
+   ],
+   "round_trip_s": 0.045999999972991645
+  },
+  {
+   "encoders": [
+    12128,
+    -16064
+   ],
+   "boot_id": "d2fc1af57040ec72",
+   "uptime_ms": 1164967,
+   "tof": [
+    {
+     "state": "valid",
+     "mm": 124,
+     "status": 0,
+     "signal_kcps": 9872,
+     "ambient_kcps": 64,
+     "sigma_mm": 1.25,
+     "age_ms": 35
+    },
+    {
+     "state": "valid",
+     "mm": 126,
+     "status": 0,
+     "signal_kcps": 9360,
+     "ambient_kcps": 48,
+     "sigma_mm": 1.25,
+     "age_ms": 77
+    }
+   ],
+   "round_trip_s": 0.07800000003771856
+  },
+  {
+   "encoders": [
+    12128,
+    -16064
+   ],
+   "boot_id": "d2fc1af57040ec72",
+   "uptime_ms": 1165178,
+   "tof": [
+    {
+     "state": "valid",
+     "mm": 125,
+     "status": 0,
+     "signal_kcps": 9928,
+     "ambient_kcps": 64,
+     "sigma_mm": 1.25,
+     "age_ms": 58
+    },
+    {
+     "state": "valid",
+     "mm": 128,
+     "status": 0,
+     "signal_kcps": 9320,
+     "ambient_kcps": 48,
+     "sigma_mm": 1.25,
+     "age_ms": 99
+    }
+   ],
+   "round_trip_s": 0.0470000000204891
+  },
+  {
+   "encoders": [
+    12128,
+    -16064
+   ],
+   "boot_id": "d2fc1af57040ec72",
+   "uptime_ms": 1165892,
+   "tof": [
+    {
+     "state": "valid",
+     "mm": 124,
+     "status": 0,
+     "signal_kcps": 9992,
+     "ambient_kcps": 64,
+     "sigma_mm": 1.25,
+     "age_ms": 63
+    },
+    {
+     "state": "valid",
+     "mm": 127,
+     "status": 0,
+     "signal_kcps": 9376,
+     "ambient_kcps": 48,
+     "sigma_mm": 1.25,
+     "age_ms": 21
+    }
+   ],
+   "round_trip_s": 0.5619999999762513
+  },
+  {
+   "encoders": [
+    12128,
+    -16064
+   ],
+   "boot_id": "d2fc1af57040ec72",
+   "uptime_ms": 1166965,
+   "tof": [
+    {
+     "state": "valid",
+     "mm": 124,
+     "status": 0,
+     "signal_kcps": 9984,
+     "ambient_kcps": 64,
+     "sigma_mm": 1.25,
+     "age_ms": 57
+    },
+    {
+     "state": "valid",
+     "mm": 127,
+     "status": 0,
+     "signal_kcps": 9600,
+     "ambient_kcps": 48,
+     "sigma_mm": 1.25,
+     "age_ms": 11
+    }
+   ],
+   "round_trip_s": 0.0470000000204891
+  },
+  {
+   "encoders": [
+    12128,
+    -16064
+   ],
+   "boot_id": "d2fc1af57040ec72",
+   "uptime_ms": 1168041,
+   "tof": [
+    {
+     "state": "valid",
+     "mm": 125,
+     "status": 0,
+     "signal_kcps": 10056,
+     "ambient_kcps": 64,
+     "sigma_mm": 1.25,
+     "age_ms": 53
+    },
+    {
+     "state": "valid",
+     "mm": 126,
+     "status": 0,
+     "signal_kcps": 9640,
+     "ambient_kcps": 48,
+     "sigma_mm": 1.25,
+     "age_ms": 98
+    }
+   ],
+   "round_trip_s": 0.0470000000204891
+  },
+  {
+   "encoders": [
+    12128,
+    -16064
+   ],
+   "boot_id": "d2fc1af57040ec72",
+   "uptime_ms": 1168243,
+   "tof": [
+    {
+     "state": "valid",
+     "mm": 125,
+     "status": 0,
+     "signal_kcps": 10088,
+     "ambient_kcps": 72,
+     "sigma_mm": 1.25,
+     "age_ms": 48
+    },
+    {
+     "state": "valid",
+     "mm": 128,
+     "status": 0,
+     "signal_kcps": 9432,
+     "ambient_kcps": 40,
+     "sigma_mm": 1.25,
+     "age_ms": 7
+    }
+   ],
+   "round_trip_s": 0.030999999959021807
+  }
+ ]
+}

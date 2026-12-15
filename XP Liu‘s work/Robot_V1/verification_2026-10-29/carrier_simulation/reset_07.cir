@@ -1,0 +1,8 @@
+reset_07
+Vs src 0 3.4
+Rinternal src reset 1000
+Vctrl ctl 0 PWL(0 0 1m 0 1.001m 3.3 5m 3.3 5.001m 0 7m 0)
+.model pull SW(Ron=10 Roff=1e12 Vt=1.5 Vh=0.1)
+Sdrain reset 0 ctl 0 pull
+Cinput reset 0 50p
+.end

@@ -1,0 +1,15 @@
+{
+  "sha256": "630b4bb002bb85fc7d214de4f4da4b20d396b9b1178eda1dc20938a5ade272c3",
+  "status": "PROTOTYPE CAD ACCEPTED - POWER AND HARDWARE QUALIFICATION OPEN",
+  "outline_mm": [
+    32,
+    40
+  ],
+  "assembly_mm": [
+    32,
+    50.5
+  ],
+  "module_outline_only": false,
+  "module_land_pattern_missing": false,
+  "tracks": 754
+}

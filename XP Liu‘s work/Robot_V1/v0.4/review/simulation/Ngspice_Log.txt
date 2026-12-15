@@ -1,0 +1,326 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-46 shared library
+stdout ** Creation Date: Aug 29 2026   10:57:41
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_00
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_01
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_02
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_03
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_04
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_05
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_06
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_07
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_08
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_09
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_10
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_11
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_12
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_13
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_14
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_corner_15
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_step
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout bat                                          0
+stdout mid                                          0
+stdout raw                                          0
+stdout adc                                          0
+stdout vbat#branch                                  0
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 623
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: adc_power_off
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_boot_reset
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_idle_no_start
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_start_forward
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_start_reverse
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_pwm_zero_run_high
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_stop
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_manual_reset_run_stuck_high
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_brownout_run_stuck_high
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_logic_off_motor_supply_on
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_motor_supply_off_logic_on
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_usb_only_external_power_off
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_nfault_asserted_run_stays_high
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: motor_battery_low_3v3_still_healthy
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1

@@ -1,0 +1,86 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-22T19:49:29",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.7",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6",
+            "violations": []
+        },
+        {
+            "path": "/01 - Battery and board-mounted power modules/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/05b29e30-1edb-5acb-8d05-9f04972324ee",
+            "violations": []
+        },
+        {
+            "path": "/02 - ESP32-S3 N16 and supervised reset/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/5cb64dc6-042e-50cb-b90d-8bb0f2f155ea",
+            "violations": []
+        },
+        {
+            "path": "/03 - USB-C data and VBUS detection/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/73d9f286-9a3e-5600-9ebb-c5d983e2f3bc",
+            "violations": []
+        },
+        {
+            "path": "/04 - Left DRV8874 motor stage/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/93847ef8-9eb0-5434-8216-f741d980f83e",
+            "violations": []
+        },
+        {
+            "path": "/05 - Right DRV8874 motor stage/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/b99b66e9-6ef2-5436-9393-4dc1595d1e4f",
+            "violations": []
+        },
+        {
+            "path": "/06 - Dual UWB, dual ToF and optional I2C/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/4a30e802-2034-54a3-84ef-a04bb9e0b4bd",
+            "violations": []
+        },
+        {
+            "path": "/07 - Encoder input level conversion/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/9dd37f08-09f6-598c-93d5-140390cd2ac3",
+            "violations": []
+        },
+        {
+            "path": "/08 - Battery sensing, UART isolation and motor enable/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/bfb3fb48-eb43-5638-bddd-c898ad88aa8b",
+            "violations": []
+        },
+        {
+            "path": "/09 - Camera power and selectable UART/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/c8991fff-8c25-5cf8-8bf4-6857a16f91fe",
+            "violations": []
+        },
+        {
+            "path": "/10 - Shared UWB supply jumper/",
+            "uuid_path": "/2922a976-e437-5330-aa72-722fb10893d6/4a56b1a8-fb37-5200-9ad3-df78544d455f",
+            "violations": []
+        }
+    ],
+    "source": "Robot_V1.kicad_sch"
+}

@@ -1,0 +1,77 @@
+{
+  "date_local": "2026-11-02",
+  "timezone": "America/Chicago",
+  "decision": "Keep baseline gains; do not deploy any searched candidate.",
+  "method": "Deterministic grid search with six CPU worker processes, paired scenarios, independent sensor-noise assumptions, recorded operator replay gates, and disjoint held-out cases.",
+  "hardware": {
+    "cpu": "AMD Ryzen 7 9800X3D",
+    "logical_processors": 16,
+    "ram_gib": 30.9,
+    "gpu": "RTX 5070 (not used)"
+  },
+  "unique_gain_profiles": 29,
+  "formal_evaluations": 558,
+  "baseline": {
+    "kp_distance": 0.8,
+    "kp_heading": 2.5
+  },
+  "original_candidate": {
+    "kp_distance": 1.15,
+    "kp_heading": 3.0,
+    "holdout_parking_seconds_before": 8.02625,
+    "holdout_parking_seconds_after": 7.783333333333334,
+    "holdout_passes": "48/48 for both profiles",
+    "rejected_because": "Collided in pre-existing recorded driving replay."
+  },
+  "recorded_gates": {
+    "wide_grid_passed": 1,
+    "wide_grid_total": 21,
+    "local_grid_passed": 4,
+    "local_grid_total": 9,
+    "note": "Baseline appears in both grids. Passing local alternatives did not beat baseline training cost."
+  },
+  "baseline_held_out_results": {
+    "passes": 143,
+    "total": 144,
+    "collisions": 1,
+    "note": "Three disjoint batches. These are synthetic cases with hypothetical dynamics, not a real-world success-rate estimate."
+  },
+  "failure_to_prioritize": {
+    "case": "holdout-140",
+    "kind": "manual_left",
+    "replay": "local-refined-20261102/replay-holdout-140-baseline.json",
+    "observation": "Collision during close parking with substantial heading mismatch. Another rejected-gain replay shows a curved approach entering the clearance envelope before collision.",
+    "next_step": "Evaluate swept-footprint collision checks for curved parking maneuvers and smoother transitions between approach, routing and alignment. This is a hypothesis to test, not a validated fix."
+  },
+  "unchanged": [
+    "algorithm.py",
+    "model.py",
+    "planning.py",
+    "speed limits",
+    "parking thresholds",
+    "loss-of-observation protection",
+    "public deployment"
+  ],
+  "artifacts": {
+    "search-20261102": {
+      "result": "search-20261102/result.json",
+      "manifest": "search-20261102/manifest.json"
+    },
+    "refined-20261102": {
+      "result": "refined-20261102/result.json",
+      "manifest": "refined-20261102/manifest.json"
+    },
+    "local-refined-20261102": {
+      "result": "local-refined-20261102/result.json",
+      "manifest": "local-refined-20261102/manifest.json"
+    }
+  },
+  "fixture_sha256": "069d443d6560824b0f2c1628fd0fa592818bd334b17f2aacd1f72e3b11a067b8",
+  "limitations": [
+    "Only two control gains were searched; this was not MPPI or neural-network training.",
+    "The suite includes specified sensor outages and varied constant delays, not time-varying delay jitter.",
+    "No real acceleration, braking, wheel-slip or sensor calibration measurements were available.",
+    "One recorded driving trace is not enough to establish robustness."
+  ],
+  "runtime_or_deployment_changed": false
+}

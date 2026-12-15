@@ -1,0 +1,78 @@
+{
+  "tested_body_pairs": 426,
+  "component_pair_candidates": 2410,
+  "interferences": [],
+  "feature_errors": [],
+  "suppressed_obsolete_features": [
+    "front_left bottom stop",
+    "front_left rail wall -1",
+    "front_left back lip -1",
+    "front_left front seating face -1",
+    "front_left exact R07 lip chamfer -1",
+    "front_left rail wall 1",
+    "front_left back lip 1",
+    "front_left front seating face 1",
+    "front_left exact R07 lip chamfer 1",
+    "front_left Tag elastic keeper anchor",
+    "front_left Tag elastic keeper anchor (1)",
+    "front_right bottom stop",
+    "front_right rail wall -1",
+    "front_right back lip -1",
+    "front_right front seating face -1",
+    "front_right exact R07 lip chamfer -1",
+    "front_right rail wall 1",
+    "front_right back lip 1",
+    "front_right front seating face 1",
+    "front_right exact R07 lip chamfer 1",
+    "front_right Tag elastic keeper anchor",
+    "front_right Tag elastic keeper anchor (1)",
+    "Front Tag rail deck relief",
+    "Front Tag rail deck relief (1)",
+    "Side Tag lower carrier beam clearance",
+    "Side Tag lower carrier beam clearance (1)"
+  ],
+  "printed_parts": 14,
+  "printed_body_counts": {
+    "01_BASE_compact_flat_integral": 1,
+    "02_MOTOR_right_vendor_tray": 1,
+    "07_MOTOR_right_pinned_cover": 1,
+    "02_MOTOR_left_vendor_tray": 1,
+    "07_MOTOR_left_pinned_cover": 1,
+    "03_CASTER_replaceable_saddle": 1,
+    "04_PHONE_right_adjustable_tall_shoe": 1,
+    "04_PHONE_left_adjustable_tall_shoe": 1,
+    "05_UWB_right_straight_support": 1,
+    "05_UWB_left_straight_support": 1,
+    "08_BATTERY_V3_tighter_removable_frame": 1,
+    "06_SHELL_one_piece_all_small_tags": 1,
+    "09_CONVERTER_V3_rigid_base": 1,
+    "10_CONVERTER_V3_rigid_end_lock": 1
+  },
+  "pcb_substrate_bounds_mm": [
+    [
+      [
+        56.99999999999999,
+        94.0,
+        52.0
+      ],
+      [
+        197.0,
+        214.0,
+        53.51
+      ]
+    ]
+  ],
+  "timeline": 1628,
+  "parameters": 26,
+  "exclusions": [
+    "Nominal converter full enclosure vs its own edge clamp and lock; metal plate checked separately",
+    "Motor shafts vs purchased wheel mating envelope",
+    "PCB service volumes vs own populated connectors"
+  ],
+  "limits": [
+    "Physical cable bends, unmodeled PS1/PS2/D1 population",
+    "Caster flange not measured or represented",
+    "Ground contact, mass distribution and strength not validated",
+    "Phone lens/optical FOV not modeled"
+  ]
+}

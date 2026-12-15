@@ -1,0 +1,70 @@
+"""Short collision-checked routes around the estimated leader footprint only."""
+import heapq
+import math
+import numpy as np
+from model import rotation
+
+
+def clear_segment(a,b,half):
+    """Slab intersection against the interior of an inflated rectangle."""
+    low,high=0.,1.
+    for i in range(2):
+        delta=b[i]-a[i]
+        if abs(delta)<1e-10:
+            if abs(a[i])>=half[i]:
+                return True
+        else:
+            t0,t1=sorted(((-half[i]-a[i])/delta,(half[i]-a[i])/delta))
+            low,high=max(low,t0),min(high,t1)
+            if high<=low:
+                return True
+    return high<=0 or low>=1
+
+
+def parking_guide(pose,cfg,distance):
+    """Use the direct parking target unless the leader blocks its segment.
+
+    The follower's circumscribed radius protects every heading. Graph vertices
+    have extra clearance for curved tracking; no ground-truth pose is used.
+    """
+    p=np.array(pose[:2]);r=rotation(pose[2])
+    start=-r.T@p
+    goal=np.array([-distance,0.])
+    radius=math.hypot(cfg.footprint_length,cfg.footprint_width)/2
+    half=np.array([cfg.footprint_length,cfg.footprint_width])/2+radius+.005
+    direct=p+r@goal
+    if clear_segment(start,goal,half):
+        return direct,False
+    margin=.065
+    if np.all(np.abs(start)<half):
+        # Retreat from a conservative envelope before attempting to pass it.
+        axis=int(np.argmin(half-np.abs(start)))
+        exit_point=start.copy()
+        exit_point[axis]=math.copysign(half[axis]+margin,start[axis] or -1)
+        return p+r@exit_point,True
+    corners=[np.array([sx,sy])*(half+margin) for sx,sy in ((-1,-1),(-1,1),(1,-1),(1,1))]
+    nodes=[start,goal,*corners]
+    queue=[(0.,0,[0])];best={0:0.}
+    while queue:
+        cost,index,path=heapq.heappop(queue)
+        if index==1:
+            # Look through a nearby corner only when the shortcut remains clear.
+            waypoint=nodes[path[1]]
+            if len(path)>2:
+                first=np.linalg.norm(waypoint-start)
+                if first<.15:
+                    direction=nodes[path[2]]-waypoint
+                    candidate=waypoint+direction*min(1,(.15-first)/max(np.linalg.norm(direction),1e-9))
+                    if clear_segment(start,candidate,half):
+                        waypoint=candidate
+            return p+r@waypoint,True
+        if cost>best[index]+1e-9:
+            continue
+        for j,node in enumerate(nodes):
+            if j in path or not clear_segment(nodes[index],node,half):
+                continue
+            next_cost=cost+float(np.linalg.norm(node-nodes[index]))
+            if next_cost<best.get(j,float('inf')):
+                best[j]=next_cost
+                heapq.heappush(queue,(next_cost,j,path+[j]))
+    return np.zeros(2),True

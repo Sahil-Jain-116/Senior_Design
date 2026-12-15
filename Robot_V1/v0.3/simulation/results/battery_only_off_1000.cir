@@ -1,0 +1,10 @@
+battery_only_off_1000
+* Extracted passives; all active models are explicit approximations.
+Vbat BAT_SW 0 8.4
+R22 BAT_SW VBAT_SENSE 100000
+R23 VBAT_SENSE 0 33000
+Dinput VBAT_SENSE mcu APPROX_D
+Roff mcu 0 1000
+.model APPROX_D D(is=1n n=1.5 rs=1)
+.op
+.end

@@ -1,0 +1,14 @@
+{
+  "archive": "ECE445_M08_fit_revision.f3d",
+  "parts": {
+    "08_BATTERY_V4_tested83p8x43p5_frame": 1,
+    "06_SHELL_one_piece_all_small_tags": 1,
+    "05_UWB_right_straight_support": 1,
+    "05_UWB_left_straight_support": 1,
+    "09_CONVERTER_V4_integral_dual_end_clips": 1,
+    "01_BASE_M08_integral_motor_snaps_no_phone": 1,
+    "03_CASTER_20mm_low_saddle": 1
+  },
+  "feature_errors": [],
+  "root_active": true
+}

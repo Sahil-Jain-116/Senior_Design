@@ -1,0 +1,172 @@
+TEAM 55 / v0.4 PRE-FABRICATION REVIEW / 2026-10-22
+
+DECISION
+Manufacturing consistency checks pass. Operational qualification remains OPEN.
+This package is suitable for engineering-prototype review, not an unconditional
+claim that the complete robot will work. No order was submitted. Native CAD,
+copper, drill and stencil geometry were not changed by this analysis.
+
+Before committing to fabrication, prioritize the standalone 3.3V module tests
+in Bench_Test_Plan.txt. A supply or supervisor change may affect the PCB.
+UWB supply compatibility must be resolved before connecting the UWB modules.
+Board thermal and regenerative tests require an assembled engineering prototype.
+Firmware, RF ranging and whole-robot performance have not been validated.
+
+1. EVIDENCE AND SCOPE
+The active project is v0.4, derived from implemented v0.3; root v0.2 is obsolete.
+Summary.json records native-file and exported-netlist SHA256 hashes. The current
+PCB hash is 73cc40b1fcde85fc9acc887fd1e027e753554cc3e495d2883f47ffb35cdd069d.
+Retained native ERC/DRC reports have zero violations, unrouted connections and
+schematic-parity findings. Independent net/pad, inventory, capacitor-slot and
+Gerber checks cover explicit assertions; ignored KiCad categories are recorded.
+The earlier 38 scoped behavioral/numeric checks are retained, not reclassified
+as manufacturer-model or whole-system proof.
+
+New work comprises supply impedance and reset timing sweeps, battery dropout
+calculations, a bounded motor model, regeneration energy bounds, conduction and
+thermal sensitivity, I2C RC checks, power-state analysis and a reference command
+state machine. Assumed parameter sets are sensitivity cases, not probabilities.
+
+2. CORRECTION: DRIVER MODE
+Actual U2/U3 pin 7 IMODE is grounded. TI Table 6 identifies this as FIXED OFF-TIME
+current regulation with automatic overcurrent retry, not cycle-by-cycle mode.
+It supports 100% input duty. Typical off time is 25us; normal current chopping
+does not assert nFAULT in this mode. Earlier documentation was wrong and has
+been corrected in Engineering.txt and Functional_Verification.txt. Wiring is
+unchanged. nFAULT does not create the removed hardware latch; firmware must
+drop RUN_REQUEST on a fault and require a new valid START before resuming.
+
+3. 3.3V, RESET AND UWB: OPEN
+DFR0570 output specification is 3.3 +/-0.1V, with 2.4A advertised PEAK capability.
+That does not establish continuous capability or transient performance here.
+The planning budget is 0.93A; qualify at 1.2A plus load transitions. Vendor
+converter feedback, internal capacitance and actual wiring impedance are unknown.
+
+TLV803EA30 falling threshold worst high = 3.08 * 1.02 = 3.1416V.
+Worst release threshold with 1.5% hysteresis = 3.188724V.
+At 3.2V, FALLING margin is 58.4mV and RELEASE margin is only 11.276mV.
+With an assumed 25mV ripple trough, falling margin is 33.4mV before additional
+losses. These two margins must not be confused. Threshold crossing alone does
+not prove reset assertion; pulse duration, overdrive and filtering matter.
+
+96 R/L/C/ESR step cases examine extra interconnect impedance; they do not model
+DFR0570 regulation. Source=3.2V, initial load=0.3A, steps=0.6/0.9A, R=0.02/0.1/
+0.3ohm, L=0.1/1uH, C=12.8/47/220/470uF, ESR=0.01/0.1ohm. Many deliberately
+adverse combinations cross reset thresholds. Do not interpret counts as a field
+failure rate, or install more capacitance without checking module stability.
+Charge_Deficit_Bounds.csv separately uses C=deltaI*deltaT/deltaV with no extra
+source current during the response gap. It excludes ESR and is a bound only.
+
+72 startup ramp bounds and 40 dip cases identify observations needed at RESET_OK,
+MOTOR_ENABLE and PWM. Below 1.65V the AND gate is outside its operating range;
+the model does not invent a defined gate state there. PWM pulldowns also matter.
+Manual RESET shorts the supervisor output, not an MR input: do not promise a
+fresh 200ms supervisor delay merely upon releasing the button.
+
+The local MAUWBM supplier manual has strict 3.3V upper-limit wording, whereas
+DFR0570 can specify 3.4V. Nominal matching does not close that specification gap.
+Measurement characterizes a particular unit; it cannot override the supplier
+limit or guarantee all modules/temperatures. Obtain a confirmed allowed range
+or qualify a suitable external regulator and signal interface. JP4/J24 reserve
+that option. UART remains directly connected by explicit user choice: removing
+JP4 does not make one-sided powering safe. Do not hot-plug or independently
+power UWB while its UART connections remain unqualified.
+
+4. BATTERY INPUT AND D1: OPEN
+DFR0753 and DFR0946 minimum specified input is 6V. DFR0946 is rated up to 5A
+output / 7A input, with thermal margin required; it is not a 3A-rated module.
+48 constant-power cases include pack voltage, assumed total series resistance
+and 0.51V diode drop. At planning load 33.45W and 0.1ohm series resistance:
+  7.4V open-circuit pack -> about 6.36V at BAT_SW and 5.26A input.
+  7.0V open-circuit pack -> about 5.93V at BAT_SW, outside module specification.
+The latter is a dropout flag, not a prediction of regulated operation below 6V.
+Actual pack resistance, switch/contact losses and load are not measured.
+
+D1 is school-stock SBM1040-13-F, 10A/40V component rating. At 5.31A and assumed
+0.51V drop, dissipation is 2.71W. To hold junction below an engineering target
+125C at ambient 40C would require effective junction-to-ambient resistance no
+higher than about 31.4C/W. The PCB's actual value is unknown. A 10A marking is
+not a 10A board-current approval. The 120 thermal cases are a sensitivity grid,
+not thermal FEA. Surface temperature alone does not directly give junction
+temperature. Driver estimates likewise include conduction only, not switching.
+
+Copper_Path_Estimates.json uses actual route lengths/widths, 35um copper and an
+assumed 20um via wall. Example J1.1 to D1.1 route: 6.40mohm at 20C, about 42mV
+at 5.31A/80C. It excludes parallel copper-zone conduction, pad spreading,
+contacts and connectors. A missing path in this route-only graph is not an
+unrouted PCB connection. These estimates do not certify ampacity or heating.
+
+5. MOTOR CURRENT AND REGENERATIVE ENERGY: OPEN
+Current-trip corner estimates from actual R5 and datasheet tolerances are
+1.413 / 1.560 / 1.727A. They are current-regulation thresholds, not exact winding
+peak-current or guaranteed braking-current limits. Two drivers remain onboard.
+
+The 27 hybrid motor cases use a stiff 6V bus; Rwinding=6V/2.8A is inferred from
+catalog stall data, not measured. L=0.1/0.5/2mH, bridge resistance=0.2ohm, fixed
+off time=25us and current-sense delay=2.2us are assumptions/typical values.
+Stall uses zero back EMF; brake/reversal cases prescribe 5.6V EMF. No chassis
+inertia, tire friction or motion is invented. A timestep refinement check gives
+nominal stall RMS 1.4833 vs 1.4845A. This verifies numerical consistency only.
+Brake/reversal results illustrate sensitivity; they do not validate actual
+reverse-current protection or predict robot speed, torque or stopping distance.
+
+Regeneration_Energy_Bounds.csv uses Vfinal=sqrt(Vinitial^2+2E/C), assuming all
+specified energy reaches the bus with no sink or loss. At 752uF (940uF nominal
+minus assumed 20%), 7.614mJ raises 6V to 7.5V; 82.72mJ raises it to 16V.
+16V is the capacitor rating, not an acceptable design target. These are energy
+bounds, not a claim that every brake event returns that much energy. Motor
+operating range, converter reverse-current behavior, ESR and wiring matter.
+The user's capacitor series, ESR, ripple rating and tolerance are unidentified.
+
+TI's unmodified PSpice motor-driver model was attempted with ngspice 46 and
+XSPICE compatibility. It failed near nSLEEP startup at 1.00045ms, before the
+requested 8ms endpoint, due to timestep convergence. This is NOT a PASS.
+Vendor_Model_Status.json and the partial trace retain the failure evidence.
+Its model parameter aipropi=500u also differs from the current 450uA/A nominal
+datasheet, and the model excludes thermal and charge-pump operation. The
+separate hybrid analysis explicitly uses current datasheet values.
+
+6. INTERFACES AND FIRMWARE: CONDITIONAL
+I2C calculations use actual 2.2k mainboard pullups plus assumed breakout pullups
+and 50-400pF bus capacitance. At 400pF with two additional 10k pullups, rise time
+is about 518ns: compatible with the 100kHz timing screen, not the 400kHz screen.
+Two additional 2.2k pullups would demand about 4.09mA at 3.4V/0.4V, exceeding
+the conservative 3mA sink screen. Actual level-shifter segments, breakout
+pullups and cable capacitance must be measured. Start at 100kHz for bring-up.
+This is RC analysis, not USB signal-integrity, EMC or UWB RF simulation.
+
+Supply_Sequences.csv marks unsafe direct-UART one-sided supply combinations.
+A reference command state machine was exercised against six-event sequences;
+it requires a fresh START after stop, timeout, fault or reset. Robot firmware
+does not exist in this repository. No actual firmware behavior was tested.
+
+7. RELEASE CLOSURE
+Before final fabrication decision: inspect this report with the TA, measure the
+held power modules (especially 3.3V), resolve the UWB supply range, and establish
+the intended battery/load envelope. Reassess CAD if those results require changes.
+Before powered robot use: verify assembled power/reset behavior, D1/driver
+thermal margin, motor transients, capacitor suitability, actual firmware and
+sensor interfaces. Native CAD checks do not replace these tests.
+No extra component purchase or circuit change is silently assumed by this review.
+
+PRIMARY REFERENCES
+TI DRV8874 datasheet: https://www.ti.com/lit/gpn/drv8874
+TI original simulation model: https://www.ti.com/lit/zip/SLVMCX0
+TI TLV803E datasheet: https://www.ti.com/lit/ds/symlink/tlv803e.pdf
+TI SN74LVC1G08: https://www.ti.com/product/SN74LVC1G08
+DFR0570: https://www.dfrobot.com/product-1767.html
+DFR0753: https://www.dfrobot.com/product-2162.html
+DFR0946: https://www.dfrobot.com/product-2539.html
+FIT0450: https://wiki.dfrobot.com/fit0450/
+I2C specification: https://www.nxp.com/docs/en/user-guide/UM10204.pdf
+SBM1040 original: ../sources/Diodes_SBM1040_DS30255.pdf
+MAUWBM original: ../../../procurement/sources/MaUWB_manual.pdf
+
+REPRODUCTION
+From the repository root, run tools under Robot_V1/tools/. Main preflight_v04.py
+uses Python with numpy/scipy/matplotlib (tested scipy 1.18.1, matplotlib 3.11.2).
+preflight_v04_reset.py uses standard Python; preflight_v04_copper.py uses KiCad
+10 Python/pcbnew. No CAD regeneration is needed. probe_v04_vendor_model.py is a
+retained failed compatibility experiment, not a required passing release check.
+Native checks use check_v04.py, check_v04_diode.py, check_v04_capacitors.py;
+check_v04_exports.py uses gerbonara. All outputs are scoped, reproducible evidence.

@@ -1,0 +1,33 @@
+{
+  "origin": "Shell front center; x lateral, y rearward; mm",
+  "nominal_contact_points_mm": [
+    [
+      -86,
+      119
+    ],
+    [
+      86,
+      119
+    ],
+    [
+      0,
+      204
+    ]
+  ],
+  "nominal_caster_ball_center_source": "Center of38x38 chassis caster aperture; hardware flange/contact not verified",
+  "battery_envelope_center_mm": [
+    -56.4,
+    259
+  ],
+  "converter_envelope_center_mm": [
+    62,
+    259
+  ],
+  "phone_envelope_center_mm": [
+    0,
+    51
+  ],
+  "nominal_support_half_width_equation": "86*(204-y)/85 for119<=y<=204",
+  "mass_data": "Unavailable; static/dynamic stability not validated",
+  "model_modified": false
+}

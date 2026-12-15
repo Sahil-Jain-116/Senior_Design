@@ -1,0 +1,48 @@
+PAD-FIT2 / DIRECT-SOLDER POWER MODULE FIT COUPONS
+2026-10-22 / units millimeters / no locating pegs
+
+Print these NEW files; the earlier DRAFT1 outline gauges are superseded.
+  DFR0570_REV4_01_Raised_Pads_NO_PEGS.stl: red 22 x 16 mm module.
+  DFR0753_CK1408_V2_Raised_Pads_NO_PEGS.stl: black 24.5 x 20 mm module.
+  Calibration_20x20x2_mm.stl: check slicer/printer scale with a ruler/caliper.
+
+Use 100% scale, flat base on the bed, no supports. A 0.2 mm layer height makes
+the 0.4 mm raised lands two layers high. Outer plates are 34 x 28 x 2 mm and
+36.5 x 32 x 2 mm. Tiny digits identify pin numbers, not locating posts.
+
+Place each real module COMPONENT-SIDE UP, so its gold underside lands face the
+raised lands. Align the module outline with the shallow engraved rectangle.
+Check each gold land is covered and a visible pad extension remains outside
+the module edge for an iron/solder fillet. Do not force the module over a peg;
+there are no pegs. Report any offset by pin number and approximate millimeters.
+The red module has plated holes and can also accept pins; the selected main
+board connection is four direct-solder lands, with no matching mainboard holes.
+
+These are cold mechanical tests only. The 0.4 mm relief exaggerates copper
+thickness for visual/physical checking; actual PCB copper is flat and thin.
+Use the provided STL for printing. SCAD is an editable pad-only source (its
+geometry matches the pad layout but it omits the STL's raised number labels).
+
+METROLOGY
+User supplied red 22 x 16 and black 24.5 x 20 mm board outlines. Red REV4.01
+terminal positions come from the user's photograph; black CK1408 V2 positions
+come from the sharper matching DFRobot underside photo, checked against the
+user photo. Perspective is rectified using four PCB corners; bottom-view
+coordinates are mirrored horizontally into component-side top-view CAD.
+Photographs are retained unchanged in sources/. Annotated photo maps and
+Pad_Fit_Parameters.json preserve the estimates and their origin. Approximately
+0.3 mm feature uncertainty is an engineering allowance, not a calibrated bound.
+Print validation is required before the direct-solder footprint is released.
+
+ELECTRICAL MAPPING
+Red: 1 VIN, 2 input ground, 3 VOUT, 4 output ground.
+Black: 1 VIN, 2 and 4 the two labeled GND lands, 3 VOUT.
+The black module's separate corner metal and large underside thermal metal
+are NOT assigned to ground from appearance. No mainboard exposed pad is placed
+under them; the body region has a front-copper and via keepout. Verify that the
+real module sits flat without bottom components contacting the main board.
+Both footprints omit paste apertures: hand-solder these modules after reflow.
+
+Vendor references:
+https://www.dfrobot.com/product-1767.html
+https://www.dfrobot.com/product-2162.html

@@ -1,0 +1,12 @@
+[
+  {
+    "part": "11_TOF_5396_exact_chassis_coupon",
+    "volume_mm3": 4642.840000000004,
+    "derived_from": "Exact Boolean intersection of validated M07 base, no redrawn grip geometry"
+  },
+  {
+    "part": "12_ESP32CAM_exact_chassis_coupon",
+    "volume_mm3": 3371.9599999999987,
+    "derived_from": "Exact Boolean intersection of validated M07 base, no redrawn grip geometry"
+  }
+]

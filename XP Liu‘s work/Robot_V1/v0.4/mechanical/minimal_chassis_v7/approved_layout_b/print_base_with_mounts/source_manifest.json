@@ -1,0 +1,47 @@
+[
+  {
+    "part": "01_BASE_B_centered_PCB_sloped_front_supports",
+    "source_sha256": "596b04dbf071c681cfb6d181beabe22cbdaea6ae12de42299fdba63a961573cd",
+    "extra_z_rotation_deg": 0
+  },
+  {
+    "part": "02_MOTOR_left_vendor_tray",
+    "source_sha256": "9ce72354800a0581c1a108dadf8bb93f7f866adde734af0359abcb9a1ccde151",
+    "extra_z_rotation_deg": 0
+  },
+  {
+    "part": "02_MOTOR_right_vendor_tray",
+    "source_sha256": "bfbdd8c69165f1580b83608f7efef1abc612b12c5d66a368f9c321687a1a4cc4",
+    "extra_z_rotation_deg": 0
+  },
+  {
+    "part": "04_PHONE_left_adjustable_tall_shoe",
+    "source_sha256": "56449cb524ebc88aa14835289d48002ac3dd05e02911176fcbe3b19fa08f8679",
+    "extra_z_rotation_deg": 90
+  },
+  {
+    "part": "04_PHONE_right_adjustable_tall_shoe",
+    "source_sha256": "67eca867ead19c125559b50eb2b4fccc8430a2dbb957c71b9e0805af54181911",
+    "extra_z_rotation_deg": 90
+  },
+  {
+    "part": "05_UWB_left_straight_support",
+    "source_sha256": "940fff8514a3392556a6b62a43bf83717aaa00ac642893454bd4763185e00212",
+    "extra_z_rotation_deg": 0
+  },
+  {
+    "part": "05_UWB_right_straight_support",
+    "source_sha256": "755ab9382f3f32ae507247de30a5f58f5091b35a94508de175a9c90b4b9e7d23",
+    "extra_z_rotation_deg": 0
+  },
+  {
+    "part": "07_MOTOR_left_pinned_cover",
+    "source_sha256": "e1a30e76a378365710e2fcfb57707aae219ea4ca381045b7a2c31ff6542c111b",
+    "extra_z_rotation_deg": 0
+  },
+  {
+    "part": "07_MOTOR_right_pinned_cover",
+    "source_sha256": "784d3cf099928bcdef12350e003df5f730f569b589cb64af2dad94e164758e74",
+    "extra_z_rotation_deg": 0
+  }
+]

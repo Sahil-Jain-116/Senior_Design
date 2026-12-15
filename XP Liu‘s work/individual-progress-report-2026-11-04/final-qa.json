@@ -1,0 +1,13 @@
+{
+  "pages": 12,
+  "bytes": 3238271,
+  "self_citations": 0,
+  "external_references": 4,
+  "teammate_descriptions_removed": true,
+  "printed_parts_confirmed": true,
+  "remaining_mechanical_work": [
+    "main-board clips",
+    "motor mounts"
+  ],
+  "submitted": false
+}

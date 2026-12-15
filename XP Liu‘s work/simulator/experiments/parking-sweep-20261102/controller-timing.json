@@ -1,0 +1,32 @@
+{
+  "controller_compute": {
+    "samples": 2400,
+    "mean_ms": 0.15240170833333333,
+    "p95_ms": 0.9397299999999998,
+    "max_ms": 2.7025
+  },
+  "wheel_guard": {
+    "samples": 378,
+    "mean_ms": 0.6790089947089947,
+    "p95_ms": 0.90732,
+    "max_ms": 1.631
+  },
+  "note": "One case on local CPU while six-worker benchmark was also running; excludes estimator, vision and Wi-Fi. No real-time guarantee.",
+  "trial": {
+    "case": "holdout-140",
+    "kind": "manual_left",
+    "pass": true,
+    "collision": false,
+    "latched": false,
+    "state": "COMPLETE",
+    "reason": "Estimated pose settled for 1 s",
+    "parking_time": 17.259999999999998,
+    "position_error": 0.03368443025665334,
+    "heading_error": 0.24348654045377288,
+    "spin_seconds": 4.000000000000003,
+    "path_m": 1.8460272990539135,
+    "wheel_variation": 3.1350352266926955,
+    "wall_seconds": 2.782912700000452,
+    "cost": 27.73303434439246
+  }
+}

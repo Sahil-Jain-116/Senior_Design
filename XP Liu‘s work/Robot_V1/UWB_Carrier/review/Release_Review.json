@@ -1,0 +1,32 @@
+{
+  "status": "PROTOTYPE CAD ACCEPTED - POWER AND HARDWARE QUALIFICATION OPEN",
+  "user_mechanical_confirmation": "Accepted 32x40 mm PCB, 32x50.5 mm assembly, 25 mm hole spacing and direction.",
+  "erc_violations": 0,
+  "pcb_violations": 0,
+  "unconnected_items": 0,
+  "schematic_parity": 0,
+  "independent_manual_top_view_check": "all 16 pad positions passed",
+  "leds": [
+    "PWR",
+    "RUN"
+  ],
+  "outline_mm": [
+    32,
+    40
+  ],
+  "assembly_mm": [
+    32,
+    50.5
+  ],
+  "hole_centers_mm": [
+    [
+      3.5,
+      36.5
+    ],
+    [
+      28.5,
+      36.5
+    ]
+  ],
+  "pcb_sha256": "630b4bb002bb85fc7d214de4f4da4b20d396b9b1178eda1dc20938a5ade272c3"
+}

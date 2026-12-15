@@ -1,0 +1,1051 @@
+{
+  "status": "PASS within stated scope",
+  "errors": [],
+  "boards": {
+    "main": {
+      "physical_pads_checked": 406,
+      "schematic_components": 110,
+      "unique_physical_pin_numbers": 399,
+      "ERC": 0,
+      "DRC": 0,
+      "unconnected": 0,
+      "net_parity": 0,
+      "ERC_ignored_categories": [
+        "single_global_label",
+        "four_way_junction",
+        "simulation_model_issue",
+        "footprint_filter"
+      ]
+    },
+    "carrier": {
+      "physical_pads_checked": 42,
+      "schematic_components": 10,
+      "unique_physical_pin_numbers": 40,
+      "ERC": 0,
+      "DRC": 0,
+      "unconnected": 0,
+      "net_parity": 0,
+      "ERC_ignored_categories": [
+        "single_global_label",
+        "four_way_junction",
+        "simulation_model_issue",
+        "footprint_filter"
+      ]
+    }
+  },
+  "critical_pin_checks": 136,
+  "critical_pins": [
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "1",
+      "expected": "V_MODULE",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "2",
+      "expected": "V_MODULE",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "7",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "8",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "16",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "15",
+      "expected": "HOST_TX_MODULE_RX",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "14",
+      "expected": "HOST_RX_MODULE_TX",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "11",
+      "expected": "RESET_WAKE",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "9",
+      "expected": "RUN_LED",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "5",
+      "expected": "SWCLK",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "6",
+      "expected": "SWDIO",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "3",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "4",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "10",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "12",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "U1",
+      "pin": "13",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "C3",
+      "pin": "1",
+      "expected": "V_MODULE",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "C3",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "C4",
+      "pin": "1",
+      "expected": "V_MODULE",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "C4",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "R1",
+      "pin": "1",
+      "expected": "V_MODULE",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "D1",
+      "pin": "1",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "R2",
+      "pin": "1",
+      "expected": "RUN_LED",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "D2",
+      "pin": "1",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "SW1",
+      "pin": "1",
+      "expected": "RESET_WAKE",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "SW1",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "JP4",
+      "pin": "1",
+      "expected": "+3V3",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "JP4",
+      "pin": "2",
+      "expected": "UWB_VCC",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J24",
+      "pin": "1",
+      "expected": "+5V_SYS",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J24",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J24",
+      "pin": "3",
+      "expected": "UWB_VCC",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J14",
+      "pin": "1",
+      "expected": "UWB_VCC",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "1",
+      "expected": "V_MODULE",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J14",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J14",
+      "pin": "3",
+      "expected": "UWB_A_TX",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "3",
+      "expected": "HOST_TX_MODULE_RX",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J14",
+      "pin": "4",
+      "expected": "UWB_A_RX",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "4",
+      "expected": "HOST_RX_MODULE_TX",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J14",
+      "pin": "5",
+      "expected": "UWB_A_RESET_N",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "5",
+      "expected": "RESET_WAKE",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J14",
+      "pin": "6",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "6",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "Q1",
+      "pin": "1",
+      "expected": "UWB_RST_A_CTL",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "Q1",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "Q1",
+      "pin": "3",
+      "expected": "UWB_A_RESET_N",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J15",
+      "pin": "1",
+      "expected": "UWB_VCC",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "1",
+      "expected": "V_MODULE",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J15",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J15",
+      "pin": "3",
+      "expected": "UWB_B_TX",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "3",
+      "expected": "HOST_TX_MODULE_RX",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J15",
+      "pin": "4",
+      "expected": "UWB_B_RX",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "4",
+      "expected": "HOST_RX_MODULE_TX",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J15",
+      "pin": "5",
+      "expected": "UWB_B_RESET_N",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "5",
+      "expected": "RESET_WAKE",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "J15",
+      "pin": "6",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "carrier",
+      "reference": "J1",
+      "pin": "6",
+      "expected": "",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "Q2",
+      "pin": "1",
+      "expected": "UWB_RST_B_CTL",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "Q2",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "Q2",
+      "pin": "3",
+      "expected": "UWB_B_RESET_N",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "1",
+      "expected": "MOTOR_L_PWM",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "2",
+      "expected": "MOTOR_L_DIR",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "3",
+      "expected": "MOTOR_ENABLE",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "4",
+      "expected": "FAULT_L_N",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "5",
+      "expected": "+3V3",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "6",
+      "expected": "CURRENT_L",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "7",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "8",
+      "expected": "MOTOR_L_OUT1",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "9",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "10",
+      "expected": "MOTOR_L_OUT2",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "11",
+      "expected": "VMOTOR_6V",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "12",
+      "expected": "CP_L_VCP",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "13",
+      "expected": "CP_L_H",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "14",
+      "expected": "CP_L_L",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "15",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "16",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U2",
+      "pin": "17",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "1",
+      "expected": "MOTOR_R_PWM",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "2",
+      "expected": "MOTOR_R_DIR",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "3",
+      "expected": "MOTOR_ENABLE",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "4",
+      "expected": "FAULT_R_N",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "5",
+      "expected": "+3V3",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "6",
+      "expected": "CURRENT_R",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "7",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "8",
+      "expected": "MOTOR_R_OUT1",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "9",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "10",
+      "expected": "MOTOR_R_OUT2",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "11",
+      "expected": "VMOTOR_6V",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "12",
+      "expected": "CP_R_VCP",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "13",
+      "expected": "CP_R_H",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "14",
+      "expected": "CP_R_L",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "15",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "16",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U3",
+      "pin": "17",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U12",
+      "pin": "1",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U12",
+      "pin": "2",
+      "expected": "RESET_OK",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U12",
+      "pin": "3",
+      "expected": "+3V3",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U18",
+      "pin": "1",
+      "expected": "RUN_REQUEST",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U18",
+      "pin": "2",
+      "expected": "RESET_OK",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U18",
+      "pin": "3",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U18",
+      "pin": "4",
+      "expected": "MOTOR_ENABLE",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U18",
+      "pin": "5",
+      "expected": "+3V3",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "D1",
+      "pin": "1",
+      "expected": "BAT_FUSED",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "D1",
+      "pin": "2",
+      "expected": "BAT_FUSED",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "D1",
+      "pin": "3",
+      "expected": "BAT_PROTECTED",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS1",
+      "pin": "1",
+      "expected": "BAT_SW",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS1",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS1",
+      "pin": "3",
+      "expected": "+3V3",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS1",
+      "pin": "4",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS2",
+      "pin": "1",
+      "expected": "BAT_SW",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS2",
+      "pin": "2",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS2",
+      "pin": "3",
+      "expected": "+5V_SYS",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "PS2",
+      "pin": "4",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "1",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "2",
+      "expected": "ENC_L_A_5V",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "3",
+      "expected": "ENC_L_A",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "4",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "5",
+      "expected": "ENC_L_B_5V",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "6",
+      "expected": "ENC_L_B",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "7",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "8",
+      "expected": "ENC_R_A",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "9",
+      "expected": "ENC_R_A_5V",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "10",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "11",
+      "expected": "ENC_R_B",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "12",
+      "expected": "ENC_R_B_5V",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "13",
+      "expected": "GND",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "U5",
+      "pin": "14",
+      "expected": "+3V3",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C5",
+      "pin": "1",
+      "expected": "CP_L_H",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C5",
+      "pin": "2",
+      "expected": "CP_L_L",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C10",
+      "pin": "1",
+      "expected": "CP_R_H",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C10",
+      "pin": "2",
+      "expected": "CP_R_L",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C6",
+      "pin": "1",
+      "expected": "CP_L_VCP",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C6",
+      "pin": "2",
+      "expected": "VMOTOR_6V",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C11",
+      "pin": "1",
+      "expected": "CP_R_VCP",
+      "pass": true
+    },
+    {
+      "board": "main",
+      "reference": "C11",
+      "pin": "2",
+      "expected": "VMOTOR_6V",
+      "pass": true
+    }
+  ],
+  "strict_rules": {
+    "main": {
+      "footprint_name_filter_warnings": 89,
+      "via_endpoint_offsets": [
+        {
+          "net": "+3V3",
+          "endpoint_offset_mm": 0.0005,
+          "via_diameter_mm": 0.7,
+          "track_width_mm": 0.25
+        },
+        {
+          "net": "+3V3",
+          "endpoint_offset_mm": 0.0005,
+          "via_diameter_mm": 0.7,
+          "track_width_mm": 0.25
+        },
+        {
+          "net": "+3V3",
+          "endpoint_offset_mm": 0.0005,
+          "via_diameter_mm": 0.7,
+          "track_width_mm": 0.25
+        },
+        {
+          "net": "+3V3",
+          "endpoint_offset_mm": 0.0005,
+          "via_diameter_mm": 0.7,
+          "track_width_mm": 0.25
+        },
+        {
+          "net": "RESET_OK",
+          "endpoint_offset_mm": 1e-06,
+          "via_diameter_mm": 0.7,
+          "track_width_mm": 0.25
+        }
+      ],
+      "unconnected": 0,
+      "explanation": "Local-library names fail generic symbol filters; actual pin net mapping checked separately. Sub-micron via offsets remain well within copper."
+    },
+    "carrier": {
+      "footprint_name_filter_warnings": 2,
+      "via_endpoint_offsets": [],
+      "unconnected": 0,
+      "explanation": "Local-library names fail generic symbol filters; actual pin net mapping checked separately. Sub-micron via offsets remain well within copper."
+    }
+  },
+  "archives": [
+    {
+      "archive": "Team55_v0.4_PROTO2_Gerbers.zip",
+      "files_compared": 14
+    },
+    {
+      "archive": "UWB_Carrier_2up_Fabrication.zip",
+      "files_compared": 11
+    }
+  ],
+  "limits": [
+    "Correct net names alone cannot validate wrong upstream specifications; manual UWB map and GPIO table are separate constraints.",
+    "Cable must connect equal pin numbers; no physical cable was tested.",
+    "No RF, thermal, real converter or whole-system simulation is implied."
+  ]
+}

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Senior Design Robot Controller</title>
+
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 40px;
+      background-color: #f4f4f4;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    button {
+      width: 75px;
+      height: 60px;
+      font-size: 24px;
+      margin: 5px;
+      cursor: pointer;
+      border-radius: 8px;
+      border: 1px solid #999;
+      background-color: white;
+    }
+
+    button:active {
+      background-color: #ddd;
+    }
+
+    #x {
+      background-color: #e74c3c;
+      color: white;
+    }
+
+    #status {
+      margin-top: 25px;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>Senior Design Leader Robot</h2>
+
+  <p>Use WASD to move and X to stop.</p>
+
+  <button id="w">W</button><br>
+
+  <button id="a">A</button>
+  <button id="x">X</button>
+  <button id="d">D</button><br>
+
+  <button id="s">S</button>
+
+  <h3 id="status">Command: X</h3>
+  <p id="connection">Waiting for communication...</p>
+
+<script>
+
+let currentKey = "X";
+let activeKeys = new Set();
+
+// ==========================================
+// Send command to ESP32
+// ==========================================
+
+function sendCommand(key) {
+
+  fetch("/command?key=" + key, {
+    cache: "no-store"
+  })
+  .then(response => {
+
+    if (!response.ok) {
+      throw new Error("HTTP error");
+    }
+
+    return response.text();
+
+  })
+  .then(data => {
+
+    document.getElementById("connection").innerText =
+      "ESP32 acknowledged: " + data;
+
+  })
+  .catch(error => {
+
+    document.getElementById("connection").innerText =
+      "Communication error!";
+
+  });
+}
+
+// ==========================================
+// Update current command
+// ==========================================
+
+function updateCommand(key) {
+
+  if (key === currentKey) return;
+
+  currentKey = key;
+
+  document.getElementById("status").innerText =
+    "Command: " + key;
+
+  sendCommand(key);
+}
+
+// ==========================================
+// Keyboard pressed
+// ==========================================
+
+document.addEventListener("keydown", function(event) {
+
+  let key = event.key.toUpperCase();
+
+  if (!["W", "A", "S", "D", "X"].includes(key)) {
+    return;
+  }
+
+  event.preventDefault();
+
+  if (key === "X") {
+
+    activeKeys.clear();
+    updateCommand("X");
+    return;
+  }
+
+  activeKeys.delete(key);
+  activeKeys.add(key);
+
+  updateCommand(key);
+});
+
+// ==========================================
+// Keyboard released
+// ==========================================
+
+document.addEventListener("keyup", function(event) {
+
+  let key = event.key.toUpperCase();
+
+  if (!["W", "A", "S", "D"].includes(key)) {
+    return;
+  }
+
+  activeKeys.delete(key);
+
+  let remaining = Array.from(activeKeys);
+
+  let nextKey = remaining.length > 0
+    ? remaining[remaining.length - 1]
+    : "X";
+
+  updateCommand(nextKey);
+});
+
+// ==========================================
+// Stop when browser loses focus
+// ==========================================
+
+window.addEventListener("blur", function() {
+
+  activeKeys.clear();
+  updateCommand("X");
+
+});
+
+// ==========================================
+// Repeat active command every 100 ms
+// ==========================================
+
+setInterval(function() {
+
+  if (currentKey !== "X") {
+    sendCommand(currentKey);
+  }
+
+}, 100);
+
+// ==========================================
+// On-screen button support
+// ==========================================
+
+["w", "a", "s", "d", "x"].forEach(id => {
+
+  let button = document.getElementById(id);
+
+  button.addEventListener("pointerdown", function(event) {
+
+    event.preventDefault();
+
+    if (id === "x") {
+
+      activeKeys.clear();
+      updateCommand("X");
+
+    } else {
+
+      updateCommand(id.toUpperCase());
+
+    }
+  });
+
+  button.addEventListener("pointerup", function() {
+    updateCommand("X");
+  });
+
+  button.addEventListener("pointercancel", function() {
+    updateCommand("X");
+  });
+
+});
+
+</script>
+
+</body>
+</html>

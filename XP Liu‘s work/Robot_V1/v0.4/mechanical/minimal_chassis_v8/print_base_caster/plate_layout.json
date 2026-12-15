@@ -1,0 +1,30 @@
+{
+  "M08_BASE_CASTER_A2L_AMS3": [
+    {
+      "part": "01_BASE_M08_integral_motor_snaps_no_phone",
+      "min": [
+        7,
+        11.5,
+        0
+      ],
+      "max": [
+        239.0,
+        308.5,
+        57.099998474121094
+      ]
+    },
+    {
+      "part": "03_CASTER_20mm_low_saddle",
+      "min": [
+        252,
+        25,
+        0
+      ],
+      "max": [
+        316.0,
+        71.0,
+        8.84999942779541
+      ]
+    }
+  ]
+}

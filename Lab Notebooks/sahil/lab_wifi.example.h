@@ -1,0 +1,3 @@
+#pragma once
+#define LAB_WIFI_SSID "YOUR_WIFI_SSID"
+#define LAB_WIFI_PASSWORD "YOUR_WIFI_PASSWORD"

@@ -1,0 +1,86 @@
+{
+  "last": "01_BASE_B_centered_PCB_sloped_front_supports",
+  "tested_body_pairs": 581,
+  "hits": [
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_TOF_5396_-32.8",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 2.380231259004454,
+      "bbox_mm": [
+        [
+          81.5,
+          10.25,
+          20.0
+        ],
+        [
+          106.9,
+          11.750000000000004,
+          32.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_TOF_5396_32.8",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 2.3802312590047525,
+      "bbox_mm": [
+        [
+          147.1,
+          10.25,
+          20.0
+        ],
+        [
+          172.5,
+          11.750000000000004,
+          32.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_CAMERA_front_outline",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 31.999999999999925,
+      "bbox_mm": [
+        [
+          113.5,
+          10.25,
+          12.000000000000002
+        ],
+        [
+          140.5,
+          11.75,
+          20.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_CAMERA_rear_outline",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 31.999999999995698,
+      "bbox_mm": [
+        [
+          113.5,
+          298.25,
+          6.000000000000002
+        ],
+        [
+          140.5,
+          299.75,
+          14.000000000000002
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    }
+  ]
+}

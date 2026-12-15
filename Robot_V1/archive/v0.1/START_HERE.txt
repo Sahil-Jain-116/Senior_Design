@@ -1,0 +1,31 @@
+Robot_V1 — ECE445 robot controller schematic v0.1
+Date: 2026-10-02; KiCad 10.0.6. Historical archive; not the current project.
+
+Open Robot_V1.kicad_pro, then Robot_V1.kicad_sch. Double-click a sheet box to enter a circuit.
+The original project used review/Robot_V1_schematic.pdf as its eight-page discussion preview and review/Design_review.html for design notes, procurement advice, and open questions. These paths describe the original layout; the archived preview is now alongside this file.
+
+This was the first robot design, separate from the earlier STM32_CAD assignment.
+No PCB layout or Gerbers existed at this snapshot; it was not fabrication-ready.
+ERC only checks connections under the current model; it does not establish hardware validation.
+The DevKit is represented by two sockets; its internal circuitry is outside the project's ERC model.
+GPIO.csv maps firmware pins; Connections.csv lists design connections.
+BOM_draft.csv covers one controller board, excluding the DevKit and external modules.
+Procurement_plan.csv includes external modules and staged purchasing quantities.
+
+Changes from the preceding written plan:
+1. SC16IS752IPW replaces TCA9535, providing two UWB UARTs and eight slow GPIOs.
+2. SN74LVC1G74 latches emergency disable; releasing the switch cannot automatically restart the motors.
+3. ToF XSHUT uses open-drain control to avoid applying 3.3 V directly to its 2.8 V domain.
+4. USB/battery isolation requires manually removing a jumper; it is not automatic power selection.
+
+Remove J5 before USB programming. Never connect powered USB with J5 closed.
+USB alone powers the DevKit, not necessarily the peripherals.
+Sensor harnesses follow this schematic; verify vendor harnesses before connection.
+
+Confirm battery-plate current rating; converter dropout, continuous output, and reverse-energy tolerance;
+UWB 3.3 V supply and peak current; camera adapter supply/pinout; actual DevKit row spacing;
+F1 holder footprint; driver thermal pad; and loaded motor starting capability.
+
+Original generator: tools/build_schematic.py (archived here as build_schematic.py). Regeneration overwrites schematics.
+Before regenerating after manual KiCad edits, copy the project or update the generator too.
+Original verification tool: tools/verify_netlist.py, operating on the actual KiCad-exported netlist.

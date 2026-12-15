@@ -1,0 +1,422 @@
+{
+  "integrated_uwb_access_overlap_mm3": {
+    "left_plug": 0.0,
+    "left_cable_turn": 0.0,
+    "left_back_pins": 0.0,
+    "left_board_entry": 0.0,
+    "right_plug": 0.0,
+    "right_cable_turn": 0.0,
+    "right_back_pins": 0.0,
+    "right_board_entry": 0.0
+  },
+  "units": "mm and mm3",
+  "service_and_hardware": {
+    "M13_caster_saddle": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "FIT0007_photo_reference": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "ear_ties": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_BATTERY_fit_inferred83p6x43_height71": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "REF_CAMERA_front_outline": {
+      "chassis": 32.0,
+      "lid": 0.0
+    },
+    "REF_CAMERA_rear_outline": {
+      "chassis": 32.0,
+      "lid": 0.0
+    },
+    "REF_CONVERTER_metal_70x39x1": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "REF_FIT0450_OFFICIAL_-1": {
+      "chassis": 48.445,
+      "lid": 0.0
+    },
+    "REF_FIT0450_OFFICIAL_1": {
+      "chassis": 48.445,
+      "lid": 0.0
+    },
+    "REF_PCB_ACTUAL_v04_incomplete_population": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_TOF_5396_-32.8": {
+      "chassis": 2.3808,
+      "lid": 0.0
+    },
+    "REF_TOF_5396_32.8": {
+      "chassis": 2.3808,
+      "lid": 0.0
+    },
+    "REF_UWB_-1_antenna": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_UWB_-1_carrier": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "REF_UWB_1_antenna": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_UWB_1_carrier": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "REF_WHEEL_-1_D65_W25_hub_offset_provisional": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_WHEEL_1_D65_W25_hub_offset_provisional": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J17": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J18": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J8": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J21": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J14": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J12": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J15": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J13": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J20": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J22": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J23": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J24": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP3": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP4": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_SW1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_SW2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J3": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J9": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J10": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_ESP32_ANTENNA": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_MOTOR_PLUG_right": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_MOTOR_PLUG_left": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOF_right_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOF_left_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_CAM_front_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_CAM_rear_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J10": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J3": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J9": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "M12_tag_rear_right": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "M12_tag_right": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "M12_tag_rear_left": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "M12_tag_left": {
+      "chassis": 0.0,
+      "lid": 0.0
+    }
+  },
+  "increased_over_M12": {},
+  "lid_release_samples_mm": {
+    "0": {},
+    "0.2": {},
+    "0.5": {},
+    "1": {},
+    "1.5": {},
+    "2": {},
+    "2.5": {},
+    "3": {},
+    "3.2": {},
+    "3.5": {},
+    "4": {},
+    "5": {},
+    "6": {},
+    "10": {},
+    "20": {},
+    "40": {},
+    "65": {},
+    "90": {},
+    "100": {}
+  },
+  "tag_continuous_100mm_extraction": {
+    "rear_right": {},
+    "right": {},
+    "rear_left": {},
+    "left": {}
+  },
+  "base_to_lid_brep_overlap_mm3": 0.0,
+  "front_board_and_header_insertion_mm3": {
+    "REF_TOF_5396_-32.8": 0.0,
+    "REF_TOF_5396_32.8": 0.0,
+    "REF_CLEAR_TOF_right_headers": 0.0,
+    "REF_CLEAR_TOF_left_headers": 0.0
+  },
+  "camera_installation": {
+    "front": {
+      "swept_overlap_mm3": {
+        "PCB": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "headers": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lens_envelope": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "offsets_mm": [
+        [
+          0,
+          14,
+          100
+        ],
+        [
+          0,
+          14,
+          9
+        ],
+        [
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "lens_bounds_mm": [
+        [
+          117,
+          37.4,
+          25
+        ],
+        [
+          137,
+          47.4,
+          45
+        ]
+      ]
+    },
+    "rear": {
+      "swept_overlap_mm3": {
+        "PCB": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "headers": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "lens_envelope": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "offsets_mm": [
+        [
+          0,
+          -14,
+          100
+        ],
+        [
+          0,
+          -14,
+          9
+        ],
+        [
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "lens_bounds_mm": [
+        [
+          117,
+          294.1189255673391,
+          23.5
+        ],
+        [
+          137,
+          304.1189255673391,
+          43.5
+        ]
+      ]
+    }
+  },
+  "motor_stop_025mm_expanded_top_entry_overlap_mm3": {
+    "-1": 0.0,
+    "1": 0.0
+  },
+  "motor_side_pad_top_entry_mm3": {
+    "-1": 0.0,
+    "1": 0.0
+  },
+  "front_motor_tie_route_overlap_mm3": {
+    "-1": 0.0,
+    "1": 0.0
+  },
+  "rear_motor_tie_route_overlap_mm3": {
+    "-1": 0.0,
+    "1": 0.0
+  },
+  "rear_tie_forward_005mm_shoulder_witness_mm3": {
+    "-1": {
+      "wheel": 0.100006,
+      "inboard": 0.0
+    },
+    "1": {
+      "wheel": 0.100006,
+      "inboard": 0.0
+    }
+  },
+  "motor_front_trial_nominal_interference_mm3": {
+    "REF_FIT0450_OFFICIAL_-1": 48.4358691394591,
+    "REF_FIT0450_OFFICIAL_1": 48.43586159561528
+  },
+  "rear_stop_mesh_tangency_overlap_mm3": {
+    "REF_FIT0450_OFFICIAL_-1": 0.009124620558149962,
+    "REF_FIT0450_OFFICIAL_1": 0.009124958372733971
+  },
+  "fitted_can_inboard_shift_mm": 0.6699999999999999,
+  "limits": "Nominal CAD assembly, PCB outlines, header envelopes and provisional camera lens envelopes. Rear camera installed before the mainboard. Snap forces and printed fit have not been measured."
+}

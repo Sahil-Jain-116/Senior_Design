@@ -1,0 +1,23 @@
+[0.016s] HOST command=b
+[0.188s] abort() was called at PC 0x420a8bda on core 1
+[0.203s] Backtrace: 0x40377d5a:0x3fceb470 0x4037fff9:0x3fceb490 0x40385fad:0x3fceb4b0 0x420a8bda:0x3fceb530 0x420a8a23:0x3fceb550 0x4203bf99:0x3fceb570 0x42010f5c:0x3fceb5a0 0x4200c23e:0x3fceb600 0x42004341:0x3fceb630 0x42004939:0x3fceb670 0x420118f9:0x3fcebc50
+[0.203s] ELF file SHA256: 8c3f01ea2ee5c8ca
+[0.203s] Rebooting...
+[0.203s] ESP-ROM:esp32s3-20210327
+[0.203s] Build:Mar 27 2021
+[0.203s] rst:0xc (RTC_SW_CPU_RST),boot:0x8 (SPI_FAST_FLASH_BOOT)
+[0.203s] Saved PC:0x420ecc6a
+[0.203s] SPIWP:0xee
+[0.203s] mode:DIO, clock div:1
+[0.203s] load:0x3fce3808,len:0x41c
+[0.203s] load:0x403c9700,len:0x9a8
+[0.203s] load:0x403cc700,len:0x28ac
+[0.203s] entry 0x403c98b8
+[1.219s] ECE445-NET-TEST-v2: motor request and PWM held LOW
+[1.219s] Commands: i=info r=reset w=Wi-Fi reconnect b=BLE enable
+[1.219s] SELFTEST ram=1 heap=1 nvs=1 sketch_md5_read=1 i2c_devices=0 i2c_errors=0
+[1.281s] HB count=1 uptime_ms=1082 wifi=6 heap=247128 reset=PANIC adc_mv=1411
+[2.484s] HB co
+[3.281s] unt=2 uptime_ms=2082 wifi=6 heap=247320 reset=PANIC adc_mv=1411
+[3.281s] HB count=3 uptime_ms=3083 wifi=0 heap=246572 reset=PANIC adc_mv=1409
+[3.484s] WIFI_CONNECTED ip=192.168.31.35 rssi=-20 bssid=88:C3:97:F7:12:5B

@@ -1,0 +1,340 @@
+[
+  {
+    "file": "R07_CHASSIS_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "01_chassis",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R07_SHELL_LEFT_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_side_panel_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R07_SHELL_RIGHT_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_side_panel_1",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R07_SHELL_FRONT_REAR_01.3mf",
+    "parts": 2,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "23_rear_panel",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "22_front_panel",
+        "x_mm": 8,
+        "y_mm": 186
+      }
+    ]
+  },
+  {
+    "file": "R07_ROOF_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "21_flat_roof_windshield",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R07_HOOD_CAPS_01.3mf",
+    "parts": 3,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "24_uwb_cap_-95",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "24_uwb_cap_95",
+        "x_mm": 64,
+        "y_mm": 8
+      },
+      {
+        "part": "26_flat_hood",
+        "x_mm": 8,
+        "y_mm": 62
+      }
+    ]
+  },
+  {
+    "file": "R07_BRACKETS_01.3mf",
+    "parts": 8,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "16_front_flat_plate",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "17_uwb_planar_rib_-1",
+        "x_mm": 95,
+        "y_mm": 8
+      },
+      {
+        "part": "17_uwb_planar_rib_1",
+        "x_mm": 8,
+        "y_mm": 122
+      },
+      {
+        "part": "06_phone_flat_tray",
+        "x_mm": 130,
+        "y_mm": 122
+      },
+      {
+        "part": "05_phone_planar_rib",
+        "x_mm": 8,
+        "y_mm": 192.5
+      },
+      {
+        "part": "18_uwb_flat_seat_-1",
+        "x_mm": 147,
+        "y_mm": 192.5
+      },
+      {
+        "part": "18_uwb_flat_seat_1",
+        "x_mm": 194,
+        "y_mm": 192.5
+      },
+      {
+        "part": "16_front_planar_rib",
+        "x_mm": 8,
+        "y_mm": 255.0
+      }
+    ]
+  },
+  {
+    "file": "R07_POWER_01.3mf",
+    "parts": 5,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "03_flat_power_tray",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "04_power_foot_-88",
+        "x_mm": 196,
+        "y_mm": 8
+      },
+      {
+        "part": "04_power_foot_74",
+        "x_mm": 220.6,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_power_-88",
+        "x_mm": 245.2,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_power_74",
+        "x_mm": 280.2,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R07_RUNNING_01.3mf",
+    "parts": 3,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "02_flat_wheel_guard_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "02_flat_wheel_guard_1",
+        "x_mm": 51,
+        "y_mm": 8
+      },
+      {
+        "part": "11_caster_tie_spacer",
+        "x_mm": 94,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R07_LOCAL_SUPPORT_FITTINGS_01.3mf",
+    "parts": 14,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "09_motor_saddle_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "09_motor_saddle_1",
+        "x_mm": 56,
+        "y_mm": 8
+      },
+      {
+        "part": "16_rear_esp_bridge",
+        "x_mm": 104,
+        "y_mm": 8
+      },
+      {
+        "part": "19_shell_latch_-1",
+        "x_mm": 151,
+        "y_mm": 8
+      },
+      {
+        "part": "19_shell_latch_1",
+        "x_mm": 173.3,
+        "y_mm": 8
+      },
+      {
+        "part": "16_switch_cradle",
+        "x_mm": 195.60000000000002,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_switch",
+        "x_mm": 234.60000000000002,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_shell_latch_-1",
+        "x_mm": 251.60000000000002,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_shell_latch_1",
+        "x_mm": 268.6,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_-1_-90",
+        "x_mm": 285.6,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_-1_-8",
+        "x_mm": 8,
+        "y_mm": 106
+      },
+      {
+        "part": "KEY_motor_1_-90",
+        "x_mm": 45,
+        "y_mm": 106
+      },
+      {
+        "part": "KEY_motor_1_-8",
+        "x_mm": 82,
+        "y_mm": 106
+      },
+      {
+        "part": "KEY_rear_esp",
+        "x_mm": 119,
+        "y_mm": 106
+      }
+    ]
+  },
+  {
+    "file": "R07_PIN_AND_CORNER_TRIAL_01.3mf",
+    "parts": 11,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "FIT_corner_front",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_corner_side",
+        "x_mm": 32,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_planar_socket_20",
+        "x_mm": 116,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_planar_socket_30",
+        "x_mm": 144,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_planar_socket_40",
+        "x_mm": 172,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_chamfered_tag_rail",
+        "x_mm": 200,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_filament_horizontal_190",
+        "x_mm": 258,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_filament_horizontal_200",
+        "x_mm": 282,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_filament_horizontal_210",
+        "x_mm": 306,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_filament_horizontal_220",
+        "x_mm": 8,
+        "y_mm": 92
+      },
+      {
+        "part": "FIT_planar_tab",
+        "x_mm": 32,
+        "y_mm": 92
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "measured_mm": 149,
+  "reference": "Axle center, measured by operator",
+  "start": [
+    9393,
+    -13377
+  ],
+  "end": [
+    12163,
+    -16137
+  ],
+  "nominal_counts_rev": 3840,
+  "source": "straight-20261202-021615.json"
+}

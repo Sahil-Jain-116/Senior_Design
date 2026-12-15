@@ -1,0 +1,1468 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-29T18:02:31",
+    "ignored_checks": [],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.7",
+    "schematic_parity": [
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C2",
+                    "pos": {
+                        "x": 89.0,
+                        "y": 141.0
+                    },
+                    "uuid": "f8432381-2e0f-43b4-bcd8-f397b8e70353"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J1",
+                    "pos": {
+                        "x": 62.0,
+                        "y": 162.0
+                    },
+                    "uuid": "95d3cb0a-984c-490c-806c-eaa13dacf34a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J2",
+                    "pos": {
+                        "x": 77.0,
+                        "y": 162.0
+                    },
+                    "uuid": "5cf8d03a-6b57-4873-9dd7-3dcfff3ee428"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J3",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 162.0
+                    },
+                    "uuid": "26921317-4291-4293-9398-ec81b39a625c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:DFR0570_REV4_01_PhotoFit_SMD 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 PS1",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 151.0
+                    },
+                    "uuid": "59d59119-767b-4de3-bfe5-0c0f73901545"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:DFR0753_CK1408_V2_PhotoFit_SMD 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 PS2",
+                    "pos": {
+                        "x": 165.5,
+                        "y": 153.0
+                    },
+                    "uuid": "183bc2f9-6125-4fde-ae72-15aa70423ba8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_0805_2012Metric 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C29",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 53.0
+                    },
+                    "uuid": "627ccb2e-7893-4c1a-9189-3d6dda8e6c71"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C30",
+                    "pos": {
+                        "x": 68.0,
+                        "y": 56.5
+                    },
+                    "uuid": "b9cbb724-6761-46ae-9a49-fc7b90de4d68"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C33",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 64.0
+                    },
+                    "uuid": "e5813638-6248-4590-a58a-a4fb2dc88f2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x05_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J20",
+                    "pos": {
+                        "x": 128.0,
+                        "y": 79.0
+                    },
+                    "uuid": "f21948cd-4f8b-4107-9afb-d6f9f495116e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R29",
+                    "pos": {
+                        "x": 73.0,
+                        "y": 77.0
+                    },
+                    "uuid": "234fb403-85e5-4293-a495-8bcc57869820"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R30",
+                    "pos": {
+                        "x": 87.0,
+                        "y": 77.0
+                    },
+                    "uuid": "d6b20076-1ab5-40d6-8fa0-f0e1d4ee93a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:RF_Module__ESP32-S3-WROOM-1 与符号的封装筛选规则 (ESP32?S3?WROOM?1*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 U9",
+                    "pos": {
+                        "x": 82.0,
+                        "y": 57.0
+                    },
+                    "uuid": "8181f54f-5b0b-4c5c-9439-52f6ec5e281c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_USB__USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal 与符号的封装筛选规则 (USB*C*Receptacle*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J21",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 73.0
+                    },
+                    "uuid": "5814ff47-f674-453c-8e55-19ccf37a2921"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Package_TO_SOT_SMD__SOT-23 与符号的封装筛选规则 (SOT?23*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 Q5",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 86.0
+                    },
+                    "uuid": "d4e5c72c-f7b8-42ed-becb-bff9965151ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R31",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 80.0
+                    },
+                    "uuid": "9c9fe25e-d7b7-4558-b96d-be075604c09b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R32",
+                    "pos": {
+                        "x": 58.0,
+                        "y": 83.0
+                    },
+                    "uuid": "81888b9b-dd4e-48f5-bde1-94b131ef3660"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R33",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 67.0
+                    },
+                    "uuid": "02d22f6d-cf71-4369-977d-cb39843f22e6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R34",
+                    "pos": {
+                        "x": 69.0,
+                        "y": 69.5
+                    },
+                    "uuid": "b7713396-d4c8-497b-be23-ee8f1bde84fc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R35",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 80.0
+                    },
+                    "uuid": "d1862f86-72fc-488f-afc0-c386ecfd7fad"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R36",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 86.0
+                    },
+                    "uuid": "6c55bdac-abf0-4fd4-980d-c34ad0fedabd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R37",
+                    "pos": {
+                        "x": 61.0,
+                        "y": 91.0
+                    },
+                    "uuid": "d7d05bbc-1e55-4db5-9b9f-05a73c24d91d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_0805_2012Metric 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C5",
+                    "pos": {
+                        "x": 77.0,
+                        "y": 116.0
+                    },
+                    "uuid": "1eb37c91-b82d-41a8-a7bf-e6f1512a194c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C6",
+                    "pos": {
+                        "x": 80.5,
+                        "y": 120.0
+                    },
+                    "uuid": "56d6d2f4-ddf0-4931-beb2-64bfe09f3eae"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C7",
+                    "pos": {
+                        "x": 77.0,
+                        "y": 125.0
+                    },
+                    "uuid": "f6886799-4e43-45d1-9576-47a52cf375ef"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C9",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 125.0
+                    },
+                    "uuid": "4f96ce96-9c47-405c-8a45-0c7a2965ee33"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J9",
+                    "pos": {
+                        "x": 56.0,
+                        "y": 131.0
+                    },
+                    "uuid": "c90be2fb-86a4-40fe-8170-55d4aef2d361"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R5",
+                    "pos": {
+                        "x": 63.0,
+                        "y": 120.0
+                    },
+                    "uuid": "8a74d72d-73c2-46e5-9f96-7cba1c5d5785"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R6",
+                    "pos": {
+                        "x": 59.0,
+                        "y": 110.0
+                    },
+                    "uuid": "f8b3dab3-e1ce-4c7e-946c-2c4386687aad"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R41",
+                    "pos": {
+                        "x": 67.0,
+                        "y": 137.0
+                    },
+                    "uuid": "acc4f297-99ac-4bf4-a594-50212e14a300"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R43",
+                    "pos": {
+                        "x": 81.0,
+                        "y": 137.0
+                    },
+                    "uuid": "32cfeb46-ca0b-4892-836a-5dd1ba7f2b7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_0805_2012Metric 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C10",
+                    "pos": {
+                        "x": 177.0,
+                        "y": 116.0
+                    },
+                    "uuid": "30cf3603-f557-4973-8a5d-fcaa929a3f3b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C11",
+                    "pos": {
+                        "x": 180.5,
+                        "y": 120.0
+                    },
+                    "uuid": "347b8bfb-7402-4e19-8ba5-3370719bd8f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C12",
+                    "pos": {
+                        "x": 177.0,
+                        "y": 125.0
+                    },
+                    "uuid": "0ff3aefa-1f23-4e7f-8e67-495a0ed5b56f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C14",
+                    "pos": {
+                        "x": 163.0,
+                        "y": 125.0
+                    },
+                    "uuid": "02b37067-4f35-48ba-aa84-77ff71c13959"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:TerminalBlock_Phoenix__TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J10",
+                    "pos": {
+                        "x": 184.0,
+                        "y": 133.0
+                    },
+                    "uuid": "cf8d0a56-4e6a-4f1e-b497-cf668edf2512"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R7",
+                    "pos": {
+                        "x": 163.0,
+                        "y": 120.0
+                    },
+                    "uuid": "7a88a4e8-024e-416d-8193-7078265f354a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R8",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 108.0
+                    },
+                    "uuid": "37f6c904-5c2f-43c1-a1e7-5d95f1535528"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R28",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 113.0
+                    },
+                    "uuid": "5e8b4d5e-f69d-471f-b3dd-69b142b7e893"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R42",
+                    "pos": {
+                        "x": 149.0,
+                        "y": 118.0
+                    },
+                    "uuid": "983d6f03-d87c-4808-bd90-8074a26c1d6a"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_0805_2012Metric 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C21",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 59.0
+                    },
+                    "uuid": "286f2223-6059-43b2-8ba7-1856baf6ae24"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J8",
+                    "pos": {
+                        "x": 147.0,
+                        "y": 58.0
+                    },
+                    "uuid": "ef91111a-c459-4383-bb2a-94d8adc98a1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J14",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 81.0
+                    },
+                    "uuid": "3962d5d8-ce29-46a9-ba46-9394c8acd38b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x06_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J15",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 68.0
+                    },
+                    "uuid": "7413f8d6-c4f7-4bfe-a21a-7c1b387136b7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x07_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J17",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 55.0
+                    },
+                    "uuid": "fa89986b-0d23-417e-bf51-815569074f15"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x07_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J18",
+                    "pos": {
+                        "x": 165.0,
+                        "y": 55.0
+                    },
+                    "uuid": "f2dd4c54-b1f2-4462-bedf-df450aab5e12"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Package_TO_SOT_SMD__SOT-23 与符号的封装筛选规则 (SOT?23*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 Q1",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 64.0
+                    },
+                    "uuid": "b5898863-7afd-42f7-91f9-528cfaea9c9b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Package_TO_SOT_SMD__SOT-23 与符号的封装筛选规则 (SOT?23*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 Q2",
+                    "pos": {
+                        "x": 172.0,
+                        "y": 64.0
+                    },
+                    "uuid": "15bf42a4-20ab-4987-aa2f-be416a32ed7d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Package_TO_SOT_SMD__SOT-23 与符号的封装筛选规则 (SOT?23*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 Q3",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 88.0
+                    },
+                    "uuid": "47bda90e-0a8a-4ebf-b3fc-833a9160cb1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Package_TO_SOT_SMD__SOT-23 与符号的封装筛选规则 (SOT?23*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 Q4",
+                    "pos": {
+                        "x": 174.0,
+                        "y": 88.0
+                    },
+                    "uuid": "64b14265-d25a-4431-a86c-fe60c0b1543b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R1",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 70.0
+                    },
+                    "uuid": "4fdb6605-ba95-4cf6-bcac-05bc25d95f81"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R2",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 74.0
+                    },
+                    "uuid": "abe5f787-f71c-4e6e-92e4-7518dbafdd84"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R16",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 70.0
+                    },
+                    "uuid": "949f999c-23f2-4e29-b319-36e520b6e9cd"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R17",
+                    "pos": {
+                        "x": 162.0,
+                        "y": 70.0
+                    },
+                    "uuid": "897c7b81-4191-4a35-9797-f6ff8d280698"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R18",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 93.0
+                    },
+                    "uuid": "b80390b5-99ea-4beb-a0ef-29701cb661e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R19",
+                    "pos": {
+                        "x": 162.0,
+                        "y": 93.0
+                    },
+                    "uuid": "08266e41-af2f-46b7-b9a7-753ecd8f40b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C16",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 98.0
+                    },
+                    "uuid": "0965799b-20a3-4fcf-8191-3415a0a8c12e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J12",
+                    "pos": {
+                        "x": 54.0,
+                        "y": 108.0
+                    },
+                    "uuid": "79f6d662-bfcd-41fe-83f9-d17750c3c3b9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x04_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J13",
+                    "pos": {
+                        "x": 186.0,
+                        "y": 98.0
+                    },
+                    "uuid": "ee3cc9b0-dba2-4952-b7f9-12dd9b2297d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R11",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 98.0
+                    },
+                    "uuid": "1417c0d6-8520-4271-a4e4-e656be2d4254"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R12",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 103.0
+                    },
+                    "uuid": "43f96e44-75c8-4214-b4f0-9ed141bf8894"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R13",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 98.0
+                    },
+                    "uuid": "cd0766db-a57a-4260-a2a8-215d5f9438e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R14",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 103.0
+                    },
+                    "uuid": "00e4769a-f924-48e6-88e5-195618fb18f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Package_SO__TSSOP-14_4.4x5mm_P0.65mm 与符号的封装筛选规则 (DIP*W7.62mm*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 U5",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 103.0
+                    },
+                    "uuid": "583ec3e7-e47e-411b-8a5a-d2aaebbc78cf"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C22",
+                    "pos": {
+                        "x": 80.0,
+                        "y": 103.0
+                    },
+                    "uuid": "970dff70-d913-47a8-9824-51c3aefd0b63"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C35",
+                    "pos": {
+                        "x": 85.0,
+                        "y": 89.0
+                    },
+                    "uuid": "e2b40fe1-cf79-48aa-8b5f-9d6e2cca66ab"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C39",
+                    "pos": {
+                        "x": 131.0,
+                        "y": 118.0
+                    },
+                    "uuid": "0db451cb-58d1-44be-9b39-04ab2644506f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R3",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 121.0
+                    },
+                    "uuid": "cb242b46-ce7c-4291-989c-495c51519951"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_THT__R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R10",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 125.0
+                    },
+                    "uuid": "f091825d-2ca5-4d8b-823c-aea0fcfa71f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R22",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 95.0
+                    },
+                    "uuid": "391de2c9-e8f6-4cfe-b2b7-2377e57f23f5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R23",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 103.0
+                    },
+                    "uuid": "6834c641-4e20-439c-9e6f-b545172530d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R46",
+                    "pos": {
+                        "x": 77.0,
+                        "y": 84.0
+                    },
+                    "uuid": "5596ad50-e13a-47c6-9f10-0a6cc3112748"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R47",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 100.0
+                    },
+                    "uuid": "69387d5c-0681-43bd-994c-2b3103c0a8bc"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R64",
+                    "pos": {
+                        "x": 92.0,
+                        "y": 92.0
+                    },
+                    "uuid": "56131c3b-c507-4d7c-8306-44e476666108"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R65",
+                    "pos": {
+                        "x": 74.0,
+                        "y": 99.0
+                    },
+                    "uuid": "4822c7c6-a896-4d9b-ab19-b00c12e9a5e5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Package_TO_SOT_SMD__SOT-23-5 与符号的封装筛选规则 (SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 U18",
+                    "pos": {
+                        "x": 125.0,
+                        "y": 118.0
+                    },
+                    "uuid": "8daed660-6340-4bd5-b3c1-837fd5fa2e09"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_0805_2012Metric 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C34",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 106.0
+                    },
+                    "uuid": "93700912-9033-4e0f-81f6-3b34a4b6280d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C36",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 99.0
+                    },
+                    "uuid": "ef246824-fb6c-485b-93b5-2e908a2f1de6"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_1206_3216Metric_Pad1.33x1.80mm_HandSolder 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C37",
+                    "pos": {
+                        "x": 154.0,
+                        "y": 99.0
+                    },
+                    "uuid": "8afb917d-50f9-42d1-8ed9-381b6e3f4540"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Capacitor_SMD__C_0805_2012Metric 与符号的封装筛选规则 (C_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 C40",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 108.0
+                    },
+                    "uuid": "f391c1f3-60b0-450f-8dac-119a91dbce54"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x05_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J22",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 90.0
+                    },
+                    "uuid": "a05a7b81-b47c-4e54-bcdd-a6021acccec7"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x05_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J23",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 90.0
+                    },
+                    "uuid": "47649985-a6d5-4234-86dd-8443601d8683"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 JP1",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 112.0
+                    },
+                    "uuid": "0a4f1869-802d-4fe3-b0d7-ea2ce59cd874"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 JP2",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 114.0
+                    },
+                    "uuid": "3b155fdd-f9f4-4b5b-9dcd-41e83686dcf3"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_2x03_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_2x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 JP3",
+                    "pos": {
+                        "x": 95.0,
+                        "y": 100.0
+                    },
+                    "uuid": "dc9d66fb-b8cf-47c6-b9a0-c7e39c7a3aa9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R66",
+                    "pos": {
+                        "x": 118.0,
+                        "y": 109.0
+                    },
+                    "uuid": "2343e0b0-bf6e-46a7-96e3-07f2aa783ad5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Resistor_SMD__R_0805_2012Metric_Pad1.20x1.40mm_HandSolder 与符号的封装筛选规则 (R_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 R67",
+                    "pos": {
+                        "x": 154.0,
+                        "y": 109.0
+                    },
+                    "uuid": "5180754d-f286-40b9-8384-0d520518d14e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x03_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 J24",
+                    "pos": {
+                        "x": 126.0,
+                        "y": 134.0
+                    },
+                    "uuid": "52750042-0c5e-4901-a47f-f73c049d5b75"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Robot_V1:Connector_PinHeader_2.54mm__PinHeader_1x02_P2.54mm_Vertical 与符号的封装筛选规则 (Connector*:*_1x??_*) 不匹配",
+            "items": [
+                {
+                    "description": "封装 JP4",
+                    "pos": {
+                        "x": 114.0,
+                        "y": 134.0
+                    },
+                    "uuid": "37910089-2b80-4d99-9829-d8040fb75745"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_filters_mismatch"
+        }
+    ],
+    "source": "Robot_V1.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "走线 [+3V3] (B.Cu), 长度: 2.6039 mm",
+                    "pos": {
+                        "x": 65.8412,
+                        "y": 125.7208
+                    },
+                    "uuid": "446b0daa-6de2-4887-9dc6-403518b45ca8"
+                },
+                {
+                    "description": "过孔 [+3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 64.0,
+                        "y": 127.5625
+                    },
+                    "uuid": "a21be042-a175-4962-94af-0bdf1f597fc5"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "走线 [+3V3] (B.Cu), 长度: 2.5821 mm",
+                    "pos": {
+                        "x": 165.8258,
+                        "y": 125.7362
+                    },
+                    "uuid": "a5540fbe-82fb-4d5d-b98d-db39af8df32c"
+                },
+                {
+                    "description": "过孔 [+3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 164.0,
+                        "y": 127.5625
+                    },
+                    "uuid": "412f5bda-d8d6-4068-89c9-3a2528865594"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "走线 [+3V3] (In2.Cu), 长度: 1.3435 mm",
+                    "pos": {
+                        "x": 127.088,
+                        "y": 119.0
+                    },
+                    "uuid": "258113ab-c7b3-4bb8-ab8d-01544072143e"
+                },
+                {
+                    "description": "过孔 [+3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 126.1375,
+                        "y": 118.05
+                    },
+                    "uuid": "a5670716-46e1-4039-b418-277d8f75d4e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "走线 [+3V3] (In2.Cu), 长度: 3.3500 mm",
+                    "pos": {
+                        "x": 130.438,
+                        "y": 119.0
+                    },
+                    "uuid": "b95ea3d9-a3a8-4bbe-b1a3-28b22de9f8cd"
+                },
+                {
+                    "description": "过孔 [+3V3] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 130.4375,
+                        "y": 119.0
+                    },
+                    "uuid": "3fefcd4f-9c2a-4161-a48f-fa7519f4649a"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "items": [
+                {
+                    "description": "走线 [RESET_OK] (B.Cu), 长度: 1.4000 mm",
+                    "pos": {
+                        "x": 104.58,
+                        "y": 65.649998
+                    },
+                    "uuid": "4e8e1a7c-4c5e-4c94-9e39-ff275eacf73e"
+                },
+                {
+                    "description": "过孔 [RESET_OK] (F.Cu - B.Cu)",
+                    "pos": {
+                        "x": 104.58,
+                        "y": 65.649999
+                    },
+                    "uuid": "fb21d184-9a67-4ca0-b8bc-b1a3fcfeaa2d"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_not_centered_on_via"
+        }
+    ]
+}

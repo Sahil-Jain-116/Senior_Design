@@ -1,0 +1,101 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-10-08T17:00:03",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.6",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199",
+            "violations": []
+        },
+        {
+            "path": "/01 - Battery and external power modules/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/30542f3d-d007-53b4-be60-ddfef570a934",
+            "violations": []
+        },
+        {
+            "path": "/02 - ESP32-S3-N16 and reset/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/abc62353-a56a-5848-9a50-f83ddee0ca12",
+            "violations": []
+        },
+        {
+            "path": "/03 - Data-only USB and VBUS detection/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/b056dfe4-0b5f-56c7-80e4-ab3c337cc6e0",
+            "violations": []
+        },
+        {
+            "path": "/04 - Left DRV8874 motor stage/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/d50b0980-c00f-5323-b06f-cfdd006d8d4d",
+            "violations": []
+        },
+        {
+            "path": "/05 - Right DRV8874 motor stage/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/e2f37332-6259-59e7-8885-2c6c52e08686",
+            "violations": []
+        },
+        {
+            "path": "/06 - Hardware watchdog and latched motor enable/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/80bc7933-ccb1-59f8-b0dd-392f412634ec",
+            "violations": []
+        },
+        {
+            "path": "/07 - Dual UWB and ToF/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/6c8ccb9a-7692-5b4b-b0de-51e19ef5f5c4",
+            "violations": []
+        },
+        {
+            "path": "/08 - Dual independent camera expansion/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/d2529e25-b415-58ba-8d7b-74fd646d6f68",
+            "violations": []
+        },
+        {
+            "path": "/09 - Encoder level conversion/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/227b7c54-550c-527b-b909-2ae9b7f57ec1",
+            "violations": []
+        },
+        {
+            "path": "/10 - ADC1 voltage and current feedback/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/166d4d89-a7f8-5dd9-803b-67d435c8ce0f",
+            "violations": []
+        },
+        {
+            "path": "/11 - ADC powered-off isolation/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/af5f339d-3cea-5868-9dae-fa486b0cdf23",
+            "violations": []
+        },
+        {
+            "path": "/12 - UWB powered-off isolation/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/bdfeb839-886e-53ba-9068-2641259a6e5f",
+            "violations": []
+        },
+        {
+            "path": "/13 - I2C/debug isolation and rail qualification/",
+            "uuid_path": "/f396bfa0-7eeb-5317-82b3-cf0790627199/9d2e962e-f5db-52e3-a13b-a1ff41f98f52",
+            "violations": []
+        }
+    ],
+    "source": "Robot_V1.kicad_sch"
+}

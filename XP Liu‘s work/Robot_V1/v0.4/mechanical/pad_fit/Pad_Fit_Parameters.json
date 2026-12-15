@@ -1,0 +1,290 @@
+{
+  "units": "mm",
+  "revision": "PAD-FIT2",
+  "modules": [
+    {
+      "name": "DFR0570_REV4_01",
+      "width": 22,
+      "depth": 16,
+      "dimensions_source": "User caliper/ruler dimensions, 2026-10-22",
+      "photo": "User_modules_back.jpg",
+      "bottom_view_corners_px": [
+        [
+          516,
+          645
+        ],
+        [
+          768,
+          655
+        ],
+        [
+          756,
+          842
+        ],
+        [
+          506,
+          831
+        ]
+      ],
+      "bottom_feature_pixels": [
+        [
+          541,
+          664
+        ],
+        [
+          539,
+          693
+        ],
+        [
+          533,
+          786
+        ],
+        [
+          531,
+          814
+        ],
+        [
+          742,
+          674
+        ],
+        [
+          741,
+          703
+        ],
+        [
+          737,
+          795
+        ],
+        [
+          735,
+          824
+        ]
+      ],
+      "pixel_to_bottom_mm": [
+        [
+          0.08650408086952083,
+          0.004650757035995769,
+          -47.63584401689001
+        ],
+        [
+          -0.003336978401455682,
+          0.08409185571668308,
+          -52.517366082109454
+        ],
+        [
+          2.4423107720965143e-05,
+          -3.935578616059879e-05,
+          1.0
+        ]
+      ],
+      "top_view_features": [
+        {
+          "label": "VIN",
+          "x": 19.72,
+          "y": 1.53
+        },
+        {
+          "label": "VIN",
+          "x": 19.76,
+          "y": 4.02
+        },
+        {
+          "label": "GND_IN",
+          "x": 19.83,
+          "y": 12.02
+        },
+        {
+          "label": "GND_IN",
+          "x": 19.88,
+          "y": 14.44
+        },
+        {
+          "label": "VOUT",
+          "x": 2.15,
+          "y": 1.7
+        },
+        {
+          "label": "VOUT",
+          "x": 2.08,
+          "y": 4.17
+        },
+        {
+          "label": "GND_OUT",
+          "x": 1.92,
+          "y": 12.04
+        },
+        {
+          "label": "GND_OUT",
+          "x": 1.93,
+          "y": 14.53
+        }
+      ],
+      "pads": [
+        {
+          "pin": "1",
+          "net": "VIN",
+          "x": 21.05,
+          "y": 2.8,
+          "w": 5.1,
+          "h": 5.5
+        },
+        {
+          "pin": "2",
+          "net": "GND_IN",
+          "x": 21.05,
+          "y": 13.2,
+          "w": 5.1,
+          "h": 5.5
+        },
+        {
+          "pin": "3",
+          "net": "VOUT",
+          "x": 0.95,
+          "y": 2.8,
+          "w": 5.1,
+          "h": 5.5
+        },
+        {
+          "pin": "4",
+          "net": "GND_OUT",
+          "x": 0.95,
+          "y": 13.2,
+          "w": 5.1,
+          "h": 5.5
+        }
+      ],
+      "estimated_feature_uncertainty_mm": 0.3,
+      "physical_fit_status": "Awaiting user print test",
+      "top_view": "Mirror bottom photograph horizontally; origin at module top-left"
+    },
+    {
+      "name": "DFR0753_CK1408_V2",
+      "width": 24.5,
+      "depth": 20,
+      "dimensions_source": "User caliper/ruler dimensions, 2026-10-22",
+      "photo": "DFRobot_DFR0753_back.jpg",
+      "bottom_view_corners_px": [
+        [
+          347,
+          158
+        ],
+        [
+          1216,
+          158
+        ],
+        [
+          1216,
+          875
+        ],
+        [
+          349,
+          875
+        ]
+      ],
+      "bottom_feature_pixels": [
+        [
+          700,
+          160
+        ],
+        [
+          884,
+          160
+        ],
+        [
+          975,
+          160
+        ],
+        [
+          1159,
+          160
+        ],
+        [
+          387,
+          871
+        ]
+      ],
+      "pixel_to_bottom_mm": [
+        [
+          0.028179034278756922,
+          -7.860260607742473e-05,
+          -9.765705682968418
+        ],
+        [
+          -5.763390495843997e-19,
+          0.02781569774250107,
+          -4.394880243315169
+        ],
+        [
+          -1.1398754233622086e-19,
+          -3.2082696358132485e-06,
+          1.0
+        ]
+      ],
+      "top_view_features": [
+        {
+          "label": "VOUT",
+          "x": 14.55,
+          "y": 0.06
+        },
+        {
+          "label": "GND",
+          "x": 9.36,
+          "y": 0.06
+        },
+        {
+          "label": "GND",
+          "x": 6.79,
+          "y": 0.06
+        },
+        {
+          "label": "VIN",
+          "x": 1.61,
+          "y": 0.06
+        },
+        {
+          "label": "UNVERIFIED_SUPPORT",
+          "x": 23.43,
+          "y": 19.89
+        }
+      ],
+      "pads": [
+        {
+          "pin": "1",
+          "net": "VIN",
+          "x": 1.6,
+          "y": 0.7,
+          "w": 3.2,
+          "h": 4.2
+        },
+        {
+          "pin": "2",
+          "net": "GND",
+          "x": 6.8,
+          "y": 0.7,
+          "w": 2.4,
+          "h": 4.2
+        },
+        {
+          "pin": "4",
+          "net": "GND",
+          "x": 9.4,
+          "y": 0.7,
+          "w": 2.4,
+          "h": 4.2
+        },
+        {
+          "pin": "3",
+          "net": "VOUT",
+          "x": 14.6,
+          "y": 0.7,
+          "w": 3.2,
+          "h": 4.2
+        }
+      ],
+      "estimated_feature_uncertainty_mm": 0.3,
+      "physical_fit_status": "Awaiting user print test",
+      "top_view": "Mirror bottom photograph horizontally; origin at module top-left"
+    }
+  ],
+  "note": "User-authorized photo-estimated test geometry. Not a dimensional release until printed fit is checked."
+}

@@ -1,0 +1,38 @@
+{
+  "printed_parts": 14,
+  "watertight_parts": 14,
+  "native_interferences": 0,
+  "active_feature_errors": 0,
+  "reopened_pcb_substrate_bounds_mm": [
+    [
+      [
+        56.99999999999999,
+        94.0,
+        52.0
+      ],
+      [
+        197.0,
+        214.0,
+        53.51
+      ]
+    ]
+  ],
+  "locked_rail_checks_passed": 20,
+  "tag_files_unchanged": 46,
+  "front_tags": 0,
+  "side_tags": 2,
+  "rear_tags": 2,
+  "power_trial_parts": 3,
+  "new_print_submitted": true,
+  "physical_fit_status": "V3 sensor slots too loose; V4 1.6 mm trial pending. Caster/hub/CG and cables remain physical checks",
+  "sensor_trial_parts": 2,
+  "trial_print_total_parts": 2,
+  "full_chassis_print_submitted": false,
+  "trial_print_status_file": "../sensor_fit_v4/slicing_status.json",
+  "full_chassis_print_release": false,
+  "native_archive_sensor_slot_mm": 1.6,
+  "sensor_slot_revision": "sensor_slot_v4_applied.json",
+  "next_sensor_fit_trial": "../sensor_fit_v6/native_revision.json",
+  "sensor_v5_chassis_integration": "pending physical trial; current chassis remains V4",
+  "sensor_v6_chassis_integration": "pending physical trial; V6 no sensor tie holes; current chassis remains V4"
+}

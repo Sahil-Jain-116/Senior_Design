@@ -1,0 +1,181 @@
+[
+  {
+    "file": "R10_CHASSIS_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "01_chassis",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R10_ONE_PIECE_SHELL_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_integrated_shell",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R10_FRONT_TAG_CAP_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "26_front_tag_cap",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R10_SERVICE_STRIP_CAPS_01.3mf",
+    "parts": 3,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "27_tag_service_strip",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "24_uwb_cap_-95",
+        "x_mm": 266.2,
+        "y_mm": 8
+      },
+      {
+        "part": "24_uwb_cap_95",
+        "x_mm": 8,
+        "y_mm": 151.1
+      }
+    ]
+  },
+  {
+    "file": "R10_BRACKETS_01.3mf",
+    "parts": 2,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "17_uwb_straight_post_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "17_uwb_straight_post_1",
+        "x_mm": 58,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R10_RUNNING_01.3mf",
+    "parts": 3,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "02_flat_wheel_guard_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "02_flat_wheel_guard_1",
+        "x_mm": 51,
+        "y_mm": 8
+      },
+      {
+        "part": "11_caster_tie_spacer",
+        "x_mm": 94,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R10_LOCAL_SUPPORT_FITTINGS_01.3mf",
+    "parts": 8,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "09_motor_saddle_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "09_motor_saddle_1",
+        "x_mm": 56,
+        "y_mm": 8
+      },
+      {
+        "part": "16_rear_esp_bridge",
+        "x_mm": 104,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_-1_-90",
+        "x_mm": 151,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_-1_-8",
+        "x_mm": 188,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_1_-90",
+        "x_mm": 225,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_1_-8",
+        "x_mm": 262,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_rear_esp",
+        "x_mm": 8,
+        "y_mm": 106
+      }
+    ]
+  },
+  {
+    "file": "R10_FIT_TRIAL_01.3mf",
+    "parts": 4,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "FIT_pin_bore_gauge",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_integral_latch",
+        "x_mm": 76,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_tag_loading_port",
+        "x_mm": 102.3,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_tof_frame",
+        "x_mm": 120.3,
+        "y_mm": 8
+      }
+    ]
+  }
+]

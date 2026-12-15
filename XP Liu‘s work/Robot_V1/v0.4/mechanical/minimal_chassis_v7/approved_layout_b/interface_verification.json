@@ -1,0 +1,319 @@
+{
+  "battery_cavity_mm": [
+    83.79999542236328,
+    43.5
+  ],
+  "battery_cable_exit_mm": 16.0,
+  "sensor_slots": [
+    {
+      "sensor": "ToF right",
+      "lateral_mm": 25.79999542236328,
+      "thickness_gap_mm": 1.3999996185302734
+    },
+    {
+      "sensor": "ToF left",
+      "lateral_mm": 25.800003051757812,
+      "thickness_gap_mm": 1.3999996185302734
+    },
+    {
+      "sensor": "Front ESP",
+      "lateral_mm": 27.29999542236328,
+      "thickness_gap_mm": 1.0
+    },
+    {
+      "sensor": "Rear ESP",
+      "lateral_mm": 27.29999542236328,
+      "thickness_gap_mm": 1.0
+    }
+  ],
+  "phone_exterior_grooves": [
+    {
+      "shoe": "right",
+      "height_mm": 3.0,
+      "depth_mm": 1.1999969482421875,
+      "remaining_wall_mm": 2.8000030517578125,
+      "bottom_z_mm": 32,
+      "through_hole": false
+    },
+    {
+      "shoe": "right",
+      "height_mm": 3.0,
+      "depth_mm": 1.1999969482421875,
+      "remaining_wall_mm": 2.8000030517578125,
+      "bottom_z_mm": 58,
+      "through_hole": false
+    },
+    {
+      "shoe": "left",
+      "height_mm": 3.0,
+      "depth_mm": 1.1999969482421875,
+      "remaining_wall_mm": 2.8000030517578125,
+      "bottom_z_mm": 32,
+      "through_hole": false
+    },
+    {
+      "shoe": "left",
+      "height_mm": 3.0,
+      "depth_mm": 1.1999969482421875,
+      "remaining_wall_mm": 2.8000030517578125,
+      "bottom_z_mm": 58,
+      "through_hole": false
+    }
+  ],
+  "pcb_and_battery_centerline_x_mm": 127,
+  "uwb": [
+    {
+      "name": "REF_UWB_-1_carrier",
+      "matrix_mm": [
+        -2.220446049250313e-16,
+        -1.0000000000000002,
+        0.0,
+        235.00000000000014,
+        1.0000000000000002,
+        -2.220446049250313e-16,
+        0.0,
+        232.00000000000006,
+        0.0,
+        0.0,
+        1.0,
+        -60.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "native_world_bounds_mm": [
+        [
+          38.000000000000114,
+          251.0,
+          30.0
+        ],
+        [
+          39.600000000000115,
+          283.00000000000006,
+          70.0
+        ]
+      ]
+    },
+    {
+      "name": "REF_UWB_-1_antenna",
+      "matrix_mm": [
+        -2.220446049250313e-16,
+        -1.0000000000000002,
+        0.0,
+        235.00000000000014,
+        1.0000000000000002,
+        -2.220446049250313e-16,
+        0.0,
+        232.00000000000006,
+        0.0,
+        0.0,
+        1.0,
+        -60.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "native_world_bounds_mm": [
+        [
+          38.000000000000114,
+          259.0,
+          70.0
+        ],
+        [
+          39.600000000000115,
+          275.00000000000006,
+          80.5
+        ]
+      ]
+    },
+    {
+      "name": "REF_UWB_1_carrier",
+      "matrix_mm": [
+        -2.220446049250313e-16,
+        -1.0000000000000002,
+        0.0,
+        419.0000000000003,
+        1.0000000000000002,
+        -2.220446049250313e-16,
+        0.0,
+        48.000000000000014,
+        0.0,
+        0.0,
+        1.0,
+        -60.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "native_world_bounds_mm": [
+        [
+          222.0000000000002,
+          251.0,
+          30.0
+        ],
+        [
+          223.6000000000002,
+          283.0,
+          70.0
+        ]
+      ]
+    },
+    {
+      "name": "REF_UWB_1_antenna",
+      "matrix_mm": [
+        -2.220446049250313e-16,
+        -1.0000000000000002,
+        0.0,
+        419.0000000000003,
+        1.0000000000000002,
+        -2.220446049250313e-16,
+        0.0,
+        48.000000000000014,
+        0.0,
+        0.0,
+        1.0,
+        -60.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "native_world_bounds_mm": [
+        [
+          222.0000000000002,
+          259.0,
+          70.0
+        ],
+        [
+          223.6000000000002,
+          275.0,
+          80.5
+        ]
+      ]
+    }
+  ],
+  "feature_errors": 0,
+  "expected_experimental_sensor_interferences": [
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_TOF_5396_-32.8",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 2.380231259004454,
+      "bbox_mm": [
+        [
+          81.5,
+          10.25,
+          20.0
+        ],
+        [
+          106.9,
+          11.750000000000004,
+          32.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_TOF_5396_32.8",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 2.3802312590047525,
+      "bbox_mm": [
+        [
+          147.1,
+          10.25,
+          20.0
+        ],
+        [
+          172.5,
+          11.750000000000004,
+          32.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_CAMERA_front_outline",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 31.999999999999925,
+      "bbox_mm": [
+        [
+          113.5,
+          10.25,
+          12.000000000000002
+        ],
+        [
+          140.5,
+          11.75,
+          20.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_B_centered_PCB_sloped_front_supports",
+      "b": "REF_CAMERA_rear_outline",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 31.999999999995698,
+      "bbox_mm": [
+        [
+          113.5,
+          298.25,
+          6.000000000000002
+        ],
+        [
+          140.5,
+          299.75,
+          14.000000000000002
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    }
+  ],
+  "rf_proximity_review": [
+    {
+      "a": "REF_CLEAR_ESP32_ANTENNA",
+      "b": "REF_BATTERY_fit_inferred83p6x43_height71",
+      "body_a": "Body1",
+      "body_b": "Body1",
+      "volume_mm3": 2026.3499999999817,
+      "bbox_mm": [
+        [
+          141.0,
+          138.25,
+          53.6
+        ],
+        [
+          148.50000000000006,
+          150.09999999999997,
+          76.4
+        ]
+      ],
+      "scope": "service vs other hardware"
+    }
+  ],
+  "unexpected_interferences": [],
+  "pcb_substrate_bounds_mm": [
+    [
+      [
+        56.99999999999999,
+        159.0,
+        52.0
+      ],
+      [
+        197.0,
+        279.0,
+        53.51
+      ]
+    ]
+  ],
+  "native_body_pairs": 584
+}

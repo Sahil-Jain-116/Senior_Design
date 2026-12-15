@@ -1,0 +1,17 @@
+DRV8874 vendor-model 100pct stall probe
+.include "C:/Users/xpliu/ECE445/ECE445/Robot_V1/v0.4/review/preflight/sources/DRV8874_TRANS.lib"
+Vvm vm 0 6
+Vref ref 0 3.3
+Ven en 0 3.3
+Vph ph 0 3.3
+Vsleep sleep 0 PWL(0 0 1m 0 1.001m 3.3)
+Rfault ref fault 10k
+Rip ip 0 4.7k
+Cfly cph cpl 22n
+Ccp cp vm 100n
+Cbulk vm 0 470u
+Xdrv cph cpl en 0 0 ip fault sleep o1 o2 0 0 ph 0 cp vm ref DRV8874_TRANS
+Rm o1 ml 2.142857
+Lm ml o2 500u
+.options method=gear reltol=0.003
+.end

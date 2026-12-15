@@ -1,0 +1,188 @@
+[
+  {
+    "id": 0,
+    "robot": "A",
+    "face": "right",
+    "origin_legacy_mm": [
+      -113,
+      100
+    ],
+    "angle_deg": 270,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true,
+    "source": "Reuse original front small Tag, remapped to right side"
+  },
+  {
+    "id": 6,
+    "robot": "B",
+    "face": "right",
+    "origin_legacy_mm": [
+      -113,
+      100
+    ],
+    "angle_deg": 270,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true,
+    "source": "Reuse original front small Tag, remapped to right side"
+  },
+  {
+    "id": 12,
+    "robot": "C",
+    "face": "right",
+    "origin_legacy_mm": [
+      -113,
+      100
+    ],
+    "angle_deg": 270,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true,
+    "source": "Reuse original front small Tag, remapped to right side"
+  },
+  {
+    "id": 3,
+    "robot": "A",
+    "face": "rear_right",
+    "origin_legacy_mm": [
+      -60,
+      156
+    ],
+    "angle_deg": 180,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": true,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true
+  },
+  {
+    "id": 9,
+    "robot": "B",
+    "face": "rear_right",
+    "origin_legacy_mm": [
+      -60,
+      156
+    ],
+    "angle_deg": 180,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": true,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true
+  },
+  {
+    "id": 15,
+    "robot": "C",
+    "face": "rear_right",
+    "origin_legacy_mm": [
+      -60,
+      156
+    ],
+    "angle_deg": 180,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": true,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true
+  },
+  {
+    "id": 4,
+    "robot": "A",
+    "face": "rear_left",
+    "origin_legacy_mm": [
+      60,
+      156
+    ],
+    "angle_deg": 180,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": true,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true
+  },
+  {
+    "id": 10,
+    "robot": "B",
+    "face": "rear_left",
+    "origin_legacy_mm": [
+      60,
+      156
+    ],
+    "angle_deg": 180,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": true,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true
+  },
+  {
+    "id": 16,
+    "robot": "C",
+    "face": "rear_left",
+    "origin_legacy_mm": [
+      60,
+      156
+    ],
+    "angle_deg": 180,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": true,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true
+  },
+  {
+    "id": 1,
+    "robot": "A",
+    "face": "left",
+    "origin_legacy_mm": [
+      113,
+      100
+    ],
+    "angle_deg": 90,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true,
+    "source": "Reuse original front small Tag, remapped to left side"
+  },
+  {
+    "id": 7,
+    "robot": "B",
+    "face": "left",
+    "origin_legacy_mm": [
+      113,
+      100
+    ],
+    "angle_deg": 90,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true,
+    "source": "Reuse original front small Tag, remapped to left side"
+  },
+  {
+    "id": 13,
+    "robot": "C",
+    "face": "left",
+    "origin_legacy_mm": [
+      113,
+      100
+    ],
+    "angle_deg": 90,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": true,
+    "source": "Reuse original front small Tag, remapped to left side"
+  }
+]

@@ -1,0 +1,1149 @@
+[
+  {
+    "name": "02_pcb_-66_-76",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -70.5,
+      -80.5,
+      4
+    ],
+    "dimensions_mm": [
+      9,
+      9,
+      10
+    ],
+    "volume_mm3": 536.4983855443526,
+    "triangles": 256,
+    "note": ""
+  },
+  {
+    "name": "02_pcb_-66_36",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -70.5,
+      31.5,
+      4
+    ],
+    "dimensions_mm": [
+      9,
+      9,
+      10
+    ],
+    "volume_mm3": 536.4983855443523,
+    "triangles": 256,
+    "note": ""
+  },
+  {
+    "name": "02_pcb_66_-76",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      61.5,
+      -80.5,
+      4
+    ],
+    "dimensions_mm": [
+      9,
+      9,
+      10
+    ],
+    "volume_mm3": 536.4983855443526,
+    "triangles": 256,
+    "note": ""
+  },
+  {
+    "name": "02_pcb_66_36",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      61.5,
+      31.5,
+      4
+    ],
+    "dimensions_mm": [
+      9,
+      9,
+      10
+    ],
+    "volume_mm3": 536.4983855443523,
+    "triangles": 256,
+    "note": ""
+  },
+  {
+    "name": "09_motor_saddle_left",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -74,
+      -94,
+      -30
+    ],
+    "dimensions_mm": [
+      40,
+      90,
+      30
+    ],
+    "volume_mm3": 43505.50334097718,
+    "triangles": 490,
+    "note": "PROVISIONAL 32.4 mm wide strap cradle. Verify encoder clearance and axle location before printing the base."
+  },
+  {
+    "name": "18_wheel_arch_-1",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -110,
+      12,
+      -25.5
+    ],
+    "dimensions_mm": [
+      36.5,
+      80,
+      21.5
+    ],
+    "volume_mm3": 12955.526589258121,
+    "triangles": 384,
+    "note": "Roof down; check tire runout and hub insertion. Nominal tire roof clearance 5 mm."
+  },
+  {
+    "name": "10_motor_saddle_right",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      34,
+      -94,
+      -30
+    ],
+    "dimensions_mm": [
+      40,
+      90,
+      30
+    ],
+    "volume_mm3": 43505.50334097717,
+    "triangles": 490,
+    "note": "PROVISIONAL 32.4 mm wide strap cradle. Verify encoder clearance and axle location before printing the base."
+  },
+  {
+    "name": "18_wheel_arch_1",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      73.5,
+      12,
+      -25.5
+    ],
+    "dimensions_mm": [
+      36.5,
+      80,
+      21.5
+    ],
+    "volume_mm3": 12955.526589258121,
+    "triangles": 378,
+    "note": "Roof down; check tire runout and hub insertion. Nominal tire roof clearance 5 mm."
+  },
+  {
+    "name": "11_caster_spacer",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -27,
+      85,
+      -23.5
+    ],
+    "dimensions_mm": [
+      54,
+      28,
+      23.5
+    ],
+    "volume_mm3": 34451.35902099237,
+    "triangles": 436,
+    "note": "Nominal 23.5 mm. Adjust after measuring the motor axle below the chassis."
+  },
+  {
+    "name": "03_battery_tray",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -24,
+      33,
+      4
+    ],
+    "dimensions_mm": [
+      110,
+      88,
+      8
+    ],
+    "volume_mm3": 25019.443750221973,
+    "triangles": 1024,
+    "note": "104 x 82 mm usable. Verify NP-F plate; two straps and an insulating non-slip pad."
+  },
+  {
+    "name": "04_corner_-1_-1",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -108,
+      -180,
+      -123
+    ],
+    "dimensions_mm": [
+      12,
+      176,
+      12
+    ],
+    "volume_mm3": 23413.00222926779,
+    "triangles": 496,
+    "note": "Print on side; support rear UWB bracket if needed. M3 nuts AF 5.5-6 mm; dry-fit nut pockets."
+  },
+  {
+    "name": "04_corner_-1_1",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -108,
+      -180,
+      105
+    ],
+    "dimensions_mm": [
+      40,
+      176,
+      18
+    ],
+    "volume_mm3": 26693.998599149734,
+    "triangles": 1204,
+    "note": "Print on side; support rear UWB bracket if needed. M3 nuts AF 5.5-6 mm; dry-fit nut pockets."
+  },
+  {
+    "name": "04_corner_1_-1",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      96,
+      -180,
+      -123
+    ],
+    "dimensions_mm": [
+      12,
+      176,
+      12
+    ],
+    "volume_mm3": 23413.00222926779,
+    "triangles": 512,
+    "note": "Print on side; support rear UWB bracket if needed. M3 nuts AF 5.5-6 mm; dry-fit nut pockets."
+  },
+  {
+    "name": "04_corner_1_1",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      68,
+      -180,
+      105
+    ],
+    "dimensions_mm": [
+      40,
+      176,
+      18
+    ],
+    "volume_mm3": 26693.998599149734,
+    "triangles": 1220,
+    "note": "Print on side; support rear UWB bracket if needed. M3 nuts AF 5.5-6 mm; dry-fit nut pockets."
+  },
+  {
+    "name": "06_phone_cradle",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -73,
+      5,
+      103
+    ],
+    "dimensions_mm": [
+      100,
+      122,
+      23
+    ],
+    "volume_mm3": 52422.04133639086,
+    "triangles": 1128,
+    "note": "Print back flat. Use soft pads. Lens offset 23 mm is a preview assumption, not a measured camera location."
+  },
+  {
+    "name": "07_phone_jaw_left",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -67.5,
+      17,
+      107
+    ],
+    "dimensions_mm": [
+      17,
+      49,
+      16
+    ],
+    "volume_mm3": 5927.524593769678,
+    "triangles": 330,
+    "note": "Short front toe stays below tag rails; soft strap retains upper phone. Check buttons and case."
+  },
+  {
+    "name": "08_phone_jaw_right",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      4.5,
+      17,
+      107
+    ],
+    "dimensions_mm": [
+      17,
+      49,
+      16
+    ],
+    "volume_mm3": 5927.524593769678,
+    "triangles": 320,
+    "note": "Short front toe stays below tag rails; soft strap retains upper phone. Check buttons and case."
+  },
+  {
+    "name": "05_low_phone_spine",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -16,
+      4,
+      91
+    ],
+    "dimensions_mm": [
+      32,
+      109,
+      12
+    ],
+    "volume_mm3": 24750.098375078713,
+    "triangles": 548,
+    "note": "Two M3 carriage bolts through slots. Adjust actual main lens to X=0; strap and pad phone."
+  },
+  {
+    "name": "16_tof_left_seat",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -95,
+      4,
+      102
+    ],
+    "dimensions_mm": [
+      22,
+      33,
+      14.5
+    ],
+    "volume_mm3": 2138.6434453272586,
+    "triangles": 354,
+    "note": "Universal soft strap seat; measure actual header/lens depth and ensure unobstructed optics."
+  },
+  {
+    "name": "16_tof_right_seat",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      73,
+      4,
+      102
+    ],
+    "dimensions_mm": [
+      22,
+      33,
+      14.5
+    ],
+    "volume_mm3": 2138.6434453272586,
+    "triangles": 354,
+    "note": "Universal soft strap seat; measure actual header/lens depth and ensure unobstructed optics."
+  },
+  {
+    "name": "16_esp32cam_seat",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -25.5,
+      -53,
+      113.5
+    ],
+    "dimensions_mm": [
+      51,
+      46,
+      13.5
+    ],
+    "volume_mm3": 7695.8955039726625,
+    "triangles": 412,
+    "note": "Universal soft strap seat; measure actual header/lens depth and ensure unobstructed optics."
+  },
+  {
+    "name": "20_panel_front",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -112,
+      -67.5,
+      -2.4
+    ],
+    "dimensions_mm": [
+      224,
+      212,
+      10.4
+    ],
+    "volume_mm3": 85789.875,
+    "triangles": 246,
+    "note": "Exterior flat on bed. Integrated hidden slide guides; inspect short retaining-lip bridges."
+  },
+  {
+    "name": "FIT_slide_guide",
+    "per_robot": 0,
+    "three_robots": 0,
+    "print_origin_mm": [
+      -72,
+      35,
+      -2.4
+    ],
+    "dimensions_mm": [
+      144,
+      32,
+      8
+    ],
+    "volume_mm3": 5837.325,
+    "triangles": 76,
+    "note": "Fit coupon only; exterior down."
+  },
+  {
+    "name": "FIT_slide_card",
+    "per_robot": 0,
+    "three_robots": 0,
+    "print_origin_mm": [
+      -65.5,
+      -15,
+      0
+    ],
+    "dimensions_mm": [
+      131,
+      30,
+      3.2
+    ],
+    "volume_mm3": 12576,
+    "triangles": 12,
+    "note": "Fit coupon only; must slide by hand without force."
+  },
+  {
+    "name": "FIT_white_pocket",
+    "per_robot": 0,
+    "three_robots": 0,
+    "print_origin_mm": [
+      -12.5,
+      -12.5,
+      0
+    ],
+    "dimensions_mm": [
+      25,
+      25,
+      3.2
+    ],
+    "volume_mm3": 1803.392,
+    "triangles": 28,
+    "note": ""
+  },
+  {
+    "name": "FIT_black_inlay",
+    "per_robot": 0,
+    "three_robots": 0,
+    "print_origin_mm": [
+      -6.25,
+      -6.25,
+      0
+    ],
+    "dimensions_mm": [
+      12.5,
+      12.5,
+      1.2
+    ],
+    "volume_mm3": 187.5,
+    "triangles": 12,
+    "note": ""
+  },
+  {
+    "name": "20_panel_right",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -129.4,
+      -67.5,
+      -2.4
+    ],
+    "dimensions_mm": [
+      258.8,
+      212,
+      10.4
+    ],
+    "volume_mm3": 107182.515,
+    "triangles": 196,
+    "note": "Exterior flat on bed. Integrated hidden slide guides; inspect short retaining-lip bridges."
+  },
+  {
+    "name": "20_panel_rear",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -112,
+      -67.5,
+      -2.4
+    ],
+    "dimensions_mm": [
+      224,
+      212,
+      10.4
+    ],
+    "volume_mm3": 88057.5897562618,
+    "triangles": 470,
+    "note": "Exterior flat on bed. Integrated hidden slide guides; inspect short retaining-lip bridges."
+  },
+  {
+    "name": "20_panel_left",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -129.4,
+      -67.5,
+      -2.4
+    ],
+    "dimensions_mm": [
+      258.8,
+      212,
+      10.4
+    ],
+    "volume_mm3": 107095.91362569576,
+    "triangles": 328,
+    "note": "Exterior flat on bed. Integrated hidden slide guides; inspect short retaining-lip bridges."
+  },
+  {
+    "name": "21_roof",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -114.4,
+      -129.4,
+      -184
+    ],
+    "dimensions_mm": [
+      228.8,
+      258.8,
+      8
+    ],
+    "volume_mm3": 233302.4091875394,
+    "triangles": 852,
+    "note": "Roof exterior down. M3 x 12 nominal top fasteners; keep vents clear."
+  },
+  {
+    "name": "01_base",
+    "per_robot": 1,
+    "three_robots": 3,
+    "print_origin_mm": [
+      -112,
+      -127,
+      0
+    ],
+    "dimensions_mm": [
+      224,
+      254,
+      4
+    ],
+    "volume_mm3": 199801.64119033937,
+    "triangles": 4100,
+    "note": "224 x 254 mm. Print after motor/hub and caster fit coupon checks."
+  },
+  {
+    "name": "tag_00_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 0,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 45753.68,
+    "triangles": 220,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_00_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 0,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 8812.259999992848,
+    "triangles": 316,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_00_black_01",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 0,
+    "print_origin_mm": [
+      -25,
+      -12.5,
+      -1.2
+    ],
+    "dimensions_mm": [
+      12.5,
+      12.5,
+      1.2
+    ],
+    "volume_mm3": 187.35599999570846,
+    "triangles": 36,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_01_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 1,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 46498.928,
+    "triangles": 180,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_01_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 1,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 8249.90399999714,
+    "triangles": 316,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_02_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 2,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 45378.764,
+    "triangles": 196,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_02_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 2,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 9374.807999994278,
+    "triangles": 332,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_03_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 3,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 46307.18,
+    "triangles": 212,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_03_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 3,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 8437.115999988557,
+    "triangles": 368,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_04_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 4,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 46133.036,
+    "triangles": 164,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_04_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 4,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 8624.90399999714,
+    "triangles": 304,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_05_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 5,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 46682.06,
+    "triangles": 204,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_05_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 5,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 7874.759999992847,
+    "triangles": 332,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_05_black_01",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 5,
+    "print_origin_mm": [
+      0,
+      -12.5,
+      -1.2
+    ],
+    "dimensions_mm": [
+      12.5,
+      12.5,
+      1.2
+    ],
+    "volume_mm3": 187.45199999856948,
+    "triangles": 20,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_06_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 6,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 45365.684,
+    "triangles": 348,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_06_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 6,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 8624.375999981403,
+    "triangles": 368,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_06_black_01",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 6,
+    "print_origin_mm": [
+      0,
+      -12.5,
+      -1.2
+    ],
+    "dimensions_mm": [
+      25,
+      25,
+      1.2
+    ],
+    "volume_mm3": 562.3079999942779,
+    "triangles": 60,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_06_black_02",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 6,
+    "print_origin_mm": [
+      -25,
+      0,
+      -1.2
+    ],
+    "dimensions_mm": [
+      12.5,
+      12.5,
+      1.2
+    ],
+    "volume_mm3": 187.35599999570846,
+    "triangles": 36,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_07_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 7,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 45392.048,
+    "triangles": 180,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_07_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 7,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 9374.807999994278,
+    "triangles": 300,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_08_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 8,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 46686.560000000005,
+    "triangles": 212,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_08_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 8,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 7874.759999992847,
+    "triangles": 324,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_08_black_01",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 8,
+    "print_origin_mm": [
+      0,
+      -25,
+      -1.2
+    ],
+    "dimensions_mm": [
+      12.5,
+      12.5,
+      1.2
+    ],
+    "volume_mm3": 187.45199999856948,
+    "triangles": 20,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_09_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 9,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 45553.028,
+    "triangles": 268,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_09_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 9,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 9186.923999982833,
+    "triangles": 412,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_10_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 10,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 46311.572,
+    "triangles": 228,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_10_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 10,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 7687.259999992847,
+    "triangles": 296,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_10_black_01",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 10,
+    "print_origin_mm": [
+      -12.5,
+      -12.5,
+      -1.2
+    ],
+    "dimensions_mm": [
+      37.5,
+      25,
+      1.2
+    ],
+    "volume_mm3": 749.8559999957084,
+    "triangles": 60,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_11_white",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 11,
+    "print_origin_mm": [
+      -65.5,
+      -65.5,
+      -3.2
+    ],
+    "dimensions_mm": [
+      131,
+      131,
+      3.2
+    ],
+    "volume_mm3": 46869.452,
+    "triangles": 196,
+    "note": "White; 131 mm carrier, 125 mm quiet-zone field, 100 mm detection edge."
+  },
+  {
+    "name": "tag_11_black_00",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 11,
+    "print_origin_mm": [
+      -50,
+      -50,
+      -1.2
+    ],
+    "dimensions_mm": [
+      100,
+      100,
+      1.2
+    ],
+    "volume_mm3": 7687.307999994278,
+    "triangles": 320,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  },
+  {
+    "name": "tag_11_black_01",
+    "per_robot": null,
+    "three_robots": 1,
+    "tag_id": 11,
+    "print_origin_mm": [
+      12.5,
+      0,
+      -1.2
+    ],
+    "dimensions_mm": [
+      12.5,
+      12.5,
+      1.2
+    ],
+    "volume_mm3": 187.40399999713898,
+    "triangles": 28,
+    "note": "Matte black; bond in corresponding recess, flush face; retain code orientation."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "status": "Submitted via Bambu Studio LAN; printer acknowledged, homing toolhead",
+  "submitted_to_printer": true,
+  "printer": "A2L(LAN), Bambu Lab A2L 0.4 mm",
+  "job_name_observed": "POWER_FIT_V2_A2L_OFFLINE_REVIEW",
+  "filament": "PLA, Q3",
+  "layer_height_mm": 0.2,
+  "walls": 4,
+  "infill_percent": 25,
+  "supports": false,
+  "brim": false,
+  "slicer_total_seconds": 2223,
+  "slicer_material_g": 15.12,
+  "layers": 40,
+  "auto_bed_leveling": "On",
+  "flow_dynamics_calibration": "Auto",
+  "timelapse": "Off",
+  "observed_progress_percent": 0,
+  "observed_stage": "Homing toolhead",
+  "user_authorization": "User confirmed ready and requested printing on 2026-11-03",
+  "completion_confirmed": false
+}

@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1">
+
+<title>Senior Design Robot Controller</title>
+
+<style>
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 24px 12px;
+    background: #f2f5fa;
+    font-family: Arial, sans-serif;
+    color: #202938;
+    text-align: center;
+  }
+
+  .panel {
+    background: white;
+    max-width: 430px;
+    margin: auto;
+    padding: 24px;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px #00000012;
+  }
+
+  h2 {
+    margin: 0 0 8px;
+  }
+
+  .subtitle {
+    color: #64748b;
+    margin-bottom: 25px;
+  }
+
+  /* Joystick base */
+  #joystick {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    margin: 25px auto;
+    border: 3px solid #64748b;
+    border-radius: 50%;
+    background: #e2e8f0;
+
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    cursor: grab;
+    overflow: hidden;
+  }
+
+  #joystick.dragging {
+    cursor: grabbing;
+    border-color: #2563eb;
+  }
+
+  /* Center crosshair */
+  .crosshair {
+    position: absolute;
+    background: #94a3b8;
+    opacity: 0.45;
+    pointer-events: none;
+  }
+
+  .horizontal {
+    left: 0;
+    top: 50%;
+    width: 100%;
+    height: 1px;
+  }
+
+  .vertical {
+    left: 50%;
+    top: 0;
+    width: 1px;
+    height: 100%;
+  }
+
+  /* Movable joystick knob */
+  #stick {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 66px;
+    height: 66px;
+    border-radius: 50%;
+
+    background: #2563eb;
+    border: 3px solid white;
+    box-shadow: 0 4px 12px #0003;
+
+    transform: translate3d(-50%, -50%, 0);
+    will-change: transform;
+    pointer-events: none;
+  }
+
+  #stick.returning {
+    transition: transform 120ms ease-out;
+  }
+
+  .values {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .value {
+    background: #f1f5f9;
+    border-radius: 10px;
+    padding: 12px;
+  }
+
+  .value strong {
+    display: block;
+    font-size: 24px;
+    margin-top: 6px;
+  }
+
+  #stop {
+    width: 100%;
+    margin-top: 22px;
+    padding: 16px;
+    background: #dc2626;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+
+  #stop:active {
+    background: #991b1b;
+  }
+
+  #status {
+    margin-top: 18px;
+    font-weight: bold;
+    color: #64748b;
+  }
+
+  .note {
+    color: #64748b;
+    font-size: 13px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="panel">
+
+  <h2>Senior Design Leader Robot</h2>
+
+  <p class="subtitle">
+    Wireless Analog Joystick Controller
+  </p>
+
+  <p>Drag to control speed and steering</p>
+
+  <div id="joystick">
+    <div class="crosshair horizontal"></div>
+    <div class="crosshair vertical"></div>
+    <div id="stick"></div>
+  </div>
+
+  <div class="values">
+
+    <div class="value">
+      Throttle
+      <strong id="throttleValue">0%</strong>
+    </div>
+
+    <div class="value">
+      Steering
+      <strong id="steeringValue">0%</strong>
+    </div>
+
+    <div class="value">
+      Left Motor
+      <strong id="leftValue">0%</strong>
+    </div>
+
+    <div class="value">
+      Right Motor
+      <strong id="rightValue">0%</strong>
+    </div>
+
+  </div>
+
+  <button id="stop">STOP</button>
+
+  <p id="status">Initializing...</p>
+
+  <p class="note">
+    Joystick automatically returns to center.
+  </p>
+
+</div>
+
+<script>
+
+// ====================================
+// Configuration
+// ====================================
+
+const SEND_INTERVAL = 100;
+const DEADZONE = 0.08;
+
+// ====================================
+// Elements and State
+// ====================================
+
+const area = document.getElementById("joystick");
+const stick = document.getElementById("stick");
+const statusText = document.getElementById("status");
+
+let throttle = 0;
+let steering = 0;
+
+let stickX = 0;
+let stickY = 0;
+
+let dragging = false;
+let activePointer = null;
+
+let renderPending = false;
+let busy = false;
+
+let sequence = 0;
+
+const controllerID =
+  Math.random().toString(36).slice(2) +
+  Date.now().toString(36);
+
+const testMode = location.protocol === "file:";
+
+// ====================================
+// Smooth Visual Updates
+// ====================================
+
+function requestRender() {
+  if (renderPending) return;
+
+  renderPending = true;
+
+  requestAnimationFrame(() => {
+    renderPending = false;
+    renderJoystick();
+  });
+}
+
+function renderJoystick() {
+
+  stick.style.transform =
+    `translate3d(-50%, -50%, 0)
+     translate3d(${stickX}px, ${stickY}px, 0)`;
+
+  const leftRaw = throttle + steering;
+  const rightRaw = throttle - steering;
+
+  const scale = Math.max(
+    1,
+    Math.abs(leftRaw),
+    Math.abs(rightRaw)
+  );
+
+  document.getElementById("throttleValue").textContent =
+    Math.round(throttle * 100) + "%";
+
+  document.getElementById("steeringValue").textContent =
+    Math.round(steering * 100) + "%";
+
+  document.getElementById("leftValue").textContent =
+    Math.round(leftRaw / scale * 100) + "%";
+
+  document.getElementById("rightValue").textContent =
+    Math.round(rightRaw / scale * 100) + "%";
+}
+
+// ====================================
+// Update Joystick From Pointer
+// ====================================
+
+function updateJoystick(event) {
+
+  const rect = area.getBoundingClientRect();
+
+  const cx = rect.left + rect.width / 2;
+  const cy = rect.top + rect.height / 2;
+
+  // Allow room for the knob at the edge
+  const radius = rect.width / 2 - 38;
+
+  let dx = event.clientX - cx;
+  let dy = event.clientY - cy;
+
+  const distance = Math.hypot(dx, dy);
+
+  // Constrain movement to circle
+  if (distance > radius) {
+    dx = dx / distance * radius;
+    dy = dy / distance * radius;
+  }
+
+  stickX = dx;
+  stickY = dy;
+
+  steering = dx / radius;
+  throttle = -dy / radius;
+
+  // Apply deadzone
+  if (Math.abs(throttle) < DEADZONE) {
+    throttle = 0;
+  }
+
+  if (Math.abs(steering) < DEADZONE) {
+    steering = 0;
+  }
+
+  requestRender();
+}
+
+// ====================================
+// Reset Joystick
+// ====================================
+
+function resetJoystick() {
+
+  dragging = false;
+  activePointer = null;
+
+  throttle = 0;
+  steering = 0;
+
+  stickX = 0;
+  stickY = 0;
+
+  area.classList.remove("dragging");
+  stick.classList.add("returning");
+
+  requestRender();
+}
+
+// ====================================
+// Pointer Events
+// ====================================
+
+area.addEventListener("pointerdown", event => {
+
+  if (dragging) return;
+
+  event.preventDefault();
+
+  dragging = true;
+  activePointer = event.pointerId;
+
+  stick.classList.remove("returning");
+  area.classList.add("dragging");
+
+  area.setPointerCapture(event.pointerId);
+
+  updateJoystick(event);
+});
+
+area.addEventListener("pointermove", event => {
+
+  if (!dragging ||
+      event.pointerId !== activePointer) {
+    return;
+  }
+
+  updateJoystick(event);
+});
+
+function finishPointer(event) {
+
+  if (event.pointerId !== activePointer) {
+    return;
+  }
+
+  resetJoystick();
+}
+
+area.addEventListener("pointerup", finishPointer);
+area.addEventListener("pointercancel", finishPointer);
+
+area.addEventListener("lostpointercapture", event => {
+  if (event.pointerId === activePointer) {
+    resetJoystick();
+  }
+});
+
+// ====================================
+// STOP Button and Page Safety
+// ====================================
+
+document.getElementById("stop").addEventListener(
+  "pointerdown", () => {
+    resetJoystick();
+  }
+);
+
+document.getElementById("stop").addEventListener(
+  "click", resetJoystick
+);
+
+window.addEventListener("blur", resetJoystick);
+
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) {
+    resetJoystick();
+  }
+});
+
+// ====================================
+// Wi-Fi Communication
+// ====================================
+
+async function sendCommand() {
+
+  // Local HTML testing
+  if (testMode) {
+    statusText.textContent = "HTML Test Mode";
+    statusText.style.color = "#2563eb";
+    return;
+  }
+
+  // Only one HTTP request in flight
+  if (busy || document.hidden) return;
+
+  busy = true;
+
+  const seq = ++sequence;
+
+  const url =
+    `/drive?t=${throttle.toFixed(3)}` +
+    `&s=${steering.toFixed(3)}` +
+    `&seq=${seq}` +
+    `&id=${controllerID}`;
+
+  try {
+
+    const response = await fetch(url, {
+      cache: "no-store",
+      signal: AbortSignal.timeout(400)
+    });
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const ack = await response.text();
+
+    statusText.textContent =
+      "ESP32 Connected | ACK: " + ack;
+
+    statusText.style.color = "#15803d";
+
+  } catch (error) {
+
+    resetJoystick();
+
+    statusText.textContent =
+      "Connection error - STOP";
+
+    statusText.style.color = "#dc2626";
+
+  } finally {
+    busy = false;
+  }
+}
+
+// Network updates are separate from rendering
+setInterval(sendCommand, SEND_INTERVAL);
+
+// Initialize
+requestRender();
+sendCommand();
+
+</script>
+</body>
+</html>

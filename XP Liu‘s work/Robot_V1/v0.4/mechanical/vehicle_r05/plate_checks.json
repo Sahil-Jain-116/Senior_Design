@@ -1,0 +1,666 @@
+[
+  {
+    "file": "STRUCTURE_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_side_right",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "STRUCTURE_02.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_side_left",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "STRUCTURE_03.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "01_base",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "STRUCTURE_04.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "21_roof",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "STRUCTURE_05.3mf",
+    "parts": 5,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_rear",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "04_corner_-1_1",
+        "x_mm": 261.2,
+        "y_mm": 8
+      },
+      {
+        "part": "04_corner_1_1",
+        "x_mm": 281.2,
+        "y_mm": 8
+      },
+      {
+        "part": "20_front_fascia",
+        "x_mm": 8,
+        "y_mm": 186
+      },
+      {
+        "part": "05_landscape_bridge",
+        "x_mm": 261.2,
+        "y_mm": 186
+      }
+    ]
+  },
+  {
+    "file": "STRUCTURE_06.3mf",
+    "parts": 15,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "09_motor_saddle_left",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "10_motor_saddle_right",
+        "x_mm": 56,
+        "y_mm": 8
+      },
+      {
+        "part": "03_power_cassette",
+        "x_mm": 104,
+        "y_mm": 8
+      },
+      {
+        "part": "04_corner_-1_-1",
+        "x_mm": 285,
+        "y_mm": 8
+      },
+      {
+        "part": "04_corner_1_-1",
+        "x_mm": 305,
+        "y_mm": 8
+      },
+      {
+        "part": "18_wheel_arch_-1",
+        "x_mm": 8,
+        "y_mm": 106
+      },
+      {
+        "part": "18_wheel_arch_1",
+        "x_mm": 57.5,
+        "y_mm": 106
+      },
+      {
+        "part": "06_landscape_cradle",
+        "x_mm": 107.0,
+        "y_mm": 106
+      },
+      {
+        "part": "17_uwb_mount_-95",
+        "x_mm": 8,
+        "y_mm": 194
+      },
+      {
+        "part": "18_uwb_cap_-95",
+        "x_mm": 60,
+        "y_mm": 194
+      },
+      {
+        "part": "17_uwb_mount_95",
+        "x_mm": 112,
+        "y_mm": 194
+      },
+      {
+        "part": "18_uwb_cap_95",
+        "x_mm": 164,
+        "y_mm": 194
+      },
+      {
+        "part": "26_hood",
+        "x_mm": 8,
+        "y_mm": 258
+      },
+      {
+        "part": "07_landscape_jaw_negative_x",
+        "x_mm": 266,
+        "y_mm": 258
+      },
+      {
+        "part": "08_landscape_jaw_positive_x",
+        "x_mm": 291,
+        "y_mm": 258
+      }
+    ]
+  },
+  {
+    "file": "STRUCTURE_07.3mf",
+    "parts": 9,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "16_esp32cam_seat",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "16_esp32cam_front_seat",
+        "x_mm": 67,
+        "y_mm": 8
+      },
+      {
+        "part": "16_tof_left_seat",
+        "x_mm": 126,
+        "y_mm": 8
+      },
+      {
+        "part": "16_tof_right_seat",
+        "x_mm": 157,
+        "y_mm": 8
+      },
+      {
+        "part": "11_caster_spacer",
+        "x_mm": 188,
+        "y_mm": 8
+      },
+      {
+        "part": "02_pcb_-66_-76",
+        "x_mm": 250,
+        "y_mm": 8
+      },
+      {
+        "part": "02_pcb_-66_36",
+        "x_mm": 267,
+        "y_mm": 8
+      },
+      {
+        "part": "02_pcb_66_-76",
+        "x_mm": 284,
+        "y_mm": 8
+      },
+      {
+        "part": "02_pcb_66_36",
+        "x_mm": 301,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "DARK_TRIM_01.3mf",
+    "parts": 4,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "25_window_right",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "25_window_left",
+        "x_mm": 46,
+        "y_mm": 8
+      },
+      {
+        "part": "22_windshield_panel",
+        "x_mm": 8,
+        "y_mm": 88
+      },
+      {
+        "part": "23_front_bumper",
+        "x_mm": 8,
+        "y_mm": 161.91500000000002
+      }
+    ]
+  },
+  {
+    "file": "FIRST_FIT_01.3mf",
+    "parts": 15,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "05_landscape_bridge",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "09_motor_saddle_left",
+        "x_mm": 48,
+        "y_mm": 8
+      },
+      {
+        "part": "03_power_cassette",
+        "x_mm": 96,
+        "y_mm": 8
+      },
+      {
+        "part": "06_landscape_cradle",
+        "x_mm": 8,
+        "y_mm": 137
+      },
+      {
+        "part": "17_uwb_mount_95",
+        "x_mm": 190,
+        "y_mm": 137
+      },
+      {
+        "part": "18_uwb_cap_95",
+        "x_mm": 242,
+        "y_mm": 137
+      },
+      {
+        "part": "07_landscape_jaw_negative_x",
+        "x_mm": 294,
+        "y_mm": 137
+      },
+      {
+        "part": "08_landscape_jaw_positive_x",
+        "x_mm": 8,
+        "y_mm": 203
+      },
+      {
+        "part": "16_esp32cam_seat",
+        "x_mm": 33,
+        "y_mm": 203
+      },
+      {
+        "part": "16_esp32cam_front_seat",
+        "x_mm": 92,
+        "y_mm": 203
+      },
+      {
+        "part": "FIT_slide_guide",
+        "x_mm": 151,
+        "y_mm": 203
+      },
+      {
+        "part": "OPTION_camera_blank",
+        "x_mm": 8,
+        "y_mm": 261
+      },
+      {
+        "part": "FIT_slide_card",
+        "x_mm": 70,
+        "y_mm": 261
+      },
+      {
+        "part": "11_caster_spacer",
+        "x_mm": 184,
+        "y_mm": 261
+      },
+      {
+        "part": "FIT_white_pocket",
+        "x_mm": 246,
+        "y_mm": 261
+      }
+    ]
+  },
+  {
+    "file": "FIRST_FIT_BLACK.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "FIT_black_inlay",
+        "x_mm": 10,
+        "y_mm": 10
+      }
+    ]
+  },
+  {
+    "file": "FIRST_TAG_WHITE.3mf",
+    "parts": 2,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_00_white",
+        "x_mm": 10,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_03_white",
+        "x_mm": 90,
+        "y_mm": 10
+      }
+    ]
+  },
+  {
+    "file": "FIRST_TAG_BLACK.3mf",
+    "parts": 3,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_00_black_00",
+        "x_mm": 19.25,
+        "y_mm": 19.25
+      },
+      {
+        "part": "tag_00_black_01",
+        "x_mm": 31.75,
+        "y_mm": 38.0
+      },
+      {
+        "part": "tag_03_black_00",
+        "x_mm": 103.0,
+        "y_mm": 23.0
+      }
+    ]
+  },
+  {
+    "file": "A_WHITE.3mf",
+    "parts": 6,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_00_white",
+        "x_mm": 242,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_01_white",
+        "x_mm": 242,
+        "y_mm": 90
+      },
+      {
+        "part": "tag_02_white",
+        "x_mm": 10,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_03_white",
+        "x_mm": 126,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_04_white",
+        "x_mm": 10,
+        "y_mm": 126
+      },
+      {
+        "part": "tag_05_white",
+        "x_mm": 126,
+        "y_mm": 126
+      }
+    ]
+  },
+  {
+    "file": "A_BLACK.3mf",
+    "parts": 8,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_00_black_00",
+        "x_mm": 251.25,
+        "y_mm": 19.25
+      },
+      {
+        "part": "tag_00_black_01",
+        "x_mm": 263.75,
+        "y_mm": 38.0
+      },
+      {
+        "part": "tag_01_black_00",
+        "x_mm": 251.25,
+        "y_mm": 99.25
+      },
+      {
+        "part": "tag_02_black_00",
+        "x_mm": 23.0,
+        "y_mm": 23.0
+      },
+      {
+        "part": "tag_03_black_00",
+        "x_mm": 139.0,
+        "y_mm": 23.0
+      },
+      {
+        "part": "tag_04_black_00",
+        "x_mm": 23.0,
+        "y_mm": 139.0
+      },
+      {
+        "part": "tag_05_black_00",
+        "x_mm": 139.0,
+        "y_mm": 139.0
+      },
+      {
+        "part": "tag_05_black_01",
+        "x_mm": 179.0,
+        "y_mm": 169.0
+      }
+    ]
+  },
+  {
+    "file": "B_WHITE.3mf",
+    "parts": 6,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_06_white",
+        "x_mm": 242,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_07_white",
+        "x_mm": 242,
+        "y_mm": 90
+      },
+      {
+        "part": "tag_08_white",
+        "x_mm": 10,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_09_white",
+        "x_mm": 126,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_10_white",
+        "x_mm": 10,
+        "y_mm": 126
+      },
+      {
+        "part": "tag_11_white",
+        "x_mm": 126,
+        "y_mm": 126
+      }
+    ]
+  },
+  {
+    "file": "B_BLACK.3mf",
+    "parts": 11,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_06_black_00",
+        "x_mm": 251.25,
+        "y_mm": 19.25
+      },
+      {
+        "part": "tag_06_black_01",
+        "x_mm": 276.25,
+        "y_mm": 38.0
+      },
+      {
+        "part": "tag_06_black_02",
+        "x_mm": 263.75,
+        "y_mm": 44.25
+      },
+      {
+        "part": "tag_07_black_00",
+        "x_mm": 251.25,
+        "y_mm": 99.25
+      },
+      {
+        "part": "tag_08_black_00",
+        "x_mm": 23.0,
+        "y_mm": 23.0
+      },
+      {
+        "part": "tag_08_black_01",
+        "x_mm": 63.0,
+        "y_mm": 43.0
+      },
+      {
+        "part": "tag_09_black_00",
+        "x_mm": 139.0,
+        "y_mm": 23.0
+      },
+      {
+        "part": "tag_10_black_00",
+        "x_mm": 23.0,
+        "y_mm": 139.0
+      },
+      {
+        "part": "tag_10_black_01",
+        "x_mm": 53.0,
+        "y_mm": 169.0
+      },
+      {
+        "part": "tag_11_black_00",
+        "x_mm": 139.0,
+        "y_mm": 139.0
+      },
+      {
+        "part": "tag_11_black_01",
+        "x_mm": 189.0,
+        "y_mm": 179.0
+      }
+    ]
+  },
+  {
+    "file": "C_WHITE.3mf",
+    "parts": 6,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_12_white",
+        "x_mm": 242,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_13_white",
+        "x_mm": 242,
+        "y_mm": 90
+      },
+      {
+        "part": "tag_14_white",
+        "x_mm": 10,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_15_white",
+        "x_mm": 126,
+        "y_mm": 10
+      },
+      {
+        "part": "tag_16_white",
+        "x_mm": 10,
+        "y_mm": 126
+      },
+      {
+        "part": "tag_17_white",
+        "x_mm": 126,
+        "y_mm": 126
+      }
+    ]
+  },
+  {
+    "file": "C_BLACK.3mf",
+    "parts": 9,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "tag_12_black_00",
+        "x_mm": 251.25,
+        "y_mm": 19.25
+      },
+      {
+        "part": "tag_13_black_00",
+        "x_mm": 251.25,
+        "y_mm": 99.25
+      },
+      {
+        "part": "tag_14_black_00",
+        "x_mm": 23.0,
+        "y_mm": 23.0
+      },
+      {
+        "part": "tag_14_black_01",
+        "x_mm": 43.0,
+        "y_mm": 73.0
+      },
+      {
+        "part": "tag_15_black_00",
+        "x_mm": 139.0,
+        "y_mm": 23.0
+      },
+      {
+        "part": "tag_16_black_00",
+        "x_mm": 23.0,
+        "y_mm": 139.0
+      },
+      {
+        "part": "tag_16_black_01",
+        "x_mm": 53.0,
+        "y_mm": 159.0
+      },
+      {
+        "part": "tag_16_black_02",
+        "x_mm": 63.0,
+        "y_mm": 189.0
+      },
+      {
+        "part": "tag_17_black_00",
+        "x_mm": 139.0,
+        "y_mm": 139.0
+      }
+    ]
+  }
+]

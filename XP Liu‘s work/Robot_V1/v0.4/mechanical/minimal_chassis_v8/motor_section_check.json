@@ -1,0 +1,14 @@
+[
+  {
+    "side": -1,
+    "vendor_sections": 50,
+    "max_overlap_area_mm2": 0,
+    "passed": true
+  },
+  {
+    "side": 1,
+    "vendor_sections": 50,
+    "max_overlap_area_mm2": 0,
+    "passed": true
+  }
+]

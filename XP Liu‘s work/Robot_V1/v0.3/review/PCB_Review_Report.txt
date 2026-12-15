@@ -1,0 +1,230 @@
+ROBOT V1 v0.3 PCB REVIEW
+Date: 2026-10-08 | Team 55 | Branch: UILPX
+Disposition: PROTO1 - OWNER-AUTHORIZED FIRST FIVE-BOARD FABRICATION RUN
+
+1. Delivered design
+
+The current native project is Robot_V1/v0.3/Robot_V1.kicad_pro, with matching
+schematic and Robot_V1.kicad_pcb. The root Robot_V1 PCB is historical v0.2 and
+was not reused as the v0.3 board. The native design remains editable in KiCad.
+There are 153 schematic components, 485 connected physical pins and four
+board-only M3 mounting holes. Thirteen functional sheets plus a cover are
+included in each of the two identically updated schematic PDFs.
+
+Board outline: 100 x 100 mm, two copper layers, front-side assembly, four
+3.2 mm NPTH mounting holes at (4,4), (96,4), (4,84), (96,84) mm relative to
+the upper-left outline corner. The ESP antenna overhangs the top edge;
+connector bodies and cables also require enclosure clearance beyond the PCB.
+The user accepted this layout and generic terminal/harness interfaces.
+
+Retained: external 6 V, 5 V and 3.3 V converters; ESP32-S3-WROOM-1-N16;
+dual DRV8874; normally-closed hardware stop loop, watchdog and rearm latch;
+two UWB UART interfaces; two ToF headers; two independent ESP camera headers.
+J22/J23 and JP1/JP2/JP3 headers are fitted; power/selector shunts remain absent
+and R44/R45 remain DNP by default. Both cameras can stream independently over
+Wi-Fi after combined load qualification. Optional UART control selects only
+one camera and is mutually exclusive with the external J20 debug adapter.
+
+2. Circuit corrections and their limits
+
+The main issue was powered peripherals or motor-derived analog signals
+driving an unpowered MCU. U14 now provides powered-off ADC isolation. U15
+and U16 isolate UWB UART, I2C and debug UART paths. The peripheral supervisor
+U17 and AND gate U18 require both rail supervisors to be ready before U15/16
+connect. Rail/UART bleeders and MCU-side ADC bleeders are fitted. ToF gate
+pull-ups R18/R19 now use the MCU rail instead of the peripheral rail.
+
+C25/C26 were moved before the ADC isolation switch so their stored charge
+is not held directly on the MCU ADC pins after disconnection. The current
+divider was changed to 10k series, 8.2k input shunt and 100k output bleed.
+R5/R7 are 2.87k. These loads affect the DRV8874 current setting and ADC scale;
+the old current constants MUST NOT be used by firmware.
+
+Independent arithmetic in Power_Bounds.json, using 1% resistor corners:
+- Battery gain nominal 0.24974975. At BAT_SW=8.4 V, ADC on = 2.0666..2.1295 V.
+- Battery switch input with MCU power off: at most 2.8337 V at 8.4 V input.
+- Current switch input at the DRV8874 recommended 3 mA IPROPI bound:
+  at most 3.2544 V on, 3.4164 V off; below TMUX1511's 3.6 V off-state limit.
+- 2 uA switch leakage and a 100k +/-1% ADC bleed bound the isolated output
+  at 0.202 V under that stated DC model.
+- Nominal current ADC gain approximately 0.47865 V/A. Nominal initial current
+  limit approximately 1.486 A using VREF=1.65 V and 450 uA/A IPROPI gain.
+
+These are bounded calculations, not physical or transient test results.
+Switch on-resistance, ADC acquisition/loading, semiconductor tolerances,
+aggregate rail leakage, real converter ramps and motor transients require
+calibration and bench verification. A slow collapsing supply may require
+additional measures. External modules must use the documented board rails;
+the design is not a general hot-plug isolator for arbitrary external supplies.
+J20 reset/boot controls must be open-drain; do not drive them high when off.
+
+The existing 2026-10-05 simulations used the earlier schematic and simplified
+models. Their 24 SPICE cases and 51 ideal safety events do not validate this
+modified design. No transistor-level full-board or physical validation is claimed.
+
+3. Package, layout and signal review
+
+All assigned schematic footprints are stored in the local Robot_V1.pretty
+library. Pin-number correspondence and native library matching pass. The
+SN74LVC1G74 DCU pads were corrected to the TI land pattern (0.85 x 0.30 mm,
+0.50 mm pitch, row centers +/-1.55 mm). D1 is now the specific Vishay
+SSC54-E3/57T SMC selection. Its 5 A vendor rating is not an in-board rating.
+The stock N16 and AP2112 model identifiers were retained. The current BOM
+distinguishes reviewed selections, candidates, stock-record-only identifiers
+and parts still needing exact supplier selection. It does not claim purchases.
+
+The DRV8874 exposed pads and ESP pad 41 have segmented paste and no drilled
+via-in-pad holes. Driver thermal vias connect outside the solder lands.
+ESP pad 41 uses four non-overlapping 1.4 x 1.4 mm paste windows, totaling
+7.84 mm2 (51.55% of its 3.9 x 3.9 mm copper land). The original small paste
+windows were removed to avoid duplicate paste coverage.
+The watchdog uses its custom TI DRB0008A pad pattern and an outside-pad ground
+via. Native geometry audit found no via drill intersections with exposed SMT
+solder lands. These packages require reflow/hot-air capability; they are not
+intended to be assembled solely with an iron on peripheral leads.
+
+The PCB top is vehicle front. Motors, encoders and UWB connectors are split
+between the corresponding left and right edges. All five battery/switch/buck
+terminals face the rear. Cameras are central. SW1 RESET and SW2 BOOT are at the
+front with checked 7 mm finger-radius clearance to other part courtyards.
+Rear mounting holes moved inward 12 mm; the hole pattern is now 92 x 80 mm.
+See Directional_Layout_Review.txt for exact locations and camera selection. Motor terminal pairs should use
+twisted wires, away from UWB/ToF and antenna wiring. Both layers have ground
+fill with 76 additional distributed stitching vias. Ground continuity passes
+DRC, but no field-solver or EMI measurement has been performed.
+
+Bulk power routes are nominally 1.2 mm, with short pin escapes down to 0.3 mm
+at the drivers. Some terminal/diode necks are narrower than the nominal trunk.
+The revised +5V_SYS copper has 224.632 mm at 1.2 mm width, with short
+0.9/1.0268/0.601 mm transitions and a 1.5 mm, 0.35 mm LDO pin escape.
+Camera A has 13.219 mm at 0.8 mm plus a 1.436 mm, 0.6 mm pad escape;
+camera B has 14.291 mm at 0.8 mm. These are measured CAD geometry, not an
+ampacity qualification. Combined camera peak current is still unconfirmed.
+Power via and neck temperature must be measured at the calibrated current
+limit, simultaneous motor load and combined camera load. Do not raise the current limit on the
+basis of the DRV8874 headline current rating alone. The design assumes a
+nominal 1.6 mm FR4 board and 35 um copper; the fabricator must confirm stackup.
+
+USB D+/D- are routed on F.Cu without vias, with the ESD device near J21 and
+series resistors near U9. Total copper lengths including the short connector/
+ESD branches are about 18.981 mm (D+) and 20.516 mm (D-), a 1.535 mm difference.
+These are total net lengths, not a precise point-to-point delay extraction.
+The board has not been certified as a 90-ohm differential layout. Select a
+stackup, review geometry and test USB full-speed operation/eye performance
+before release. No claim of USB high-speed operation is made.
+
+Keep at least the manufacturer's antenna metal/enclosure clearance around
+the overhanging ESP antenna. No metal battery plate, screw bracket, cable or
+grounded enclosure may be placed immediately above or beside it. The native
+footprint keepout is retained. UWB modules are off-board and need their own
+antenna clearance and adapter-local decoupling.
+
+Use short 3.3 V sensor harnesses with nearby ground return. Start I2C at 100 kHz;
+measure rise time with both ToF carriers and any J8 device connected. UART baud
+rate and harness length must be qualified together. GPIO36 and camera header pin 5 are NC. FIT0450 wiring must be continuity-checked because vendor
+material describes multiple pinout/revision situations.
+
+4. Checks actually completed
+
+KiCad 10.0.6 results are saved, not inferred from a screenshot:
+- ERC: 0 violations with the recorded four existing ignored categories.
+- 485 connected physical pins compared to Connections.csv: 0 mismatches.
+- 199 independent critical pin/net assertions; 153 footprint pin checks.
+- PCB DRC: 0 violations, 0 unconnected items, 0 schematic parity issues.
+- No new per-item DRC exclusions were used to achieve these results.
+- Existing ignored DRC categories: missing_courtyard, track_not_centered_on_via,
+  tuning_profile_track_geometries, footprint_filters_mismatch and
+  footprint_type_mismatch. No individual DRC exclusions are configured.
+- Native geometry: 2 copper layers, 0.3 mm minimum via drill, no via drill in
+  SMT solder land, no missing referenced 3D model paths.
+- All 14 schematic PDF pages reviewed; enlarged isolation-page labels fixed.
+- Native 3D top, bottom and angled previews reviewed. U10's local 3D model
+  is explicitly an approximate package envelope, not vendor mechanical CAD.
+- BOM spreadsheet rendered and inspected; 153 unique references checked.
+
+Manufacturing exports were independently opened with gerbonara, and rendered
+from the actual Gerbers. Nine required layers are present. The board contour
+has four segments and a 100 x 100 mm centerline outline. Excellon contains
+409 plated holes/slots and 6 NPTH holes, including four 3.2 mm mounting holes.
+Minimum plated drill is 0.3 mm. USB shell slots are plated. Bottom paste and
+bottom silk files are intentionally empty. Top/bottom copper, mask, top paste,
+silk and outline previews were inspected. Gerber aperture macros were disabled
+for compatibility. KiCad's G90 placement after the Excellon header triggers
+an informational parser syntax warning; absolute-coordinate geometry parses
+correctly and was cross-checked with the KiCad drill report.
+
+The full native paste export retains apertures for optional SMT DNP positions.
+The separate stencil_PROTO1/Robot_V1_Default_F_Paste.gtp omits the 12 openings
+for R11..R14 and R44/R45. Independent geometry comparison verifies all other
+402 paste objects are unchanged, including segmented exposed-pad windows.
+Stencil_Check.json records source and output hashes. No bottom stencil is
+required. Confirm foil thickness and frame/outer dimensions with the provider.
+Use the population-specific file for the default BOM. The supplied
+SMD placement CSV excludes DNP parts and is a review aid, not a checked contract
+assembly order. Gerber/Excellon origins are consistent absolute KiCad coordinates.
+
+5. First prototype authorization and open engineering work
+
+On 2026-10-08 the project owner authorized the first fabrication iteration:
+five bare PCBs plus the available top stencil. The owner reports three design
+runs of five boards each and accepts iteration, rework or a different later
+board. External converters and the existing harness architecture are retained.
+This is an engineering prototype release, not a claim of tested hardware or
+production readiness. TA order processing and fabricator acceptance are not
+claimed complete. No order has been placed by this task.
+
+The following items remain open and are accepted as prototype learning/rework
+risks. They have not been silently marked verified:
+1) Exact converter, fuse/holder, F970 plate, switch and harness selections.
+   Verify polarity, wire/contact ratings and regulated outputs before use.
+   Combined two-camera peak 5 V load remains unconfirmed.
+2) Passive sourcing/MLCC DC-bias capacitance, switch/USB drawing suffixes and
+   the legacy 2N7002MTF pinout/conduction review. Match physical parts to pads
+   and holes before soldering. Incompatible parts may require substitutions,
+   rework or a later PCB revision. Stock records are not receipt verification.
+3) Off-state injection and motor regeneration with the actual converters.
+   Start with current-limited bench supplies and motors/cameras disconnected.
+   An external clamp, wiring change or board revision may be required before
+   loaded motor testing. Keep camera UART DNP/selection open as documented.
+4) Chassis fit, the 92 x 80 mm hole pattern, component heights and antenna
+   clearance. Fabricator stackup/mask/annular-ring acceptance and stencil
+   thickness/frame dimensions must be checked during order processing.
+
+Assemble and qualify one board first. Use the remaining boards for spares or
+further builds only after identifying any common assembly/design corrections.
+See Prototype1_Release.txt for the requested fabrication package and scope.
+
+Post-assembly validation (requires the manufactured prototype):
+- Measure every MCU/PER/motor/USB power combination and startup/shutdown order,
+  including off-rail injection, rail ramps, ringing and brownout behavior.
+- Calibrate ADCs/current limit. Test controlled stall/startup and both motors;
+  measure diode, driver, LDO, copper-neck and via temperatures and regeneration.
+- Qualify both cameras streaming together, peak load and rail droop. Camera-side
+  sequencing is not guaranteed by U16: leave R44/R45 DNP and UART jumpers open
+  until it is checked. Do not feed external USB power back through camera 5 V.
+- Test NC loop, watchdog, reset/boot, stale ARM, link loss and explicit rearm.
+  Measure stopping distance. nSLEEP causes coasting, not supply disconnection.
+- Validate USB full-speed, I2C, UART, ToF addressing and RF with actual harnesses
+  and enclosure. Record measurements, unit/configuration, date and reviewer.
+
+These physical tests are not claimed complete and are not prerequisites that
+can be performed on this unmanufactured PCB. Their results gate operational
+release and any further board revision. The owner authorizes the first prototype fabrication with the open items
+listed above. Operational release still depends on the physical test results.
+
+See Assembly_and_Bringup.txt, Harness_Pinout.csv and Power_Bounds.json for the
+specific bring-up sequence, board pin assignments and calculation assumptions.
+No fabrication or purchasing service was contacted to place an order.
+
+6. Evidence and history
+
+Sources are linked per part in BOM_PROTO1.csv / BOM_PROTO1.xlsx. Key primary
+documents: TI TMUX1511, DRV8874, TLV803E, SN74LVC1G74, SN74LVC1G08, TPS3431,
+SN74LVC125A and TPD2E2U06 datasheets; Espressif module/hardware guidelines;
+Vishay SSC53L/SSC54; Pololu #3692; DFRobot FIT0450; local MaUWB vendor manual;
+Phoenix MKDS terminal drawings and Panasonic FR catalogue.
+
+The restart checkpoint and its work boards are historical WIP, not deliverables
+to send to a fabricator. Current evidence is PCB_DRC.json, ERC.json,
+Verification.txt, PCB_Geometry.json and Manufacturing_Check.json. Re-run checks
+and regenerate outputs after any native schematic or PCB edit.

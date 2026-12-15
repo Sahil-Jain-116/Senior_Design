@@ -1,0 +1,2 @@
+side,direction,duty,pwm_percent,ms,powered_encoder_delta,total_encoder_delta,other_encoder_delta,battery_est_mv,fault_l,fault_r
+1,0,76,29.8,350,0,0,0,7405,1,1

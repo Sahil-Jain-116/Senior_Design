@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Following simulator</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+ <header><h1 data-i18n="Following simulator">Following simulator</h1><a href="/camera/">Camera preview ↗</a><button id="language" type="button" aria-label="Switch language / 切换语言">中文</button></header>
+ <div class="toolbar">
+  <label><span data-i18n="Mode">Mode</span><select id="scenario">
+   <option value="keyboard" data-i18n="Keyboard">Keyboard</option><option value="random_path" data-i18n="Random path">Random path</option>
+   <option value="gamepad" data-i18n="Gamepad">Gamepad</option><option value="straight" data-i18n="Straight">Straight</option><option value="arc" data-i18n="Turn">Turn</option><option value="s_curve" data-i18n="S curve">S curve</option><option value="stop_go" data-i18n="Stop and resume">Stop and resume</option><option value="occlusion" data-i18n="Visual occlusion">Visual occlusion</option><option value="nlos" data-i18n="UWB NLOS">UWB NLOS</option><option value="obstacle" data-i18n="Obstacle">Obstacle</option><option value="wifi" data-i18n="Wi-Fi loss">Wi-Fi loss</option>
+  </select></label>
+  <button id="run" class="primary" data-i18n="Run">Run</button><button id="reset" data-i18n="Reset">Reset</button><button id="stop-all" class="stop-button" data-i18n="Stop both (B)">Stop both (B)</button>
+  <button id="follow-toggle" hidden>Start following (A)</button><time id="clock">0.00 s</time><span id="state" role="status">—</span>
+ </div>
+ <div class="actions"><button id="random-start" data-i18n="Random start">Random start</button><button id="random-path" data-i18n="New random route">New random route</button><span class="hint" data-i18n="Reset replays the same setup.">Reset replays the same setup.</span></div>
+ <div id="error" role="alert" hidden></div>
+ <div id="gamepad-bar"><span id="pad-status" role="status">—</span><span id="input-help"></span><span id="pad-hint"></span></div>
+ <div class="metrics">
+  <span><span data-i18n="Shell gap">Shell gap</span> <strong id="gap">—</strong> <small id="gap-target"></small></span>
+  <span><span data-i18n="Position error">Position error</span> <strong id="position">—</strong></span>
+  <span><span data-i18n="Heading error">Heading error</span> <strong id="angle">—</strong></span>
+  <span><span data-i18n="Parking result">Parking result</span> <strong id="score">—</strong></span>
+ </div>
+ <div class="legend"><span class="leader" data-i18n="A: leader">A: leader</span><span class="follower" data-i18n="B: follower">B: follower</span><span class="target" data-i18n="Cross: current guide point">Cross: current guide point</span><span id="route-legend" hidden data-i18n="Dashed line: planned route">Dashed line: planned route</span><span id="estimate-legend" class="estimate" hidden data-i18n="Dashed purple: estimated A">Dashed purple: estimated A</span><span data-i18n="Coordinates in meters">Coordinates in meters</span></div>
+ <canvas id="world" role="img" data-i18n-aria="Robot trajectories and parking target" aria-label="Robot trajectories and parking target"></canvas>
+ <div class="status-line"><span id="reason" aria-live="polite"></span><span id="score-detail"></span></div>
+ <details id="parameters"><summary data-i18n="Parameters">Parameters</summary>
+  <p class="hint" data-i18n="Apply resets the run. Geometry and sensor values are provisional; changing language keeps your inputs.">Apply resets the run. Geometry and sensor values are provisional; changing language keeps your inputs.</p>
+  <label class="field"><span data-i18n="When vision is lost">When vision is lost</span><select id="policy"><option value="predict" data-i18n="UWB alignment + visual reacquisition">UWB alignment + visual reacquisition</option><option value="strict" data-i18n="Stop at 150 ms">Stop at 150 ms</option></select></label>
+  <div id="settings-fields"></div>
+  <div class="actions"><button id="apply" class="primary" data-i18n="Apply & reset">Apply &amp; reset</button><button id="defaults" data-i18n="Defaults">Defaults</button><button id="save-config" data-i18n="Save setup">Save setup</button><button id="load-config" data-i18n="Load setup">Load setup</button><input id="config-file" type="file" accept="application/json,.json" hidden></div>
+ </details>
+ <details id="debug"><summary data-i18n="Debugging">Debugging</summary>
+  <div class="actions"><button id="step" data-i18n="Step 20 ms">Step 20 ms</button><button id="second" data-i18n="Advance 1 s">Advance 1 s</button><label><span data-i18n="Speed">Speed</span><select id="speed"><option value="1">1×</option><option value="4">4×</option><option value="10">10×</option></select></label><label><input id="overlays" type="checkbox"><span data-i18n="Show sensor geometry">Show sensor geometry</span></label></div>
+  <div class="actions"><span data-i18n="Inject fault">Inject fault</span><button data-fault="vision" aria-pressed="false" data-i18n="Hide AprilTag">Hide AprilTag</button><button data-fault="nlos" aria-pressed="false" data-i18n="UWB NLOS">UWB NLOS</button><button data-fault="wifi" aria-pressed="false" data-i18n="Disconnect Wi-Fi">Disconnect Wi-Fi</button><button data-fault="obstacle" aria-pressed="false" data-i18n="Add obstacle">Add obstacle</button></div>
+  <p class="hint"><span id="pad-device"></span> · <span id="pad-values"></span> · <span id="uncertainty"></span></p>
+  <div class="plots"><section><h2 data-i18n="Shell gap (cm)">Shell gap (cm)</h2><canvas id="gap-chart" role="img" data-i18n-aria="Shell gap over time"></canvas></section><section><h2 data-i18n="Heading error (degrees)">Heading error (degrees)</h2><canvas id="angle-chart" role="img" data-i18n-aria="Heading error over time"></canvas></section><section><h2 data-i18n="Wheel speeds (m/s)">Wheel speeds (m/s)</h2><canvas id="wheel-chart" role="img" data-i18n-aria="Left and right wheel speed"></canvas></section></div>
+  <details><summary data-i18n="Sensor readings and events">Sensor readings and events</summary><p class="hint"><span id="filter-stats"></span> · <span id="tof-count"></span></p><table><thead><tr><th data-i18n="Measurement">Measurement</th><th data-i18n="Latest reading">Latest reading</th><th data-i18n="Age">Age</th></tr></thead><tbody id="sensor-rows"></tbody></table><div id="events"></div></details>
+  <div class="actions"><button id="export-csv" data-i18n="Export CSV">Export CSV</button><button id="export-json" data-i18n="Export full run">Export full run</button></div>
+  <p class="hint" data-i18n="Simulation only. Parking: position ≤5 cm, heading ≤5°, stopped for 1 s within 30 s. Ground truth is used only for display and scoring.">Simulation only. Parking: position ≤5 cm, heading ≤5°, stopped for 1 s within 30 s. Ground truth is used only for display and scoring.</p>
+ </details>
+</main><script src="i18n.js"></script><script src="browser-input.js"></script><script src="app.js"></script></body></html>

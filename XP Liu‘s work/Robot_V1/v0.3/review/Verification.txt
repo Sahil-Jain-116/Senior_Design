@@ -1,0 +1,11 @@
+Robot V1 v0.3 verification - 2026-10-08
+KiCad 10.0.6; exported netlist and ERC report checked.
+Connected physical pins compared with Connections.csv: 485; mismatches: 0
+Independent critical pin assertions: 199.
+Component footprints checked for all schematic pin numbers: 153.
+ERC violations: 0; no individual exclusions added.
+KiCad ignored check categories: single_global_label, four_way_junction, simulation_model_issue, footprint_filter.
+USB VBUS direct-net isolation, N16 variant, removed circuitry, NC straps and DNP options checked.
+Pin/pad existence is not a dimensional, polarity, thermal, assembly or hardware validation.
+Motor-only power / rail sequencing / ADC injection, power transients, sensor load and stopping time require bench tests.
+RESULT: PASS

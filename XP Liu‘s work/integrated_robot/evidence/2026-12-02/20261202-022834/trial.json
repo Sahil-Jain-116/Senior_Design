@@ -1,0 +1,4146 @@
+[
+ {
+  "t": 0.172,
+  "state": "Stopped",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 152,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9912,
+    "ambient_kcps": 328,
+    "sigma_mm": 1.25,
+    "age_ms": 91
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 7
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 201.1,
+   "difference_mm": -2.3
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.235,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 215,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "225 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9928,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 61
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 81
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 200.4,
+   "difference_mm": -1.6
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.313,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 164,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "225 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9928,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 61
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 81
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 168.0,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 200.4,
+   "difference_mm": -1.5
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.375,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 226,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "225 mm",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9928,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 61
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 81
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 168.0,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.422,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 153,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "stale",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9928,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 61
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 81
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "stale",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.485,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 216,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "stale",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9928,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 61
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 81
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "stale",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.531,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 142,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "stale",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9928,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 61
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 81
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "stale",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Unavailable",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.41,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.594,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 205,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "stale",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9928,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 61
+   },
+   {
+    "state": "valid",
+    "mm": 230,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 584,
+    "sigma_mm": 1.25,
+    "age_ms": 81
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "stale",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Unavailable",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.41,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.672,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 163,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9696,
+    "ambient_kcps": 376,
+    "sigma_mm": 1.25,
+    "age_ms": 66
+   },
+   {
+    "state": "valid",
+    "mm": 229,
+    "status": 0,
+    "signal_kcps": 9504,
+    "ambient_kcps": 592,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 200.8,
+   "difference_mm": -2.0
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.75,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 241,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "224 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 224,
+    "status": 0,
+    "signal_kcps": 9696,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 40
+   },
+   {
+    "state": "valid",
+    "mm": 227,
+    "status": 0,
+    "signal_kcps": 9400,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 40
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 198.8,
+   "difference_mm": 0.0
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.828,
+  "state": "Waiting for healthy board | last stop: stop command",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 199,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "224 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 224,
+    "status": 0,
+    "signal_kcps": 9696,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 40
+   },
+   {
+    "state": "valid",
+    "mm": 227,
+    "status": 0,
+    "signal_kcps": 9400,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 40
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 198.8,
+   "difference_mm": 0.1
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.906,
+  "state": "Waiting for a fresh, clock-synchronized frame",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 277,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "225 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9992,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 49
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9456,
+    "ambient_kcps": 480,
+    "sigma_mm": 1.25,
+    "age_ms": 73
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 199.8,
+   "difference_mm": -0.9
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 0.985,
+  "state": "Waiting for a fresh, clock-synchronized frame",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 236,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9632,
+    "ambient_kcps": 384,
+    "sigma_mm": 1.25,
+    "age_ms": 17
+   },
+   {
+    "state": "valid",
+    "mm": 229,
+    "status": 0,
+    "signal_kcps": 9384,
+    "ambient_kcps": 616,
+    "sigma_mm": 1.25,
+    "age_ms": 37
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 168.0,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.063,
+  "state": "Waiting for a fresh, clock-synchronized frame",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 274,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9632,
+    "ambient_kcps": 384,
+    "sigma_mm": 1.25,
+    "age_ms": 17
+   },
+   {
+    "state": "valid",
+    "mm": 229,
+    "status": 0,
+    "signal_kcps": 9384,
+    "ambient_kcps": 616,
+    "sigma_mm": 1.25,
+    "age_ms": 37
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.125,
+  "state": "Waiting for a fresh, clock-synchronized frame",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 336,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9632,
+    "ambient_kcps": 384,
+    "sigma_mm": 1.25,
+    "age_ms": 17
+   },
+   {
+    "state": "valid",
+    "mm": 229,
+    "status": 0,
+    "signal_kcps": 9384,
+    "ambient_kcps": 616,
+    "sigma_mm": 1.25,
+    "age_ms": 37
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.188,
+  "state": "Waiting for a fresh, clock-synchronized frame",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 399,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "225 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 10000,
+    "ambient_kcps": 312,
+    "sigma_mm": 1.25,
+    "age_ms": 99
+   },
+   {
+    "state": "valid",
+    "mm": 227,
+    "status": 0,
+    "signal_kcps": 9312,
+    "ambient_kcps": 504,
+    "sigma_mm": 1.25,
+    "age_ms": 99
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.266,
+  "state": "ACQUIRING",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 238,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9736,
+    "ambient_kcps": 368,
+    "sigma_mm": 1.25,
+    "age_ms": 72
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9520,
+    "ambient_kcps": 576,
+    "sigma_mm": 1.25,
+    "age_ms": 72
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.39,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 200.4,
+   "difference_mm": -1.6
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.313,
+  "state": "ACQUIRING",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 285,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "224 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 224,
+    "status": 0,
+    "signal_kcps": 9704,
+    "ambient_kcps": 312,
+    "sigma_mm": 1.25,
+    "age_ms": 49
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9328,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 69
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.39,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 199.1,
+   "difference_mm": -0.3
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.36,
+  "state": "ACQUIRING",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 218,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "224 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 224,
+    "status": 0,
+    "signal_kcps": 9704,
+    "ambient_kcps": 312,
+    "sigma_mm": 1.25,
+    "age_ms": 49
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9328,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 69
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.41,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 199.1,
+   "difference_mm": -0.3
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.406,
+  "state": "ACQUIRING",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 264,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {},
+  "tof": [
+   "224 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 224,
+    "status": 0,
+    "signal_kcps": 9704,
+    "ambient_kcps": 312,
+    "sigma_mm": 1.25,
+    "age_ms": 49
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9328,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 69
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.41,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 199.1,
+   "difference_mm": -0.3
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.485,
+  "state": "FOLLOW_HOLD",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 343,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.2004030968097169,
+   "lateral_m": 0.001113360025267585,
+   "heading_deg": -1.74628162028564,
+   "desired_gap_m": 0.27,
+   "stationary": false,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true
+  },
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9880,
+    "ambient_kcps": 384,
+    "sigma_mm": 1.25,
+    "age_ms": 106
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9304,
+    "ambient_kcps": 504,
+    "sigma_mm": 1.25,
+    "age_ms": 22
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.41,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 200.4,
+   "difference_mm": -1.6
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.547,
+  "state": "FOLLOW_HOLD",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 245,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.2004030968097169,
+   "lateral_m": 0.000975529341571525,
+   "heading_deg": -1.74628162028564,
+   "desired_gap_m": 0.27,
+   "stationary": false,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true
+  },
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9728,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 57
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9304,
+    "ambient_kcps": 504,
+    "sigma_mm": 1.25,
+    "age_ms": 82
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 200.4,
+   "difference_mm": -1.6
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.625,
+  "state": "FOLLOW_HOLD",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 323,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.2004030968097169,
+   "lateral_m": 0.000975529341571525,
+   "heading_deg": -1.74628162028564,
+   "desired_gap_m": 0.27,
+   "stationary": false,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true
+  },
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9728,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 57
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9304,
+    "ambient_kcps": 504,
+    "sigma_mm": 1.25,
+    "age_ms": 82
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.38,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 200.4,
+   "difference_mm": -1.6
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.703,
+  "state": "FOLLOW_HOLD",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 201,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.1994035612390976,
+   "lateral_m": 0.0011120487900223854,
+   "heading_deg": -1.74628162028564,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.0994035612390976,
+    0.0
+   ]
+  },
+  "tof": [
+   "225 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 225,
+    "status": 0,
+    "signal_kcps": 9728,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 7
+   },
+   {
+    "state": "valid",
+    "mm": 227,
+    "status": 0,
+    "signal_kcps": 9408,
+    "ambient_kcps": 480,
+    "sigma_mm": 1.25,
+    "age_ms": 28
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Moderate \u00b7 corroborated"
+   ],
+   "agreement": "Rear pose and two ranges agree within gate",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.42,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2,
+   "tof_gap_mm": 199.4,
+   "difference_mm": -0.6
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.781,
+  "state": "DOCK",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 279,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.19883872104681038,
+   "lateral_m": 0.0011120487900223854,
+   "heading_deg": 0.2152912054757072,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": false,
+   "tof_pair_check": false,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.04934187993807895,
+    -0.0009266516614574506
+   ]
+  },
+  "tof": [
+   "227 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 227,
+    "status": 0,
+    "signal_kcps": 9712,
+    "ambient_kcps": 368,
+    "sigma_mm": 1.25,
+    "age_ms": 35
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9400,
+    "ambient_kcps": 616,
+    "sigma_mm": 1.25,
+    "age_ms": 56
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.42,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.86,
+  "state": "DOCK",
+  "enc": [
+   12150,
+   -16064
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 238,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.19886972401032088,
+   "lateral_m": 0.0009924327468001854,
+   "heading_deg": 0.1950381885491192,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": false,
+   "tof_pair_check": false,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.04937226527723529,
+    -0.0008243717655167612
+   ]
+  },
+  "tof": [
+   "227 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 227,
+    "status": 0,
+    "signal_kcps": 9712,
+    "ambient_kcps": 368,
+    "sigma_mm": 1.25,
+    "age_ms": 85
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9400,
+    "ambient_kcps": 616,
+    "sigma_mm": 1.25,
+    "age_ms": 106
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ {
+  "t": 1.922,
+  "state": "DOCK",
+  "enc": [
+   12150,
+   -16065
+  ],
+  "pwm": [
+   42,
+   42
+  ],
+  "frame_ms": 300,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.2004030968097169,
+   "lateral_m": 0.0009923358422415465,
+   "heading_deg": -1.74628162028564,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.1004030968097169,
+    0.0
+   ]
+  },
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9688,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 52
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9320,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 52
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.4,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   2.6944065077716126e-05,
+   -5.1855904985896465e-09,
+   -0.022054017857142852
+  ]
+ },
+ {
+  "t": 1.969,
+  "state": "DOCK",
+  "enc": [
+   12162,
+   -16077
+  ],
+  "pwm": [
+   76,
+   76
+  ],
+  "frame_ms": 227,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.2004030968097169,
+   "lateral_m": 0.001107925228917969,
+   "heading_deg": -1.74628162028564,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.1004030968097169,
+    0.0
+   ]
+  },
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9688,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 104
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9320,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 104
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.37,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0006736015950066995,
+   -2.5409393135770994e-07,
+   -0.022054017857142852
+  ]
+ },
+ {
+  "t": 2.016,
+  "state": "DOCK",
+  "enc": [
+   12162,
+   -16077
+  ],
+  "pwm": [
+   76,
+   76
+  ],
+  "frame_ms": 274,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.2004030968097169,
+   "lateral_m": 0.001107925228917969,
+   "heading_deg": -1.74628162028564,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.1004030968097169,
+    0.0
+   ]
+  },
+  "tof": [
+   "226 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9688,
+    "ambient_kcps": 320,
+    "sigma_mm": 1.25,
+    "age_ms": 104
+   },
+   {
+    "state": "valid",
+    "mm": 228,
+    "status": 0,
+    "signal_kcps": 9320,
+    "ambient_kcps": 496,
+    "sigma_mm": 1.25,
+    "age_ms": 104
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.9,
+   "fit_error_px": 2.37,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.0006736015950066995,
+   -2.5409393135770994e-07,
+   -0.022054017857142852
+  ]
+ },
+ {
+  "t": 2.063,
+  "state": "DOCK",
+  "enc": [
+   12240,
+   -16150
+  ],
+  "pwm": [
+   91,
+   91
+  ],
+  "frame_ms": 281,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.1941089432012352,
+   "lateral_m": 0.0010950136051705338,
+   "heading_deg": 0.1266944005488009,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": false,
+   "tof_pair_check": false,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.04461102297428751,
+    -0.000996370691353573
+   ]
+  },
+  "tof": [
+   "high ambient",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9896,
+    "ambient_kcps": 400,
+    "sigma_mm": 1.25,
+    "age_ms": 92
+   },
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9360,
+    "ambient_kcps": 512,
+    "sigma_mm": 1.25,
+    "age_ms": 9
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Low signal/background ratio",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.41,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.004742154216150281,
+   2.094978100452826e-06,
+   0.08821607142857112
+  ]
+ },
+ {
+  "t": 2.125,
+  "state": "DOCK",
+  "enc": [
+   12350,
+   -16256
+  ],
+  "pwm": [
+   91,
+   91
+  ],
+  "frame_ms": 343,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.203,
+   0.0,
+   0.2
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.19778476761545846,
+   "lateral_m": 0.0011717888344438974,
+   "heading_deg": -2.6184094651334764,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true,
+   "waypoint_m": [
+    0.09778476761545846,
+    0.0
+   ]
+  },
+  "tof": [
+   "223 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 223,
+    "status": 0,
+    "signal_kcps": 9992,
+    "ambient_kcps": 304,
+    "sigma_mm": 1.25,
+    "age_ms": 72
+   },
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9360,
+    "ambient_kcps": 512,
+    "sigma_mm": 1.25,
+    "age_ms": 93
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 167.9,
+   "camera_gap_mm": 198.8,
+   "fit_error_px": 2.41,
+   "yaw_reliable": true,
+   "height_residual_mm": 4.2
+  },
+  "odom": [
+   0.010562057451884389,
+   1.5017457767627216e-05,
+   0.1764321428571428
+  ]
+ },
+ {
+  "t": 2.188,
+  "state": "DOCK",
+  "enc": [
+   12350,
+   -16256
+  ],
+  "pwm": [
+   91,
+   91
+  ],
+  "frame_ms": 166,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.197,
+   0.001,
+   0.3
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.19778476761545846,
+   "lateral_m": 0.0011717888344438974,
+   "heading_deg": -2.6184094651334764,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true
+  },
+  "tof": [
+   "223 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 223,
+    "status": 0,
+    "signal_kcps": 9992,
+    "ambient_kcps": 304,
+    "sigma_mm": 1.25,
+    "age_ms": 72
+   },
+   {
+    "state": "valid",
+    "mm": 226,
+    "status": 0,
+    "signal_kcps": 9360,
+    "ambient_kcps": 512,
+    "sigma_mm": 1.25,
+    "age_ms": 93
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 162.4,
+   "camera_gap_mm": 189.9,
+   "fit_error_px": 2.37,
+   "yaw_reliable": true,
+   "height_residual_mm": 3.5
+  },
+  "odom": [
+   0.010562057451884389,
+   1.5017457767627216e-05,
+   0.1764321428571428
+  ]
+ },
+ {
+  "t": 2.25,
+  "state": "WAIT_TAG",
+  "enc": [
+   12424,
+   -16328
+  ],
+  "pwm": [
+   91,
+   91
+  ],
+  "frame_ms": 228,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.197,
+   0.001,
+   0.3
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.19778476761545846,
+   "lateral_m": 0.0011717888344438974,
+   "heading_deg": -2.6184094651334764,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true
+  },
+  "tof": [
+   "219 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 219,
+    "status": 0,
+    "signal_kcps": 9264,
+    "ambient_kcps": 360,
+    "sigma_mm": 1.25,
+    "age_ms": 33
+   },
+   {
+    "state": "valid",
+    "mm": 221,
+    "status": 0,
+    "signal_kcps": 9992,
+    "ambient_kcps": 608,
+    "sigma_mm": 1.25,
+    "age_ms": 33
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 162.4,
+   "camera_gap_mm": 189.9,
+   "fit_error_px": 2.37,
+   "yaw_reliable": true,
+   "height_residual_mm": 3.5
+  },
+  "odom": [
+   0.014495867348408261,
+   2.864516217208625e-05,
+   0.22054017857142844
+  ]
+ },
+ {
+  "t": 2.313,
+  "state": "WAIT_TAG",
+  "enc": [
+   12424,
+   -16328
+  ],
+  "pwm": [
+   91,
+   91
+  ],
+  "frame_ms": 186,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.192,
+   -0.0,
+   0.6
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.19778476761545846,
+   "lateral_m": 0.0011717888344438974,
+   "heading_deg": -2.6184094651334764,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true
+  },
+  "tof": [
+   "219 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 219,
+    "status": 0,
+    "signal_kcps": 9264,
+    "ambient_kcps": 360,
+    "sigma_mm": 1.25,
+    "age_ms": 33
+   },
+   {
+    "state": "valid",
+    "mm": 221,
+    "status": 0,
+    "signal_kcps": 9992,
+    "ambient_kcps": 608,
+    "sigma_mm": 1.25,
+    "age_ms": 33
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 156.8,
+   "camera_gap_mm": 181.0,
+   "fit_error_px": 4.66,
+   "yaw_reliable": true,
+   "height_residual_mm": 3.6
+  },
+  "odom": [
+   0.014495867348408261,
+   2.864516217208625e-05,
+   0.22054017857142844
+  ]
+ },
+ {
+  "t": 2.391,
+  "state": "ACQUIRING",
+  "enc": [
+   12662,
+   -16558
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 264,
+  "tags": [
+   3,
+   4
+  ],
+  "rear_m": [
+   0.192,
+   -0.0,
+   0.6
+  ],
+  "route": {
+   "tags": [
+    3,
+    4
+   ],
+   "gap_m": 0.19778476761545846,
+   "lateral_m": 0.0011717888344438974,
+   "heading_deg": -2.6184094651334764,
+   "desired_gap_m": 0.1,
+   "stationary": true,
+   "tof_matched": true,
+   "tof_pair_check": true,
+   "yaw_reliable": true
+  },
+  "tof": [
+   "203 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 203,
+    "status": 0,
+    "signal_kcps": 10528,
+    "ambient_kcps": 336,
+    "sigma_mm": 1.25,
+    "age_ms": 37
+   },
+   {
+    "state": "valid",
+    "mm": 207,
+    "status": 0,
+    "signal_kcps": 5952,
+    "ambient_kcps": 248,
+    "sigma_mm": 1.25,
+    "age_ms": 58
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Multi-tag \u00b7 local ruler reference",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Moving \u00b7 see capture-time compensated route",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range",
+   "raw_camera_gap_mm": 156.8,
+   "camera_gap_mm": 181.0,
+   "fit_error_px": 4.66,
+   "yaw_reliable": true,
+   "height_residual_mm": 3.6
+  },
+  "odom": [
+   0.027105502044367315,
+   9.659678517813924e-05,
+   0.3969723214285711
+  ]
+ },
+ {
+  "t": 2.469,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16573
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 222,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "203 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 203,
+    "status": 0,
+    "signal_kcps": 10528,
+    "ambient_kcps": 336,
+    "sigma_mm": 1.25,
+    "age_ms": 82
+   },
+   {
+    "state": "valid",
+    "mm": 207,
+    "status": 0,
+    "signal_kcps": 5952,
+    "ambient_kcps": 248,
+    "sigma_mm": 1.25,
+    "age_ms": 103
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027832977106869862,
+   0.00010121711505126328,
+   0.33081026785714257
+  ]
+ },
+ {
+  "t": 2.531,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16573
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 284,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "203 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 203,
+    "status": 0,
+    "signal_kcps": 10528,
+    "ambient_kcps": 336,
+    "sigma_mm": 1.25,
+    "age_ms": 82
+   },
+   {
+    "state": "valid",
+    "mm": 207,
+    "status": 0,
+    "signal_kcps": 5952,
+    "ambient_kcps": 248,
+    "sigma_mm": 1.25,
+    "age_ms": 103
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027832977106869862,
+   0.00010121711505126328,
+   0.33081026785714257
+  ]
+ },
+ {
+  "t": 2.594,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 227,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "202 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6704,
+    "ambient_kcps": 192,
+    "sigma_mm": 1.25,
+    "age_ms": 52
+   },
+   {
+    "state": "valid",
+    "mm": 202,
+    "status": 0,
+    "signal_kcps": 6296,
+    "ambient_kcps": 240,
+    "sigma_mm": 1.25,
+    "age_ms": 52
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 2.641,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 154,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "201 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6656,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 16
+   },
+   {
+    "state": "valid",
+    "mm": 201,
+    "status": 0,
+    "signal_kcps": 6304,
+    "ambient_kcps": 192,
+    "sigma_mm": 1.5,
+    "age_ms": 36
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 2.703,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 216,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "201 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6656,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 16
+   },
+   {
+    "state": "valid",
+    "mm": 201,
+    "status": 0,
+    "signal_kcps": 6304,
+    "ambient_kcps": 192,
+    "sigma_mm": 1.5,
+    "age_ms": 36
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 2.766,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 159,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "200 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6656,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 91
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6368,
+    "ambient_kcps": 240,
+    "sigma_mm": 1.25,
+    "age_ms": 10
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 2.844,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 237,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "200 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6656,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 91
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6368,
+    "ambient_kcps": 240,
+    "sigma_mm": 1.25,
+    "age_ms": 10
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 2.906,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 179,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "stale",
+   "200 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6656,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 91
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6368,
+    "ambient_kcps": 240,
+    "sigma_mm": 1.25,
+    "age_ms": 10
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "stale",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 2.953,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 226,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "stale",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6656,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 91
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6368,
+    "ambient_kcps": 240,
+    "sigma_mm": 1.25,
+    "age_ms": 10
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "stale",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.031,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 184,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "200 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6944,
+    "ambient_kcps": 168,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6224,
+    "ambient_kcps": 248,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.078,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 231,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "200 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6944,
+    "ambient_kcps": 168,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6224,
+    "ambient_kcps": 248,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.125,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 278,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "198 mm",
+   "200 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6944,
+    "ambient_kcps": 168,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6224,
+    "ambient_kcps": 248,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.172,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 165,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "stale",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 198,
+    "status": 0,
+    "signal_kcps": 6944,
+    "ambient_kcps": 168,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6224,
+    "ambient_kcps": 248,
+    "sigma_mm": 1.25,
+    "age_ms": 87
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "stale",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.235,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 228,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "197 mm",
+   "199 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 197,
+    "status": 0,
+    "signal_kcps": 6688,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 6
+   },
+   {
+    "state": "valid",
+    "mm": 199,
+    "status": 0,
+    "signal_kcps": 6080,
+    "ambient_kcps": 208,
+    "sigma_mm": 1.5,
+    "age_ms": 26
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.297,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 170,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "197 mm",
+   "199 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 197,
+    "status": 0,
+    "signal_kcps": 6688,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 6
+   },
+   {
+    "state": "valid",
+    "mm": 199,
+    "status": 0,
+    "signal_kcps": 6080,
+    "ambient_kcps": 208,
+    "sigma_mm": 1.5,
+    "age_ms": 26
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.36,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 233,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "197 mm",
+   "199 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 197,
+    "status": 0,
+    "signal_kcps": 6688,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 79
+   },
+   {
+    "state": "valid",
+    "mm": 199,
+    "status": 0,
+    "signal_kcps": 6080,
+    "ambient_kcps": 208,
+    "sigma_mm": 1.5,
+    "age_ms": 99
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.406,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 159,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "197 mm",
+   "199 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 197,
+    "status": 0,
+    "signal_kcps": 6688,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 79
+   },
+   {
+    "state": "valid",
+    "mm": 199,
+    "status": 0,
+    "signal_kcps": 6080,
+    "ambient_kcps": 208,
+    "sigma_mm": 1.5,
+    "age_ms": 99
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.453,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 206,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "197 mm",
+   "stale"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 197,
+    "status": 0,
+    "signal_kcps": 6688,
+    "ambient_kcps": 152,
+    "sigma_mm": 1.5,
+    "age_ms": 79
+   },
+   {
+    "state": "valid",
+    "mm": 199,
+    "status": 0,
+    "signal_kcps": 6080,
+    "ambient_kcps": 208,
+    "sigma_mm": 1.5,
+    "age_ms": 99
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "stale"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.5,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 253,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "197 mm",
+   "200 mm"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 197,
+    "status": 0,
+    "signal_kcps": 6608,
+    "ambient_kcps": 144,
+    "sigma_mm": 1.5,
+    "age_ms": 66
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6360,
+    "ambient_kcps": 192,
+    "sigma_mm": 1.5,
+    "age_ms": 87
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Strong return"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.547,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 300,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "196 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 196,
+    "status": 0,
+    "signal_kcps": 6696,
+    "ambient_kcps": 184,
+    "sigma_mm": 1.25,
+    "age_ms": 15
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6320,
+    "ambient_kcps": 256,
+    "sigma_mm": 1.25,
+    "age_ms": 35
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ },
+ {
+  "t": 3.594,
+  "state": "WAIT_TAG",
+  "enc": [
+   12674,
+   -16576
+  ],
+  "pwm": [
+   0,
+   0
+  ],
+  "frame_ms": 228,
+  "tags": [],
+  "rear_m": null,
+  "route": {},
+  "tof": [
+   "196 mm",
+   "high ambient"
+  ],
+  "samples": [
+   {
+    "state": "valid",
+    "mm": 196,
+    "status": 0,
+    "signal_kcps": 6696,
+    "ambient_kcps": 184,
+    "sigma_mm": 1.25,
+    "age_ms": 15
+   },
+   {
+    "state": "valid",
+    "mm": 200,
+    "status": 0,
+    "signal_kcps": 6320,
+    "ambient_kcps": 256,
+    "sigma_mm": 1.25,
+    "age_ms": 35
+   }
+  ],
+  "evidence": {
+   "configured_tags": [
+    0,
+    1,
+    3,
+    4
+   ],
+   "baseline_mm": 200,
+   "camera": "Unavailable",
+   "tof": [
+    "Strong return",
+    "Low signal/background ratio"
+   ],
+   "agreement": "Awaiting a fresh rear view and both ranges",
+   "encoders": "Relative distance \u00b7 one measured run",
+   "uwb": "No fresh range"
+  },
+  "odom": [
+   0.027913808208290536,
+   0.00010163714597320518,
+   0.264648214285714
+  ]
+ }
+]

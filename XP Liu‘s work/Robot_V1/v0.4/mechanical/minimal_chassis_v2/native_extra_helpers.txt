@@ -1,0 +1,32 @@
+def poly_z(co,name,points,z,depth,op='join'):
+    sk=co.sketches.add(plane(co,z));sk.name=name+' locked interface profile'
+    pts=[p(x+127,y+145) for x,y in points]
+    for j in range(len(pts)):
+        ln=sk.sketchCurves.sketchLines.addByTwoPoints(pts[j],pts[(j+1)%len(pts)]);ln.isFixed=True
+    operation=f.FeatureOperations.CutFeatureOperation if op=='cut' else (f.FeatureOperations.JoinFeatureOperation if co.bRepBodies.count else f.FeatureOperations.NewBodyFeatureOperation)
+    inp=co.features.extrudeFeatures.createInput(sk.profiles.item(0),operation);inp.setDistanceExtent(False,val(depth))
+    if op=='cut':inp.participantBodies=list(co.bRepBodies)
+    ex=co.features.extrudeFeatures.add(inp);ex.name=name;sk.isVisible=False
+    return ex
+def rail_rect(co,name,origin,angle,u0,u1,q0,q1,z,depth,op='join'):
+    import math
+    ca=round(math.cos(math.radians(angle)),8);sa=round(math.sin(math.radians(angle)),8)
+    points=[(origin[0]+ca*u-sa*q,origin[1]+sa*u+ca*q) for u,q in [(u0,q0),(u1,q0),(u1,q1),(u0,q1)]]
+    return poly_z(co,name,points,z,depth,op)
+def make_rail(co,label,size,origin,angle,zparam):
+    import math
+    half=(1.25*size+6)/2;inside=half+.25;outside=inside+6.25;ledge=half-2
+    bottom=-half-1.5;top=42 if size==50 else 58
+    z=zparam+' - '+str(-bottom)+' mm';h=top-bottom
+    # Local q=-n points into the vehicle; exact legacy interface only.
+    rail_rect(co,label+' bottom stop',origin,angle,-outside,outside,-2.4,5.6,z,1.25)
+    for sign in [-1,1]:
+        def span(a,b):return (a,b) if sign>0 else (-b,-a)
+        a,b=span(inside,outside);rail_rect(co,label+' rail wall '+str(sign),origin,angle,a,b,-2.4,3.4,z,h)
+        a,b=span(ledge,outside);rail_rect(co,label+' back lip '+str(sign),origin,angle,a,b,3.4,5.6,z,h)
+        # Parent panel material is necessary to retain the carrier front edge.
+        rail_rect(co,label+' front seating face '+str(sign),origin,angle,a,b,-2.4,0,z,h)
+        ca=round(math.cos(math.radians(angle)),8);sa=round(math.sin(math.radians(angle)),8)
+        pts=[(origin[0]+ca*(sign*u)-sa*q,origin[1]+sa*(sign*u)+ca*q) for u,q in [(ledge,3.39),(inside,3.39),(ledge,5.65)]]
+        poly_z(co,label+' exact R07 lip chamfer '+str(sign),pts,z,h,'cut')
+

@@ -1,0 +1,3 @@
+side,direction,duty,pwm_percent,ms,firmware_selected_encoder_delta,connector,J12_delta,J13_delta,battery_est_mv,fault_l,fault_r
+1,0,76,29.8,350,0,J10,0,0,7435,1,1
+1,1,76,29.8,350,0,J10,0,0,7445,1,1

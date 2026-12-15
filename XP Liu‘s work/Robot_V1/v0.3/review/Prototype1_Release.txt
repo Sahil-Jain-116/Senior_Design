@@ -1,0 +1,38 @@
+TEAM 55 - ROBOT V1 v0.3 PROTO1
+Release date: 2026-10-08
+
+Requested run: 5 bare PCBs and one default-population top stencil.
+Authorization: project owner requested the first prototype run in the current
+conversation, with two further five-board design runs available for iteration.
+This records owner authorization. It does not assert TA approval, completed
+ordering, or tested electrical/thermal/safety performance.
+
+Fabrication selection
+- Current v0.3 only. The root Robot_V1 PCB is historical v0.2.
+- 100 x 100 mm, 2 copper layers, nominal 1.6 mm FR4 and 35 um copper.
+- Front SMT assembly, four 3.2 mm NPTH mounting holes on a 92 x 80 mm pattern.
+- Minimum plated drill 0.30 mm. PTH and NPTH Excellon files are both required.
+- USB shell slots are plated. Board outline is Robot_V1-Edge_Cuts.gm1.
+- Keep native Gerber/Excellon origin and scale. Do not mirror artwork.
+- Use stencil_PROTO1/Robot_V1_Default_F_Paste.gtp for the top stencil.
+  R11..R14 and R44/R45 openings are omitted. No bottom stencil is required.
+  Confirm foil thickness, frame/outer size and aperture release with the supplier.
+- Surface finish, soldermask color and stencil mounting format are not fixed
+  by these Gerbers; use the course-supported choices with the TA/fabricator.
+
+External power modules remain chassis-mounted with custom terminal harnesses.
+The owner accepts the unresolved sourcing, converter/load, injection/regeneration
+and mechanical-fit items listed in PCB_Review_Report.txt as prototype risks.
+These can require substitutions, wiring changes, rework or another PCB revision.
+This authorization is for bare-board/stencil fabrication, not turnkey PCBA.
+
+Build and test one board first using Assembly_and_Bringup.txt. Confirm actual
+parts, harness polarity and converter outputs before connection. Begin with
+current-limited bench power, motors/cameras disconnected and wheels raised.
+Do not fit optional camera UART resistors or shunts until sequencing is checked.
+Physical tests, including thermal and stop behavior, remain unperformed.
+
+This release changes identification and package status only. Circuit, copper,
+footprints, drill geometry and default population are retained from the reviewed
+v0.3 design. Fresh ERC, parity, DRC, manufacturing, stencil and ZIP checks are
+provided with the regenerated files. No fabrication order was placed by Codex.

@@ -1,0 +1,15 @@
+[  0.02s] COM8 opened
+[  0.62s] HB count=5 uptime_ms=5088 wifi=3 heap=244528 reset=OTHER adc_mv=1413
+[  1.62s] HB count=6 uptime_ms=6088 wifi=3 heap=244528 reset=OTHER adc_mv=1413
+[  2.24s] HOST sent information command
+[  2.25s] {"firmware":"ECE445-NET-TEST-v4","uptime_ms":6707,"reset":"OTHER","heartbeat":6,"ip":"192.168.137.6","mac":"70:04:1D:AF:76:A0","bssid":"EE:F2:3C:CB:A9:97","rssi_dbm":-27,"bssid_locked":false,"wifi_connected":true,"joins":1,"free_heap":243360,"min_heap":240984,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"871fed912701b88a5cf2a705e3b4afea","adc_pin_mv":1413,"bat_sw_est_mv":7065,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":0,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+[  3.62s] HB count=7 uptime_ms=7090 wifi=3 heap=244528 reset=OTHER adc_mv=1411
+[  3.62s] HB count=8 uptime_ms=8092 wifi=3 heap=244528 reset=OTHER adc_mv=1411
+[  4.62s] HB count=9 uptime_ms=9093 wifi=3 heap=244528 reset=OTHER adc_mv=1408
+[  5.62s] HB count=10 uptime_ms=10095 wifi=3 heap=244528 reset=OTHER adc_mv=1408
+[  6.62s] HB count=11 uptime_ms=11096 wifi=3 heap=244528 reset=OTHER adc_mv=1413
+[  7.62s] HB count=12 uptime_ms=12098 wifi=3 heap=244528 reset=OTHER adc_mv=1413
+[  8.64s] HB count=13 uptime_ms=13099 wifi=3 heap=244528 reset=OTHER adc_mv=1413
+[  9.64s] HB count=14 uptime_ms=14101 wifi=3 heap=244528 reset=OTHER adc_mv=1413
+[ 10.64s] HB count=15 uptime_ms=15102 wifi=3 heap=244528 reset=OTHER adc_mv=1413
+[ 11.64s] HB count=16 uptime_ms=16104 wifi=3 heap=244528 reset=OTHER adc_mv=1413

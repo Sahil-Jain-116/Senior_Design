@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Camera · Convoy Lab</title><link rel="stylesheet" href="/camera/style.css"></head>
+<body>
+<div class="app">
+ <header><a class="brand" href="/">C<span>↗</span> <b>CONVOY LAB</b></a><nav aria-label="Workspace"><a href="/">Following simulator</a><a class="selected" href="/camera/" aria-current="page">Camera</a></nav><span class="team">ECE 445 / TEAM 55</span></header>
+ <div class="intro"><div><p class="eyebrow">VISION WORKSPACE</p><h1>Your phone. A live camera.</h1><p>Connect a Xiaomi or Android phone and preview its camera here.</p></div><span class="badge" id="status" role="status">Disconnected</span></div>
+ <main>
+  <aside class="panel">
+   <h2>Connection</h2>
+   <div class="tabs" role="group" aria-label="Connection mode"><button id="mode-usb" class="active" type="button">USB · no download</button><button id="mode-wifi" type="button">Wi-Fi</button></div>
+   <div id="usb-fields"><p class="helper">Plug in your phone, enable <b>USB debugging</b>, and allow access on the phone. Use desktop Chrome or Edge.</p><div class="step"><span>01</span><p>Connect a USB data cable.</p></div><div class="step"><span>02</span><p>Select your phone when the browser asks.</p></div><div class="step"><span>03</span><p>Allow the new debugging key on your phone.</p></div><p class="micro">USB direct preview is experimental and awaits a complete hardware check. Wi-Fi preview has been tested on our Xiaomi phone at 720p / 30 fps.</p></div>
+   <div id="wifi-fields" hidden>
+    <p class="helper">Keep phone and computer on the same Wi-Fi. Start the Windows bridge once, then connect below.</p>
+    <a class="download" href="/camera/download/Camera-Bridge-Windows.zip" download>↓ Download Windows bridge <small>Unzip → double-click Start Camera Bridge.cmd</small></a>
+    <div class="ip-row"><label>Phone IP<input id="ip" placeholder="192.168.1.100" value="10.0.0.83" inputmode="decimal" autocomplete="off"></label><label>Port<input id="port" type="number" min="1" max="65535" value="5555"></label></div>
+    <button id="enable-wifi" class="subtle" type="button">Enable Wi-Fi from USB</button><p class="micro">Use once after a phone restart. Connect the USB cable first. The detected IP fills in automatically.</p>
+   </div>
+   <div class="divider"></div><h2>Video</h2>
+   <label>Camera<select id="camera"><option value="0">Main rear camera (0)</option><option value="back">Rear camera · automatic</option><option value="front">Front camera · automatic</option><option value="1">Camera 1</option></select></label>
+   <label>Quality<select id="profile"><option value="720p30">720p / 30 fps · reliable</option><option value="1080p30">1080p / 30 fps</option><option value="1080p60">1080p / 60 fps</option><option value="4k30">4K / 30 fps</option></select></label>
+   <p class="micro">Higher frame rates and resolutions depend on the phone. Start with 720p for the demo.</p>
+   <button id="connect" class="primary" type="button">Connect USB phone <span>↗</span></button><button id="disconnect" class="secondary" type="button" disabled>Disconnect</button>
+   <p class="micro" id="connection-note">Video stays between your phone and this browser.</p>
+  </aside>
+  <section class="viewer-column">
+   <div class="viewer-toolbar"><span><i id="live-dot"></i> <b id="viewer-label">CAMERA PREVIEW</b></span><div><button id="snapshot" disabled>Save frame</button><button id="fullscreen">Full screen ⛶</button></div></div>
+   <div class="viewer" id="viewer"><canvas id="video" width="1280" height="720" hidden aria-label="Live phone camera"></canvas><div class="empty" id="empty"><div class="camera-icon">▣</div><h2 id="empty-title">Ready when you are</h2><p id="empty-text">Connect your phone to bring the camera online.</p><span>LIVE VIDEO · H.264</span></div></div>
+   <div class="metrics"><div><span>RESOLUTION</span><strong id="resolution">—</strong></div><div><span>DISPLAYED FPS</span><strong id="fps">—</strong></div><div><span>VIDEO RATE</span><strong id="bitrate">—</strong></div><div><span>DEVICE</span><strong id="device">—</strong></div></div>
+   <div id="notice" class="notice" role="alert" hidden></div>
+   <div class="info"><b>From camera to control</b><p>This workspace previews real camera video. The following simulator uses simulated sensor data; camera frames are not yet fed into its controller.</p></div>
+   <details class="panel logs"><summary>Connection log & troubleshooting</summary><p class="helper">If USB is busy, close scrcpy, Android Studio and other ADB tools. On Windows, the phone needs a working ADB/WinUSB driver. If needed, use the downloadable bridge in Wi-Fi mode. Allow local-network access when Chrome or Edge asks.</p><pre id="log">No connection yet.</pre></details>
+  </section>
+ </main><footer><span>Camera workspace / 2026</span><a href="/camera/NOTICE.txt">Open-source notices</a><span>Android 12+ · Chrome / Edge</span></footer>
+</div><script type="module" src="/camera/app.js"></script>
+</body></html>

@@ -1,0 +1,20 @@
+{
+  "parts": [
+    {
+      "part": "11_TOF_5396_exact_chassis_coupon",
+      "filled_volume_mm3": 185.0,
+      "removed_vertical_holes": 2,
+      "removed_return_holes": 2
+    },
+    {
+      "part": "12_ESP32CAM_exact_chassis_coupon",
+      "filled_volume_mm3": 128.99999999999955,
+      "removed_vertical_holes": 2,
+      "removed_return_holes": 2
+    }
+  ],
+  "feature_errors": [],
+  "archive_reopened": true,
+  "slot_dimensions_unchanged_from_v5": true,
+  "chassis_updated": false
+}

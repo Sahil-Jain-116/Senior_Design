@@ -1,0 +1,23 @@
+{
+  "status": "PASS - LOGICAL DISCUSSION DRAFT ONLY",
+  "checks": [
+    "main-board native pad map",
+    "module manual signal mapping",
+    "approved direct 3.3 V input and no 5 V path",
+    "reserved pins unconnected",
+    "LED polarity and independent branches",
+    "critical nets preserved when all indicator parts are omitted"
+  ],
+  "regulator": "NONE - USER APPROVED MAIN-BOARD DIRECT 3.3 V",
+  "physical_layout": "TOP/BOTTOM VIEW CONFIRMED BY USER; SEE SEPARATE PCB CHECKS",
+  "not_verified": [
+    "power qualification",
+    "UART back-power and sequencing",
+    "physical fit",
+    "LED driver limits",
+    "PCB DRC / manufacturability",
+    "RF performance"
+  ],
+  "main_pcb_read_only_sha256": "73cc40b1fcde85fc9acc887fd1e027e753554cc3e495d2883f47ffb35cdd069d",
+  "draft_schematic_sha256": "4711b4c281b62b5a45422bb3e15db7f98ec7e8d343858ab27c0b14f2dbf898e9"
+}

@@ -1,0 +1,7 @@
+Imported preserved LOW baseline into a separate M07B document
+Relocated battery, converter, main PCB, UWB, caster and rear camera references
+Centered PCB: two sloped front struts and two rear straight posts built
+Final tested sensor widths retained; rear camera moved10 mm aft
+Fresh base and assembly built; native interference check running
+Check complete; exporting archive and reopening for persistence verification
+M07B export and reopened check complete

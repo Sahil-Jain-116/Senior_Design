@@ -1,0 +1,2 @@
+side,direction,duty,pwm_percent,ms,firmware_selected_encoder_delta,connector,left_encoder_delta,right_encoder_delta,expected_motor_encoder_delta,unexpected_encoder_delta,battery_est_mv,fault_l,fault_r
+0,0,76,29.8,350,311,J9,513,0,0,513,7415,1,1

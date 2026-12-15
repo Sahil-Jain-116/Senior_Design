@@ -1,0 +1,70 @@
+V0.4 / SBM1040-13-F BATTERY DIODE REVISION / 2026-10-22
+
+SELECTION AND PROCUREMENT
+D1 replaces SSC54-E3/57T with SBM1040-13-F, 10A/40V nominal, POWERMITE3.
+The user authorized this exact school-stock part. Catalog evidence:
+ECE445_Fall2026.xlsx, Eshop SMD Inventory, B42:D42. One per board, three
+for three robots. No paid purchase/order was placed by this work.
+All three purchased SSC54 parts are unused spares; they do NOT fit the new land.
+This is an intentional use of existing school stock. SBM1040 is marked NRND
+by its manufacturer; do not substitute PDS1040 or SBM1040CT automatically.
+The user separately confirmed USB-C, ESP32 and button specifications against
+v0.3. Those footprints, both power modules and UWB jumper are unchanged.
+
+PINOUT AND LAND PATTERN
+Diodes Incorporated DS30255 Rev.11-3 p1 explicitly shows pins 1 and 2 as
+anodes, both to be joined on the PCB, and pin 3 as cathode/bottom heat sink.
+The schematic uses stacked anode pins on the same net. Both PCB anode pads
+connect to BAT_FUSED; the bottom pad connects to BAT_PROTECTED. This is NOT
+the old SMC two-pad footprint and is NOT assumed interchangeable with PowerDI5.
+
+Land reference: Microsemi UPS3200e3 Sep2008 RevA p4, same POWERMITE3 package.
+Its package outline was compared to SBM1040: A=4.03-4.09, J=4.37-4.43,
+H=5.01-5.17, E=1.10-1.14mm; lead pitch 1.82 versus SBM1040 1.83mm nominal.
+Use the SBM1040 1.83mm pitch. Base cathode land is 4.83 x 5.33mm, lead-side
+gap 0.76mm, and reference anode lands 0.97 x 0.76mm. Anode lands are enlarged
+to 1.10 x 1.10mm about the same centres for easier assembly (gap becomes
+0.59mm). This is an engineering land pattern derived from primary package
+references, not a claim that Diodes published this exact enlarged pattern.
+Four 2.0 x 2.2mm cathode paste windows give 68.4% coverage. No via-in-pad.
+Model is a simple mechanical envelope, not a manufacturer production model.
+
+COPPER AND ASSEMBLY
+21 cathode thermal vias, 11 input-side vias, all ordinary 0.7/0.3mm tented
+through vias. Top/bottom cathode pour boundary is 15 x 10.9mm; actual copper
+is reduced by clearance around other nets. The four-layer 1oz design does
+not reproduce the datasheet's 2oz thermal test boards. In1 remains a ground
+reference without routed signals. Trial vias without reliable outer-layer
+connections were omitted; existing 3V3 stitching vias remain unchanged.
+Reflow or hot-plate solder D1 with the exposed bottom pad fully wetted.
+Soldering only the two visible anode leads is inadequate. Inspect the joint
+and qualify paste quantity/process; accessible edge fillets help inspection.
+
+ELECTRICAL AND THERMAL LIMITS
+The previous conservative budget is 33.45W / 6.3V = 5.31A, not a measured
+load. It is below the new part's nominal 10A rating, but that rating assumes
+controlled thermal conditions. At 0.51V loss allowance, 5.31A dissipates
+2.71W. DS30255 gives max VF=0.51V at 10A/25C; this allowance is a planning
+bound for the stated current/temperature context, not an all-temperature
+guarantee or a vendor SPICE model. Allow for cold-start behavior separately.
+At 40C ambient, a 125C junction design target would require effective
+theta_JA <=31.4C/W at 2.71W. The layout has NOT been thermally solved or
+measured to establish this value. Datasheet minimum-pad theta_JA=60-75C/W
+would be insufficient at this load; large test-board numbers cannot simply
+be assigned to this PCB. Rtheta_JS=2.5C/W is typical, not a guaranteed
+junction-to-ambient resistance.
+Begin at <=3A whole-board continuous load with a current-limited source,
+measure steady temperatures and rail droop, then qualify actual motor start
+and brief stall transients. Do not claim the board is a 10A continuous system.
+The 6.3V budget is at the downstream conversion input; the battery must also
+cover the diode drop, switch/contact loss, and the modules' input minima.
+Firmware low-battery limits must be set using the actual measured load.
+
+PRIMARY REFERENCES (original documents retained in review/sources/)
+https://media.digikey.com/pdf/Data%20Sheets/Diodes%20PDFs/SBM1040.pdf
+https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/UPS3200E3.pdf
+
+CHECK SCOPE
+Diode_Checks.json verifies the actual board pin map, pad dimensions, paste,
+via clearance, unchanged confirmed footprints and unused paid SSC54 stock.
+ERC/DRC/parity/netlist checks do not replace powered thermal qualification.

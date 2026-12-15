@@ -1,0 +1,9 @@
+{
+  "colored_groups": [
+    "Printed motor caps",
+    "Soft retention guides",
+    "Sensor board outlines"
+  ],
+  "red": "Non-printed straps, not used on motors",
+  "orange": "Printed motor covers"
+}

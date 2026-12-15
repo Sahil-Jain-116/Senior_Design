@@ -1,0 +1,28 @@
+{
+  "geometry_matches_previous_V4": true,
+  "geometry_change": "Rigid relocation only",
+  "short_end_arms": 2,
+  "corner_capture_lips": 4,
+  "measurements": [
+    {
+      "x_mm": 92.25,
+      "y_mm": 196,
+      "metal_capture_gap_mm": 1.199999904632568
+    },
+    {
+      "x_mm": 161.75,
+      "y_mm": 196,
+      "metal_capture_gap_mm": 1.199999904632568
+    },
+    {
+      "x_mm": 92.25,
+      "y_mm": 224,
+      "metal_capture_gap_mm": 1.199999904632568
+    },
+    {
+      "x_mm": 161.75,
+      "y_mm": 224,
+      "metal_capture_gap_mm": 1.199999904632568
+    }
+  ]
+}

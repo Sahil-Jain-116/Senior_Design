@@ -1,0 +1,90 @@
+{
+  "pcb_center_x_mm": 127,
+  "pcb_aft_translation_mm": 65,
+  "pcb_underside_mm": 52,
+  "battery_frame_center_mm": [
+    127,
+    108
+  ],
+  "battery_yaw_deg": 90,
+  "converter_center_mm": [
+    127,
+    210
+  ],
+  "caster_contact_nominal_mm": [
+    127,
+    260
+  ],
+  "uwb_aft_translation_mm": 65,
+  "rear_camera_aft_translation_mm": 10,
+  "front_strut_foot_mm": [
+    [
+      43,
+      175,
+      3
+    ],
+    [
+      211,
+      175,
+      3
+    ]
+  ],
+  "front_strut_head_mm": [
+    [
+      61,
+      163,
+      48
+    ],
+    [
+      193,
+      163,
+      48
+    ]
+  ],
+  "front_strut_angle_from_vertical_deg": 25.67546321497188,
+  "pin_bore_mm": 2,
+  "overall_mm": [
+    232,
+    300
+  ],
+  "limits": [
+    "Actual total center of mass not measured",
+    "Converter full height32 is provisional",
+    "Caster flange and wheel hub offset remain provisional",
+    "Cable bending and battery removal require physical trial"
+  ],
+  "rear_camera_translation_mm": [
+    -5.8,
+    10,
+    -6
+  ],
+  "phone_horizontal_slots_mm": [
+    14,
+    3
+  ],
+  "phone_slot_bottom_heights_mm": [
+    32,
+    58
+  ],
+  "rf_keepout": "Retained conservative antenna reserve; battery proximity reported separately per user centered layout decision",
+  "pcb_retention": {
+    "type": "Four integral side snap clips on existing tall posts; compact hooks only",
+    "seat_z_mm": 52,
+    "slot_height_mm": 1.7,
+    "nominal_pcb_thickness_mm": 1.6,
+    "imported_substrate_thickness_mm": 1.51,
+    "tip_overlap_per_side_mm": 0.6,
+    "side_clearance_per_side_mm": 0.3,
+    "hook_width_mm": 6,
+    "hook_top_z_mm": 55.9,
+    "hook_extension_outside_post_mm": 1.8,
+    "post_section_mm": [
+      8,
+      8
+    ],
+    "lead_in_deg": 45,
+    "flexure": "Existing tall support posts bend laterally; no separate arms or release ears",
+    "release": "Gently spread the post tops outward and lift one PCB edge at a time",
+    "trial_status": "Whole-post flex and PLA retention require physical fit trial; not strength-validated"
+  }
+}

@@ -1,0 +1,929 @@
+[
+  {
+    "index": 0,
+    "document": "ECE445 M02 - clean chassis with replaceable interfaces",
+    "modified": true,
+    "occurrences": [
+      {
+        "name": "01_BASE_flat_integral",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_right_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_left_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "03_CASTER_replaceable_height_saddle",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_right_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_left_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_right_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_left_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "document": "ECE445 M02 - clean chassis with replaceable interfaces",
+    "modified": true,
+    "occurrences": [
+      {
+        "name": "01_BASE_flat_integral",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_right_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_left_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "03_CASTER_replaceable_height_saddle",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_right_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_left_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_right_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_left_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "06_TAG_FRAME_one_piece_lift_off",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "document": "ECE445 M02 - clean chassis with replaceable interfaces",
+    "modified": true,
+    "occurrences": [
+      {
+        "name": "01_BASE_flat_integral",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_right_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_left_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "03_CASTER_replaceable_height_saddle",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_right_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_left_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_right_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_left_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "document": "ECE445 M02 - clean chassis with replaceable interfaces",
+    "modified": true,
+    "occurrences": [
+      {
+        "name": "01_BASE_flat_integral",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_right_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_left_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "03_CASTER_replaceable_height_saddle",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_right_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_left_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_right_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_left_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "06_TAG_FRAME_one_piece_lift_off",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_FIT0450_OFFICIAL_-1",
+        "visible": true,
+        "bulb": true,
+        "bodies": 0
+      },
+      {
+        "name": "REF_FIT0450_OFFICIAL_1",
+        "visible": true,
+        "bulb": true,
+        "bodies": 0
+      },
+      {
+        "name": "REF_PCB_140x120_confirmed_outline",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_UWB_-1_outline_population_excluded",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_UWB_1_outline_population_excluded",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_BATTERY_plate_and_height_confirmed_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CONVERTER_nominal_unmeasured",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_PHONE_165x75x12_example_only",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_WHEEL_-1_measured_D65_W25_hub_offset_unknown",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_WHEEL_1_measured_D65_W25_hub_offset_unknown",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_front_left_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_front_right_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_right_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_rear_right_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_rear_left_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_left_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_PCB_ACTUAL_v04_KiCad_models_incomplete",
+        "visible": true,
+        "bulb": true,
+        "bodies": 0
+      },
+      {
+        "name": "REF_CLEAR_J17",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J18",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J8",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J21",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J14",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J12",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J9",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J15",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J13",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J10",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J3",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J20",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J22",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J23",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J24",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP3",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP4",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_SW1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_SW2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J3",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J9",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J10",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_ESP32_ANTENNA",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "document": "ECE445 M02 - interface fit coupons",
+    "modified": true,
+    "occurrences": [
+      {
+        "name": "FIT_PIN_1p9",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_PIN_2",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_PIN_2p1",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_PIN_2p2",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_TENON_12x16",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_SOCKET_side_clearance_0p2",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_SOCKET_side_clearance_0p3",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_SOCKET_side_clearance_0p4",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_TAG_50_full_width_rail_30mm",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "FIT_TAG_80_full_width_rail_30mm",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "document": "Untitled",
+    "modified": true,
+    "occurrences": [
+      {
+        "name": "01_BASE_flat_integral",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_right_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "02_MOTOR_left_vendor_seat",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "03_CASTER_replaceable_height_saddle",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_right_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "04_PHONE_left_sliding_jaw",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_right_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "05_UWB_left_straight_post",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "06_TAG_FRAME_one_piece_lift_off",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_FIT0450_OFFICIAL_-1",
+        "visible": true,
+        "bulb": true,
+        "bodies": 0
+      },
+      {
+        "name": "REF_FIT0450_OFFICIAL_1",
+        "visible": true,
+        "bulb": true,
+        "bodies": 0
+      },
+      {
+        "name": "REF_PCB_140x120_confirmed_outline",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_UWB_-1_outline_population_excluded",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_UWB_1_outline_population_excluded",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_BATTERY_plate_and_height_confirmed_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CONVERTER_nominal_unmeasured",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_PHONE_165x75x12_example_only",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_WHEEL_-1_measured_D65_W25_hub_offset_unknown",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_WHEEL_1_measured_D65_W25_hub_offset_unknown",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_front_left_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_front_right_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_right_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_rear_right_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_rear_left_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_TAG_left_locked_carrier_envelope",
+        "visible": true,
+        "bulb": true,
+        "bodies": 1
+      },
+      {
+        "name": "REF_PCB_ACTUAL_v04_KiCad_models_incomplete",
+        "visible": true,
+        "bulb": true,
+        "bodies": 0
+      },
+      {
+        "name": "REF_CLEAR_J17",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J18",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J8",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J21",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J14",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J12",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J9",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J15",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J13",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J10",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J3",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J20",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J22",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J23",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_J24",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP3",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_JP4",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_SW1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_SW2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J1",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J2",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J3",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J9",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_TOOL_J10",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      },
+      {
+        "name": "REF_CLEAR_ESP32_ANTENNA",
+        "visible": false,
+        "bulb": false,
+        "bodies": 1
+      }
+    ]
+  },
+  {
+    "camera_before": {
+      "eye": [
+        77.7632995903114,
+        -49.81329959031134,
+        71.3957995903114
+      ],
+      "target": [
+        12.700000000000001,
+        15.250000000000064,
+        6.3325
+      ],
+      "extents": 45.07717623939786
+    }
+  }
+]

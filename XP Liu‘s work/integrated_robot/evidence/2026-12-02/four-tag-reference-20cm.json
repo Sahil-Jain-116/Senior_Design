@@ -1,0 +1,104 @@
+{
+  "leader": null,
+  "leader_ui": "legacy",
+  "a": {},
+  "b": {
+    "encoders": [
+      12150,
+      -16064
+    ],
+    "pwm": [
+      0,
+      0
+    ],
+    "battery_mv": 7870,
+    "drivers": true,
+    "last_stop": "stop command",
+    "tof": [
+      "225 mm",
+      "high ambient"
+    ],
+    "tof_samples": [
+      {
+        "state": "valid",
+        "mm": 225,
+        "status": 0,
+        "signal_kcps": 8824,
+        "ambient_kcps": 304,
+        "sigma_mm": 1.25,
+        "age_ms": 68
+      },
+      {
+        "state": "valid",
+        "mm": 227,
+        "status": 0,
+        "signal_kcps": 9496,
+        "ambient_kcps": 576,
+        "sigma_mm": 1.25,
+        "age_ms": 47
+      }
+    ],
+    "uwb": [
+      {
+        "line": "Tag start run, Id:0, Rate:6.8M",
+        "age_ms": 1743497,
+        "links": []
+      },
+      {
+        "line": "Tag start run, Id:0, Rate:6.8M",
+        "age_ms": 1743496,
+        "links": []
+      }
+    ]
+  },
+  "camera": true,
+  "camera_error": "",
+  "calibrated": false,
+  "decoded_ids": [
+    3,
+    4
+  ],
+  "tags": [
+    3,
+    4
+  ],
+  "rear_m": [
+    0.203,
+    0.0,
+    0.2
+  ],
+  "fps": 8.0,
+  "frame_age_ms": 318,
+  "state": "Stopped",
+  "active": false,
+  "odom": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "route": {},
+  "evidence": {
+    "configured_tags": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "baseline_mm": 200,
+    "camera": "Multi-tag \u00b7 local ruler reference",
+    "tof": [
+      "Strong return",
+      "Moderate \u00b7 corroborated"
+    ],
+    "agreement": "Rear pose and two ranges agree within gate",
+    "encoders": "Relative distance \u00b7 one measured run",
+    "uwb": "No fresh range",
+    "raw_camera_gap_mm": 167.9,
+    "camera_gap_mm": 198.9,
+    "fit_error_px": 2.38,
+    "yaw_reliable": true,
+    "height_residual_mm": 4.2,
+    "tof_gap_mm": 199.4,
+    "difference_mm": -0.5
+  }
+}

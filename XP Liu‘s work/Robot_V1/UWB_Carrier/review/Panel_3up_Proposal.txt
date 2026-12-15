@@ -1,0 +1,36 @@
+THREE-UP PANEL PROPOSAL - NOT MANUFACTURING DATA
+2026-10-29
+
+User reports the last fabrication allocation may be only five boards and asks
+whether one board can separate into three carriers.
+
+Proposed arrangement: 1 row, 3 columns of the accepted 32 x 40 mm carrier.
+Two 2 mm routed gaps give 3*32+2*2 = 100 mm total width, 40 mm height.
+Proposed mouse-bite connections: two 5 mm wide tabs per gap. Concept drawing
+uses 0.6 mm holes with 0.8 mm center spacing (0.2 mm web). These are not yet
+integrated into native CAD; copper/slot clearances must be checked in the panel.
+Bare boards should be separated before soldering modules and capacitors.
+Do not treat the single-unit DRC pass as a panel DRC pass.
+
+Five panels would yield 15 carriers if the allowed quantity counts full panels.
+Use six purchased modules and six sets of passives; spare bare boards do not
+automatically authorize additional component purchases or pickup quantities.
+
+Course page: https://courses.physics.illinois.edu/ece445/lab/order-a-pcb.asp
+Current page states course orders use JLCPCB and simple 2-layer 100x100 mm
+boards can be ordered through the TA without charge to the student. It does
+not establish the five-board limit, whether this limit counts panels, or who
+covers added panelization charges. Those remain unconfirmed.
+
+JLCPCB: https://jlcpcb.com/capabilities/pcb-capabilities/
+Mouse-bite spacing 1.6 or 2 mm; recommended hole diameter 0.5-0.8 mm;
+recommended web 0.2-0.3 mm; minimum mouse-bite tab width 5 mm.
+V-cut minimum panel dimensions are 70 x 70 mm in BOTH directions.
+A compact 96 x 40 mm zero-gap three-up panel therefore cannot use V-cut
+without adding sacrificial material to reach the minimum dimension.
+If using factory panelization, ensure default added rails do not exceed the
+course size allowance. Do not assume a panel has the same free-order cost.
+
+CURRENT fabrication/ DIRECTORY CONTAINS SINGLE-CARRIER GERBERS ONLY.
+No three-up panel has been exported. Wait for the panel-method decision and
+complete native panel validation before producing the replacement upload ZIP.

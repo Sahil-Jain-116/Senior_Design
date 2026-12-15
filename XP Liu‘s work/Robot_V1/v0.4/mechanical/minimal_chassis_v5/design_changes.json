@@ -1,0 +1,54 @@
+{
+  "phone_back_above_seat_mm": 65,
+  "phone_back_top_mm": 83,
+  "frame_snap_count": 4,
+  "frame_ties_required": false,
+  "printed_parts": [
+    {
+      "name": "01_BASE_flat_integral",
+      "solid": true
+    },
+    {
+      "name": "02_MOTOR_right_vendor_seat",
+      "solid": true
+    },
+    {
+      "name": "07_MOTOR_right_snap_cover",
+      "solid": true
+    },
+    {
+      "name": "02_MOTOR_left_vendor_seat",
+      "solid": true
+    },
+    {
+      "name": "07_MOTOR_left_snap_cover",
+      "solid": true
+    },
+    {
+      "name": "03_CASTER_replaceable_height_saddle",
+      "solid": true
+    },
+    {
+      "name": "04_PHONE_right_sliding_jaw",
+      "solid": true
+    },
+    {
+      "name": "04_PHONE_left_sliding_jaw",
+      "solid": true
+    },
+    {
+      "name": "05_UWB_right_straight_post",
+      "solid": true
+    },
+    {
+      "name": "05_UWB_left_straight_post",
+      "solid": true
+    },
+    {
+      "name": "06_TAG_FRAME_one_piece_lift_off",
+      "solid": true
+    }
+  ],
+  "release": "Flex each internal tongue outward about 1 mm and lift that corner slightly. Do not lift the loaded robot by the frame.",
+  "limits": "Nominal fit only. Phone camera/controls and snap flex fatigue require physical verification."
+}

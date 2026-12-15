@@ -1,0 +1,10 @@
+{
+  "sample_spacing_mm": 2,
+  "body_lift_checked_mm": 210,
+  "tag_slide_checked_mm": 160,
+  "latches_assumed_released": true,
+  "latch_release_minimum_inward_travel_mm": 1,
+  "continuous_sweep_proved": false,
+  "actual_cables_not_modeled": true,
+  "failures": []
+}

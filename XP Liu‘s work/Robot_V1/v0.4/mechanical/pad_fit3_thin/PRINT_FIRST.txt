@@ -1,0 +1,15 @@
+PAD-FIT3-THIN / QUICK PRINT / NO LOCATING PEGS
+Units: mm. Print at 100% scale, flat base down, no supports, 0.2mm layers.
+Base 0.6mm + raised lands 0.4mm = 1.0mm total (five 0.2mm layers).
+Red coupon: 34 x 28mm, for the 22 x 16mm DFR0570 REV4.01 module.
+Black coupon: 36.5 x 32mm, for the 24.5 x 20mm DFR0753 CK1408 V2 module.
+The black coupon now includes its fifth, diagonal mechanical fixing land.
+It has no electrical pin number and is not assumed to be ground.
+
+Place the real module component-side up, gold underside down, on the raised
+lands. Match the engraved module outline. Check alignment and solder access.
+Support the thin coupon on a flat surface during the test; do not bend it.
+Pad positions are photo estimates, awaiting your physical fit check.
+The relief exaggerates copper thickness and is only for a cold fit test.
+Calibration_20x20x2_mm.stl is optional; skip it for the quickest print.
+Earlier PAD-FIT2 samples omit the black diagonal pad; use this revision.

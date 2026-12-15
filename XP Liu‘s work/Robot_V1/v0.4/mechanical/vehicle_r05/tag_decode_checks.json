@@ -1,0 +1,128 @@
+[
+  {
+    "id": 0,
+    "face": "front_left",
+    "decoded_id": 0,
+    "tag_size_m": 0.05,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 1,
+    "face": "front_right",
+    "decoded_id": 1,
+    "tag_size_m": 0.05,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 2,
+    "face": "right",
+    "decoded_id": 2,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 3,
+    "face": "rear_right",
+    "decoded_id": 3,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 4,
+    "face": "rear_left",
+    "decoded_id": 4,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 5,
+    "face": "left",
+    "decoded_id": 5,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 6,
+    "face": "front_left",
+    "decoded_id": 6,
+    "tag_size_m": 0.05,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 7,
+    "face": "front_right",
+    "decoded_id": 7,
+    "tag_size_m": 0.05,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 8,
+    "face": "right",
+    "decoded_id": 8,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 9,
+    "face": "rear_right",
+    "decoded_id": 9,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 10,
+    "face": "rear_left",
+    "decoded_id": 10,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 11,
+    "face": "left",
+    "decoded_id": 11,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 12,
+    "face": "front_left",
+    "decoded_id": 12,
+    "tag_size_m": 0.05,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 13,
+    "face": "front_right",
+    "decoded_id": 13,
+    "tag_size_m": 0.05,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 14,
+    "face": "right",
+    "decoded_id": 14,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 15,
+    "face": "rear_right",
+    "decoded_id": 15,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 16,
+    "face": "rear_left",
+    "decoded_id": 16,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  },
+  {
+    "id": 17,
+    "face": "left",
+    "decoded_id": 17,
+    "tag_size_m": 0.08,
+    "source": "actual STL upper face triangles"
+  }
+]

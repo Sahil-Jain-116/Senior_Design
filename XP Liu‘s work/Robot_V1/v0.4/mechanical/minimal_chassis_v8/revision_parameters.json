@@ -1,0 +1,64 @@
+{
+  "revision": "M08 / 2026-11-20",
+  "phone": "Removed both shoes and dedicated deck features",
+  "pcb_hooks": {
+    "overlap_per_side_mm": 1.5,
+    "previous_overlap_mm": 0.6,
+    "seat_z_mm": 52,
+    "gap_mm": 1.7,
+    "top_z_mm": 57.1
+  },
+  "motors": [
+    {
+      "side": -1,
+      "center_x_mm": 67,
+      "seat_z_mm": 7.5,
+      "gearbox_top_z_mm": 30.0,
+      "side_gap_mm": 19.0,
+      "side_clearance_mm": 0.2,
+      "capture_overlap_mm": 0.8,
+      "seat_to_lip_gap_mm": 22.7,
+      "spring_wall_mm": 1.8,
+      "snap_width_mm": 6,
+      "snap_centres_y_mm": [
+        117,
+        142
+      ],
+      "installation": "Hook outer edge, then press inner edge down",
+      "release": "Spread the two inboard snaps toward chassis centre, then lift inner motor edge",
+      "status": "Unvalidated physical PLA fit; independent fit coupons supplied"
+    },
+    {
+      "side": 1,
+      "center_x_mm": 187,
+      "seat_z_mm": 7.3,
+      "gearbox_top_z_mm": 29.8,
+      "side_gap_mm": 19.0,
+      "side_clearance_mm": 0.2,
+      "capture_overlap_mm": 0.8,
+      "seat_to_lip_gap_mm": 22.7,
+      "spring_wall_mm": 1.8,
+      "snap_width_mm": 6,
+      "snap_centres_y_mm": [
+        117,
+        142
+      ],
+      "installation": "Hook outer edge, then press inner edge down",
+      "release": "Spread the two inboard snaps toward chassis centre, then lift inner motor edge",
+      "status": "Unvalidated physical PLA fit; independent fit coupons supplied"
+    }
+  ],
+  "caster": {
+    "measured_total_height_mm": 20,
+    "nominal_deck_clearance_mm": 13.85,
+    "bearing_plane_above_deck_underside_mm": 6.15,
+    "roof_thickness_mm": 3,
+    "old_bearing_plane_mm": 10.15,
+    "contact_xy_mm": [
+      127,
+      260
+    ],
+    "flange": "Original universal tie access retained; flange outline unmeasured"
+  },
+  "print_authorization": "Design only; no printing requested for this revision"
+}

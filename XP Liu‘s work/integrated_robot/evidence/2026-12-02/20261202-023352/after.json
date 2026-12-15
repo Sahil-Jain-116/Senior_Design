@@ -1,0 +1,55 @@
+{
+  "api": 2,
+  "boot_id": "d2fc1af57040ec72",
+  "uptime_ms": 2128597,
+  "encoders": [
+    12668,
+    -16576
+  ],
+  "motion": "stopped",
+  "run": 0,
+  "pwm": [
+    0,
+    0
+  ],
+  "armed": false,
+  "drive_available": true,
+  "battery_mv": 7825,
+  "last_stop": "stop command",
+  "driver_ok": true,
+  "last_fault_mask": 0,
+  "safety_seq": 0,
+  "safety_reason": "none",
+  "operator_stop_seq": 0,
+  "mac": "70:04:1D:AF:76:A0",
+  "tof": [
+    {
+      "state": "valid",
+      "mm": 274,
+      "status": 0,
+      "signal_kcps": 8800,
+      "ambient_kcps": 360,
+      "sigma_mm": 1.25,
+      "age_ms": 18
+    },
+    {
+      "state": "valid",
+      "mm": 280,
+      "status": 0,
+      "signal_kcps": 9352,
+      "ambient_kcps": 1016,
+      "sigma_mm": 1.25,
+      "age_ms": 81
+    }
+  ],
+  "uwb": [
+    {
+      "line": "Tag start run, Id:0, Rate:6.8M",
+      "age_ms": 2127132
+    },
+    {
+      "line": "Tag start run, Id:0, Rate:6.8M",
+      "age_ms": 2127131
+    }
+  ]
+}

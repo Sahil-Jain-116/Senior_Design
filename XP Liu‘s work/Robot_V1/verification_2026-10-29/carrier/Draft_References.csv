@@ -1,0 +1,11 @@
+﻿Reference,Value,Footprint,Status,Six_board_count
+J1,MAIN J14 / J15,UWB_Carrier:Header_1x06_MainBoard,DRAFT,6
+U1,MAUWBM,UWB_Carrier:MAUWBM_Manual_Numbering,DRAFT,6
+R1,2.2k / 5%,UWB_Carrier:R_0805_MainBoard,OPTIONAL - may omit,6
+D1,PWR / RED 1206,UWB_Carrier:LED_1206,OPTIONAL - may omit,6
+R2,2.2k / 5%,UWB_Carrier:R_0805_MainBoard,OPTIONAL - may omit,6
+D2,RUN / RED 1206,UWB_Carrier:LED_1206,OPTIONAL - may omit,6
+C3,100n / 50V X7R,UWB_Carrier:C_1206_MainBoard,DRAFT,6
+C4,100u / P2.5-3.5 / D<=8,UWB_Carrier:CP_D8_P2p5_3p5_MainBoard,DRAFT,6
+SW1,RESET / OPTIONAL,UWB_Carrier:Reset_MainBoard,OPTIONAL - may omit,6
+J2,SWD TEST PADS,UWB_Carrier:SWD_4_TestPads,OPTIONAL - may omit,6

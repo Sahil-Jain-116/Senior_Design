@@ -1,0 +1,57 @@
+{
+  "native_reopened": true,
+  "timeline": 1300,
+  "parameters": 21,
+  "printed_parts": 11,
+  "candidate_pairs_checked": 112,
+  "positive_interferences": 0,
+  "active_feature_errors": 0,
+  "suppressed_development_features": [
+    "Frame locating tenon (1)",
+    "Frame locating through clearance (1)",
+    "Frame locating tenon (3)",
+    "Frame locating through clearance (3)",
+    "External retention slot after rail construction",
+    "External retention slot after rail construction (2)"
+  ],
+  "main_PCB_source_unchanged": true,
+  "Tag_files_unchanged": 46,
+  "extra_prints": [
+    {
+      "file": "optional_pololu/Pololu3692_adapter_flat_print.stl",
+      "watertight": true,
+      "components": 1,
+      "print_size_mm": [
+        25.399993896484375,
+        20.0,
+        5.399999618530274
+      ]
+    },
+    {
+      "file": "fit_test/chassis_coupon_flat_print.stl",
+      "watertight": true,
+      "components": 1,
+      "print_size_mm": [
+        41.0,
+        47.0,
+        13.300000190734863
+      ]
+    }
+  ],
+  "sha256": {
+    "ECE445_M04_straight_posts_secure_mounts.f3d": "1d914baf6814b1c26325dccb76cea354d7a99d045eb77923222ea43304cc6b3a",
+    "ECE445_M04_straight_posts_secure_mounts.step": "fa1f804905d79473e8e385abd4f8bde7a40ea83f8ebf5378e7c57c969bc2c908",
+    "stl_print_oriented\\01_BASE_flat_integral.stl": "9a0660c1ec9f40c40da89cc4cbf715e0467cc6624ce683bb13ab223861a7fe3b",
+    "stl_print_oriented\\02_MOTOR_left_vendor_seat.stl": "5a1a94b19b94f11f13f10a4c0abc10d9c3de55fd0aa8beb250e78316fe1462cd",
+    "stl_print_oriented\\02_MOTOR_right_vendor_seat.stl": "a4d1a2ab00c32a9b7960d047339096b3b25b8c720ac6fd7da5ddb8aad0293842",
+    "stl_print_oriented\\03_CASTER_replaceable_height_saddle.stl": "89bb55f4de6c943a7548f5b56392e0965e6f3efde2bc2ed0e0392b78aa6e0623",
+    "stl_print_oriented\\04_PHONE_left_sliding_jaw.stl": "1c98e06addea1959beaa98ba5704c8603a24a50d8605ac6f623f2bb073852f01",
+    "stl_print_oriented\\04_PHONE_right_sliding_jaw.stl": "7912a15388b5bca292a37ea77a5c77b4b6384aa846e7d5aeb8e4664e53442453",
+    "stl_print_oriented\\05_UWB_left_straight_post.stl": "aa5d2dd76b5746aa5130ce16d8f5375c2fdb3d96710b4dd5473572c3ef56c1f6",
+    "stl_print_oriented\\05_UWB_right_straight_post.stl": "1df497e57612a7cb88e9d9328f7d5017933e1a54ffc31a962b6eb954d00f1d10",
+    "stl_print_oriented\\06_TAG_FRAME_one_piece_lift_off.stl": "30272a7e14bb010fb0bf51a70d43024cbb7222e1806b0c1b0e41b4415e3e722b",
+    "stl_print_oriented\\07_MOTOR_left_snap_cover.stl": "9194c44a397b505cfe4a1312b01392900e56eb17d096a5cd16ebd76eddb459c1",
+    "stl_print_oriented\\07_MOTOR_right_snap_cover.stl": "8284e2ce1bf1a222fe7ea6b24980e4760c459cba29c366a9d2ab99b8705d04e6"
+  },
+  "printing": "No slicer or printer operations. Physical fit, snap fatigue and bridging remain untested."
+}

@@ -1,0 +1,15 @@
+Removed intermediate base; rebuilding final geometry with no suppressed base dependency chain
+Final centered PCB supports and UWB sockets built
+Final caster, sensors, power locators and Tag reliefs built
+Built two side snap clips on right
+Built two side snap clips on left
+Four integrated PCB side snap clips built
+Final clean base exported and reopened
+Removed intermediate base; rebuilding final geometry with no suppressed base dependency chain
+Final centered PCB supports and UWB sockets built
+Final caster, sensors, power locators and Tag reliefs built
+Built two side snap clips on right
+Built two side snap clips on left
+Four compact PCB post-top hooks built; no separate spring arms or release tabs
+Final clean base built; export and reopened native check running
+Final clean base exported and reopened

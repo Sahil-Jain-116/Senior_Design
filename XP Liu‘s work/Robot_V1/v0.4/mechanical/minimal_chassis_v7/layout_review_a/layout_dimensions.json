@@ -1,0 +1,147 @@
+{
+  "status": "AWAITING USER LAYOUT APPROVAL; 2D ONLY",
+  "units": "mm",
+  "display_coordinates": "x positive vehicle-right; y from front toward rear; z above deck underside",
+  "overall_target": [
+    232,
+    300
+  ],
+  "deck_main_target": [
+    224,
+    294,
+    3
+  ],
+  "PCB": {
+    "center": [
+      0,
+      149
+    ],
+    "size": [
+      140,
+      120,
+      1.6
+    ],
+    "bottom_z": 52,
+    "post_centers": [
+      [
+        -66,
+        93
+      ],
+      [
+        66,
+        93
+      ],
+      [
+        -66,
+        205
+      ],
+      [
+        66,
+        205
+      ]
+    ],
+    "orientation": "M06 unchanged"
+  },
+  "motor": {
+    "nominal_axle_y": 119,
+    "nominal_axle_z": 18.65,
+    "nominal_wheel_centers_x": [
+      -86,
+      86
+    ],
+    "envelope_y": [
+      102.8,
+      178.282
+    ],
+    "source": "FIT0450 official reference geometry; shift inward26 and rearward52 from M06",
+    "front_cover_to_post_gap": 4,
+    "inner_plug_clearance": 30
+  },
+  "power": {
+    "battery_frame": [
+      10.4,
+      230.2,
+      92.6,
+      57.6
+    ],
+    "converter_frame": [
+      -103,
+      235,
+      79,
+      48
+    ],
+    "center_corridor_width": 34.4,
+    "nominal_frame_bottom_z": 3,
+    "hardware_bearing_z": 5.4,
+    "adjustment": "Aim for +/-2 lateral; revise outer locator geometry after trial. Not a validated travel range."
+  },
+  "caster": {
+    "center": [
+      0,
+      204
+    ],
+    "saddle_box": [
+      -32,
+      181,
+      64,
+      46
+    ],
+    "hardware_status": "Height/flange unmeasured; rearward stability must be checked with actual masses"
+  },
+  "phone": {
+    "example": [
+      -82.5,
+      45,
+      165,
+      12
+    ],
+    "seat_z": 18,
+    "example_height": 75,
+    "back_height": 65,
+    "lens_status": "Must clear front Tag top or central gap for each phone"
+  },
+  "front_sensors": {
+    "x": [
+      -32.8,
+      0,
+      32.8
+    ],
+    "pcb_y": 5,
+    "rear_plug_reserve": [
+      7.5,
+      27.5
+    ]
+  },
+  "tags": {
+    "all_carrier_size": 68.5,
+    "front_plane_y": 32,
+    "side_center_y": 240,
+    "rear_plane_y": 296,
+    "fit": "Preserve original 69 slot and full lip section",
+    "new_prints": "Side/rear small carriers need their own IDs; do not scale existing large Tags"
+  },
+  "UWB": {
+    "centers": [
+      [
+        -92,
+        195
+      ],
+      [
+        92,
+        195
+      ]
+    ],
+    "board_bottom_z": 90,
+    "antenna_top_z": 140.5
+  },
+  "not_validated": [
+    "3D collisions",
+    "Physical fit",
+    "Ground clearance/hub offset",
+    "Stability/loaded centre of gravity",
+    "Phone optics",
+    "FOV and Tag detection range",
+    "Cable bend radius",
+    "Populated PCB heights"
+  ]
+}

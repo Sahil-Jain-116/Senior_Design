@@ -1,0 +1,51 @@
+{
+  "scope": "Analytical/sensitivity/hybrid models. NOT a complete robot or validated converter, RF, firmware, or thermal digital twin. No native CAD changes.",
+  "native_hashes": {
+    "Robot_V1.kicad_dru": "762d6330dbab830084df13e17a15bb370ecb65b5247809e4f729eff3d4d58c8c",
+    "Robot_V1.kicad_pcb": "73cc40b1fcde85fc9acc887fd1e027e753554cc3e495d2883f47ffb35cdd069d",
+    "Robot_V1.kicad_pro": "7c61daf2a7e5cc44bd11865abb36a65e6aee246feac62ae000e8de4b69c9ea95",
+    "Robot_V1.kicad_sch": "c632821445037d8abea229196a4daf20adae93e7e3f4dba106b3d21d48670b0c",
+    "Robot_V1.kicad_sym": "686dc76928e4d0dd6264c31edcc180073fb33084e6ab5d12bc56fb739cd577ae",
+    "V04_01_Power.kicad_sch": "22259eb49d7c16ba1d3c75c7e29479a5921b1f25d6d80db11db863b0e35a5be5",
+    "V04_02_Controller.kicad_sch": "fd53815ee0a4733f7b6d680b8fc1dbbb5ed1954972607a32ec0f642e3f0efbc1",
+    "V04_03_USB.kicad_sch": "29e67960a4132732cc6dc59effd6c5fa75b10077ad0dbdbd35b9b1525d43c044",
+    "V04_04_Driver.kicad_sch": "a5b1a4206d0d78dc2107911716f079595fc748a6f2ee6a7129bd4f1af34b5611",
+    "V04_05_Driver.kicad_sch": "0dd304eb51d8bb624b1c127696bb361e695d99ccbadbbaf5db582a182deba9bb",
+    "V04_06_Sensors.kicad_sch": "a65e771086773e6480759b570de49ceddfca30e9b37ab0d82c4bc13766ff8048",
+    "V04_07_Encoders.kicad_sch": "71788199acd86625b88feabd88dce8f77a7c28ed6107afff33e0bfb35083fa14",
+    "V04_08_Control.kicad_sch": "608bc7e179fc43b689498aee7fb872b640b245ccf0396c858d43c95413982481",
+    "V04_09_Cameras.kicad_sch": "00eade61ad75d91eb66188c2eb6681949ff3830e817912b0f11f75a4ddee0bb7",
+    "V04_10_UWB_Power.kicad_sch": "f5b1a0a8d6f20d63a9ce88d886879022b847d168ba1c3f06f5e1caf29575dea0"
+  },
+  "netlist_sha256": "f52356b3783eabde94e714756aba11fc605c397557303cbf052c1c40243fc0ee",
+  "correction": "IMODE pin7=GND is fixed off-time with auto retry, supports 100% duty current regulation. Earlier cycle-by-cycle/nFAULT documentation was incorrect.",
+  "power": {
+    "scenarios": 96,
+    "scenarios_crossing_worst_falling_threshold": 86,
+    "release_margin_at_3p2_mV": 11.276000000000508,
+    "fall_margin_at_3p2_mV": 58.40000000000023,
+    "fall_margin_with_25mV_ripple_trough_mV": 33.40000000000032,
+    "scope": "Crossing is a screening flag, not proof reset asserts: supervisor glitch filter and converter dynamics are not modeled. Scenario counts are not failure probabilities."
+  },
+  "battery_scenarios": 48,
+  "motor_scenarios": 27,
+  "motor_thresholds_A": [
+    1.4132284364526377,
+    1.5602836879432624,
+    1.727450044939105
+  ],
+  "motor_step_convergence_rms_A": [
+    1.4832679572238536,
+    1.4844930049127982
+  ],
+  "motor_timestep_check": "Passed RMS difference <0.03 A at dt=0.25us vs 0.125us",
+  "motor_scope": "Prescribed back EMF; does not predict chassis speed/torque; cannot establish brake-mode reverse-current protection.",
+  "energy_to_raise_6V_to_7p5V_at_minC_mJ": 7.614000000000001,
+  "energy_to_raise_6V_to_16V_at_minC_mJ": 82.72,
+  "diode_thermal_cases": 120,
+  "required_D1_theta_at_5p31A_VF0p51_Ta40_Tj125_C_W": 31.387319522912744,
+  "I2C_cases": 16,
+  "firmware_reference_sequences": 117649,
+  "firmware_scope": "Reference contract only; no robot firmware exists here; no claim actual MCU behavior tested.",
+  "release_recommendation": "HOLD unconditional release. Manufacturing files pass CAD checks, but UWB voltage specification conflict, power/ramp uncertainty and thermal/current envelope remain open. TA may review this as an engineering prototype with explicit limits."
+}

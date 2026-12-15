@@ -1,0 +1,28 @@
+[
+  {
+    "part": "11_TOF_5396_exact_chassis_coupon",
+    "dimensions_mm": [
+      32.79999923706055,
+      14.0,
+      32.0
+    ],
+    "slot_gaps_mm": [
+      1.5,
+      1.5
+    ],
+    "single_watertight": true
+  },
+  {
+    "part": "12_ESP32CAM_exact_chassis_coupon",
+    "dimensions_mm": [
+      32.400001525878906,
+      14.0,
+      20.0
+    ],
+    "slot_gaps_mm": [
+      1.0,
+      1.0
+    ],
+    "single_watertight": true
+  }
+]

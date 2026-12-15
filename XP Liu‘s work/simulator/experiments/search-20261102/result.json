@@ -1,0 +1,146 @@
+{
+  "candidate": {
+    "kp_distance": 1.15,
+    "kp_heading": 3.0
+  },
+  "candidate_id": 15,
+  "baseline": {
+    "kp_distance": 0.8,
+    "kp_heading": 2.5
+  },
+  "eligible_for_review": true,
+  "groups": {
+    "train": {
+      "baseline": {
+        "trials": 24,
+        "passes": 24,
+        "collisions": 0,
+        "mean_cost": 12.144750489801167,
+        "mean_parking_seconds_successful": 8.043333333333333,
+        "mean_spin_seconds": 0.6700000000000002,
+        "mean_path_m": 2.357041961131891
+      },
+      "candidate": {
+        "trials": 24,
+        "passes": 24,
+        "collisions": 0,
+        "mean_cost": 11.841775517859464,
+        "mean_parking_seconds_successful": 7.721666666666667,
+        "mean_spin_seconds": 0.6733333333333336,
+        "mean_path_m": 2.3600472030497444
+      },
+      "rescued": [],
+      "regressed": [],
+      "paired_successes": 24,
+      "paired_parking_delta_seconds": -0.32166666666666693
+    },
+    "holdout": {
+      "baseline": {
+        "trials": 48,
+        "passes": 48,
+        "collisions": 0,
+        "mean_cost": 12.058959930432836,
+        "mean_parking_seconds_successful": 8.026250000000001,
+        "mean_spin_seconds": 0.6250000000000001,
+        "mean_path_m": 2.362021844755015
+      },
+      "candidate": {
+        "trials": 48,
+        "passes": 48,
+        "collisions": 0,
+        "mean_cost": 11.792519611877395,
+        "mean_parking_seconds_successful": 7.783333333333334,
+        "mean_spin_seconds": 0.6066666666666668,
+        "mean_path_m": 2.3645820829978064
+      },
+      "rescued": [],
+      "regressed": [],
+      "paired_successes": 48,
+      "paired_parking_delta_seconds": -0.24291666666666667
+    }
+  },
+  "training_ranking": [
+    {
+      "profile": {
+        "kp_distance": 1.15,
+        "kp_heading": 3.0
+      },
+      "trials": 24,
+      "passes": 24,
+      "collisions": 0,
+      "mean_cost": 11.841775517859464,
+      "mean_parking_seconds_successful": 7.721666666666667,
+      "mean_spin_seconds": 0.6733333333333336,
+      "mean_path_m": 2.3600472030497444
+    },
+    {
+      "profile": {
+        "kp_distance": 1.4,
+        "kp_heading": 3.0
+      },
+      "trials": 24,
+      "passes": 24,
+      "collisions": 0,
+      "mean_cost": 11.88614413976696,
+      "mean_parking_seconds_successful": 7.715,
+      "mean_spin_seconds": 0.6916666666666669,
+      "mean_path_m": 2.3617255431321196
+    },
+    {
+      "profile": {
+        "kp_distance": 1.4,
+        "kp_heading": 4.0
+      },
+      "trials": 24,
+      "passes": 24,
+      "collisions": 0,
+      "mean_cost": 11.900648182466687,
+      "mean_parking_seconds_successful": 7.75,
+      "mean_spin_seconds": 0.6766666666666669,
+      "mean_path_m": 2.3598911973884005
+    },
+    {
+      "profile": {
+        "kp_distance": 0.9,
+        "kp_heading": 3.0
+      },
+      "trials": 24,
+      "passes": 24,
+      "collisions": 0,
+      "mean_cost": 11.970374299187496,
+      "mean_parking_seconds_successful": 7.93,
+      "mean_spin_seconds": 0.6366666666666668,
+      "mean_path_m": 2.3580753540218238
+    },
+    {
+      "profile": {
+        "kp_distance": 0.8,
+        "kp_heading": 2.5
+      },
+      "trials": 24,
+      "passes": 24,
+      "collisions": 0,
+      "mean_cost": 12.144750489801167,
+      "mean_parking_seconds_successful": 8.043333333333333,
+      "mean_spin_seconds": 0.6700000000000002,
+      "mean_path_m": 2.357041961131891
+    },
+    {
+      "profile": {
+        "kp_distance": 1.15,
+        "kp_heading": 4.0
+      },
+      "trials": 24,
+      "passes": 24,
+      "collisions": 0,
+      "mean_cost": 12.161525346669137,
+      "mean_parking_seconds_successful": 7.96,
+      "mean_spin_seconds": 0.7066666666666669,
+      "mean_path_m": 2.3595402016370586
+    }
+  ],
+  "total_trials": 360,
+  "elapsed_seconds": 168.18668210000033,
+  "defaults_changed": false,
+  "deployed": false
+}

@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+# Simplified SBM1040 POWERMITE3 envelope; units 0.1 inch.
+Transform { translation 0.0 -0.19685 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor .7 .72 .75 } } geometry Box { size 1.610236 1.744094 0.07874 } } ] }
+Transform { translation 0.0 -0.19685 0.255906 children [ Shape { appearance Appearance { material Material { diffuseColor .12 .13 .14 } } geometry Box { size 1.610236 1.744094 0.385827 } } ] }
+Transform { translation 0.0 0.807087 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor .7 .72 .75 } } geometry Box { size 0.720472 0.275591 0.07874 } } ] }
+Transform { translation -0.360236 -1.299213 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor .7 .72 .75 } } geometry Box { size 0.359843 0.397638 0.07874 } } ] }
+Transform { translation 0.360236 -1.299213 0.03937 children [ Shape { appearance Appearance { material Material { diffuseColor .7 .72 .75 } } geometry Box { size 0.359843 0.397638 0.07874 } } ] }

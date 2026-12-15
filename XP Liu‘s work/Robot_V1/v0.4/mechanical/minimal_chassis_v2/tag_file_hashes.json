@@ -1,0 +1,237 @@
+{
+  "untouched_source": "../vehicle_r10/stl/tag_*.stl",
+  "files": [
+    {
+      "name": "tag_00_black_00.stl",
+      "sha256": "aa76cd380fd188fd1936252f503a60750a8caf4fd3fff27bb89f69f010f03247",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_00_black_01.stl",
+      "sha256": "21e7e35dc788b531c219ff5c2ffbafe69d2530286981882445a261de3aee076d",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_00_white.stl",
+      "sha256": "45aab9c3b8c93aef7f68260c3153ff8af870a767d2a0b328a4539ca59821a1e2",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_01_black_00.stl",
+      "sha256": "6129dc2a8242b29d1abe68397d0bba2d497ced4333d9b44828e2c6d747e12ac6",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_01_white.stl",
+      "sha256": "5bd1998b90d2ed4e5e6671742eb5007c77863f9cec635d4d35030f8526c8c90b",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_02_black_00.stl",
+      "sha256": "7f030ede96a9f33098e66e851972aca61f00d79955abecda05daa3c87efd59c6",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_02_white.stl",
+      "sha256": "89aa19d7030a05ebd8e0ecd38154b9df324c9453f468ee36153096a4b2253852",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_03_black_00.stl",
+      "sha256": "4279be51b7feb2ad5d9b092f7cde32ad589f9d864efa631dc2a743a9c2d004ee",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_03_white.stl",
+      "sha256": "1202b4baa679de954ee9f23248bdeffead65144054056cd2e9ac57ef9bd54e1a",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_04_black_00.stl",
+      "sha256": "7175f4cb66a7cd9de8ccd1e1cb410eec459ad2371de05a9e9e372b1817dcd44c",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_04_white.stl",
+      "sha256": "f34f6f033993fee072a860cc07105d35e20755110ff7c7db18f60090a7ed6026",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_05_black_00.stl",
+      "sha256": "b883e133e3683583dbed5bee5e21a60f9dd1969ada41fe8b9c28c4ddd5121589",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_05_black_01.stl",
+      "sha256": "20617cf308e44635c94bd41d7a40fc9392846b5b9320fd87e5aa5bbf0b3b688f",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_05_white.stl",
+      "sha256": "9e458c95d6943916b8ff4f4d6963a3d472b393a59c9f35be42d1869808a34ade",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_06_black_00.stl",
+      "sha256": "a50b9b9592a2b510ce65e285640a35e823500b386fcc76bd5374214365de20da",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_06_black_01.stl",
+      "sha256": "a63bd5e0f83369189f2e9d47cc03f532d4542266102b43363623b056d0812a3d",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_06_black_02.stl",
+      "sha256": "872c9d2613623a564522fab6d51c91e9c5e7caf7e9df6f773285180d406ae8e3",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_06_white.stl",
+      "sha256": "4501cf675c1bc2e307ec6acc09de1107a00b9f6174bca1a5938835337086e1db",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_07_black_00.stl",
+      "sha256": "7f1a311e7766d0c69d6e4238666697bd7ff12d87a93af85f57753371ddc7b9cf",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_07_white.stl",
+      "sha256": "511338557d12d0d2ede210b34dca714fe3fcf098d024c90ea5fbb97d66433328",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_08_black_00.stl",
+      "sha256": "dea4106bfcb549f0a462c9ce4969f05a6e6c5221c5f4b10695d4e028b9abd635",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_08_black_01.stl",
+      "sha256": "511f53997cfb2aaff538be231dcc3d027551521ce8b9d01a9bb8baa33774b507",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_08_white.stl",
+      "sha256": "db9abde5c56fb3b8066bdc148224da5660e087898e3d9dddf10bbf1779c607de",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_09_black_00.stl",
+      "sha256": "6cf4c70b1ab4f8cf3de2c6d525d04a5cd1c91a829d5a69d8905c79ce5f60b315",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_09_white.stl",
+      "sha256": "276c24b4442d2ce8eb0cdfbd4578c6c403c6041e2ebc6ac7c0176c970f5b462a",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_10_black_00.stl",
+      "sha256": "732f1b61b723a1e0c1bf67b2f15dba0a5142d42071e4d9ac5c849e033881a61a",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_10_black_01.stl",
+      "sha256": "f91ced4776606d95f2e86f033f16b9f4134ee9adf27eb495c0a7b2fe40a5af31",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_10_white.stl",
+      "sha256": "3e36542b946c2da45e079e927b1f146bc0a89d2736a615fa01774f37174188cc",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_11_black_00.stl",
+      "sha256": "3c3e7d62daa9e3cf144613bfd48b010bff94ff4f0c4856307fef0d1943f40317",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_11_black_01.stl",
+      "sha256": "48872f265caa1f7e4d2b00dead76cb39935ebaea1b3b30bfcbd5f45f03baa941",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_11_white.stl",
+      "sha256": "12d2e4ccd7f981118756007eafe4b20099557cd5d3a0d01c97b7179d39b94976",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_12_black_00.stl",
+      "sha256": "1a6093cfc70a266b9e60daa23c4f5e41c575cabf97badae584f2d9cd82a02e4f",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_12_white.stl",
+      "sha256": "10b885b4e90b74b722ef8c947ac797f08c26b883735f71dec896ed18f1967a62",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_13_black_00.stl",
+      "sha256": "cbf80374e353eaafed79fdb9608d6180e2a9274611076fb5d707c7a41e8a82be",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_13_white.stl",
+      "sha256": "617b31a290ac0703cb944fa1e55a9fc0eab19e28eb8af51fa84b6e074fb206a8",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_14_black_00.stl",
+      "sha256": "0281cb4ec90b1bf22a0b7e72bf33375f94af043c8fbb6e3c421375b8660661a9",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_14_black_01.stl",
+      "sha256": "3f4b15e477c0b1cdd3a16521d2caed029fcb3e12f7e9baea5ee7ff36cb490fd3",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_14_white.stl",
+      "sha256": "4868ad6797ce2ce5cb9ac7764cca90cc07f1dcdbaeb2668b6fe46293ee4fde4f",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_15_black_00.stl",
+      "sha256": "dc0552b73599cb5787390bbcdb12565e2a6e01a352446973bc8324216c20a3d8",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_15_white.stl",
+      "sha256": "2b39bf26802df43ad2125436ccb88fb6c90638a730c4475197f6dc662d0a730b",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_16_black_00.stl",
+      "sha256": "ef674c29d0a4930a907cb5811751fba5a88444a6e5b4e9f225addfe2766b43c3",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_16_black_01.stl",
+      "sha256": "73378524481e841fecaaa18ffff73442a93a583da91bbde04cb2552aa74971d8",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_16_black_02.stl",
+      "sha256": "570583219b5f5868136d4e8288ae0d4706b3a52d5e1cfb2db7bc51dd7f990caa",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_16_white.stl",
+      "sha256": "d2b4588a95d3d9f74504e817e66806b9f9f92eb5ef3c18ec705ebf675a0c0da9",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_17_black_00.stl",
+      "sha256": "6773d110c46ab5bb0a1331e9d86d5a2760944ad2e70e921af5dde081f5720238",
+      "matches_previous_baseline": true
+    },
+    {
+      "name": "tag_17_white.stl",
+      "sha256": "1a3c9ed314c031f14df67a2eb48683749c604ae2221a64cc4808b0b00f839e71",
+      "matches_previous_baseline": true
+    }
+  ],
+  "count": 46,
+  "previous_audit": "../minimal_chassis_v1/tag_preservation_audit.json"
+}

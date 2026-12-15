@@ -1,0 +1,322 @@
+[
+  {
+    "component": "02_MOTOR_right_vendor_tray",
+    "sketch": "Tray optional cross bore circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "02_MOTOR_right_vendor_tray",
+    "sketch": "Complete cap pin passage through adjacent tray circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "03_CASTER_replaceable_saddle",
+    "sketch": "Caster printed joint retaining pin",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "03_CASTER_replaceable_saddle",
+    "sketch": "Caster printed joint retaining pin (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "07_MOTOR_right_pinned_cover",
+    "sketch": "Cover cross pin circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "PCB retention bore through straight column",
+    "diameter_mm": 3.5999999999999943
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "PCB retention bore through straight column (1)",
+    "diameter_mm": 3.5999999999999943
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "PCB retention bore through straight column (2)",
+    "diameter_mm": 3.5999999999999943
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "PCB retention bore through straight column (3)",
+    "diameter_mm": 3.5999999999999943
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor tray optional cross pin circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor cap retaining cross bore circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor pin head clearance circle",
+    "diameter_mm": 3.3999999999999986
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor pin head clearance circle (1)",
+    "diameter_mm": 3.3999999999999986
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor tray optional cross pin circle (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor cap retaining cross bore circle (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor pin head clearance circle (2)",
+    "diameter_mm": 3.400000000000034
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Motor pin head clearance circle (3)",
+    "diameter_mm": 3.400000000000034
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Caster saddle pin",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Caster saddle pin (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (2)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (3)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (4)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (5)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (6)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (7)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (8)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Phone width index circle (9)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "UWB transverse pin circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "UWB transverse pin circle (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "V2 frame through-deck retaining pin",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Recessed lower formed pin head",
+    "diameter_mm": 3.3999999999999986
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "V2 frame through-deck retaining pin (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Recessed lower formed pin head (1)",
+    "diameter_mm": 3.3999999999999986
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "V2 frame through-deck retaining pin (2)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Recessed lower formed pin head (2)",
+    "diameter_mm": 3.3999999999999986
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "V2 frame through-deck retaining pin (3)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Recessed lower formed pin head (3)",
+    "diameter_mm": 3.400000000000034
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Shell transverse filament pin",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Shell transverse filament pin (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Shell transverse filament pin (2)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "01_BASE_compact_flat_integral",
+    "sketch": "Shell transverse filament pin (3)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "02_MOTOR_left_vendor_tray",
+    "sketch": "Tray optional cross bore circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "02_MOTOR_left_vendor_tray",
+    "sketch": "Complete cap pin passage through adjacent tray circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "07_MOTOR_left_pinned_cover",
+    "sketch": "Cover cross pin circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "08_BATTERY_V4_tested83p8x43p5_frame",
+    "sketch": "Existing V2 filament retention bore",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "08_BATTERY_V4_tested83p8x43p5_frame",
+    "sketch": "Existing V2 filament retention bore (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "04_PHONE_left_adjustable_tall_shoe",
+    "sketch": "Phone retaining cross bore circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "04_PHONE_right_adjustable_tall_shoe",
+    "sketch": "Phone retaining cross bore circle",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "06_SHELL_one_piece_all_small_tags",
+    "sketch": "Shell transverse filament pin",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "06_SHELL_one_piece_all_small_tags",
+    "sketch": "Shell transverse filament pin (1)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "06_SHELL_one_piece_all_small_tags",
+    "sketch": "Shell transverse filament pin (2)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "06_SHELL_one_piece_all_small_tags",
+    "sketch": "Shell transverse filament pin (3)",
+    "diameter_mm": 2.0
+  },
+  {
+    "component": "05_UWB_left_straight_support",
+    "sketch": "UWB retaining pin circle",
+    "diameter_mm": 2.0000000000000284
+  },
+  {
+    "component": "05_UWB_left_straight_support",
+    "sketch": "UWB carrier retention hole",
+    "diameter_mm": 3.200000000000003
+  },
+  {
+    "component": "05_UWB_left_straight_support",
+    "sketch": "UWB carrier retention hole (1)",
+    "diameter_mm": 3.200000000000003
+  },
+  {
+    "component": "09_CONVERTER_V4_integral_dual_end_clips",
+    "sketch": "Existing frame-to-chassis pin",
+    "diameter_mm": 2.0000000000000284
+  },
+  {
+    "component": "09_CONVERTER_V4_integral_dual_end_clips",
+    "sketch": "Chassis pin head clearance",
+    "diameter_mm": 3.400000000000034
+  },
+  {
+    "component": "09_CONVERTER_V4_integral_dual_end_clips",
+    "sketch": "Existing frame-to-chassis pin (1)",
+    "diameter_mm": 2.0000000000000284
+  },
+  {
+    "component": "09_CONVERTER_V4_integral_dual_end_clips",
+    "sketch": "Chassis pin head clearance (1)",
+    "diameter_mm": 3.400000000000034
+  },
+  {
+    "component": "05_UWB_right_straight_support",
+    "sketch": "UWB retaining pin circle",
+    "diameter_mm": 2.0000000000000018
+  },
+  {
+    "component": "05_UWB_right_straight_support",
+    "sketch": "UWB carrier retention hole",
+    "diameter_mm": 3.200000000000003
+  },
+  {
+    "component": "05_UWB_right_straight_support",
+    "sketch": "UWB carrier retention hole (1)",
+    "diameter_mm": 3.200000000000003
+  }
+]

@@ -1,0 +1,200 @@
+ECE445 R03 SIX-TAG UTILITY VEHICLE
+Fit prototype | 2026-11-02 | Geometry in mm
+
+WHAT CHANGED
+User target: 0.5-1.5 m following, vehicle-like exterior, paired small front tags,
+paired larger rear tags, one rearward tag on each side. R01/R02 remain untouched.
+R03 uses a sloped opaque windshield-shaped front, black side-window inlays,
+bumper, inset wheels with wheel arches, and a dark flared phone-camera baffle.
+The colored window-shaped parts are opaque printed plastic, not glazing.
+Do not put transparent plastic or a printed pattern in front of camera lenses.
+
+Nominal overall envelope: 250 W x 298.8 L x 231.5 H including bumper.
+Compared with R02, R03 is 21.2 wider and 40 longer. The extra width accommodates
+two rear 80 mm tags including independent quiet zones and hidden slide guides.
+The extra nose length accommodates the sloped front and two headlamp-style tags.
+Phone height remains the main height constraint. The inverted portrait phone
+is retained to keep its actual main camera near the vehicle centerline.
+This is a small utility-van form, not a low sports-car chassis.
+
+TAG LAYOUT AND IDENTITIES
+Family: tag36h11. All edges below are BLACK detection edges, excluding white border.
+Front: 2 x 50 mm; each white quiet-zone field 62.5, carrier 68.5 square.
+Rear: 2 x 80 mm; each white quiet-zone field 100, carrier 106 square.
+Sides: 1 x 80 mm each, centered toward the rear of the body.
+
+Robot  Front-left  Front-right  Right side  Rear-right  Rear-left  Left side
+A          0            1           2            3          4          5
+B          6            7           8            9         10         11
+C         12           13          14           15         16         17
+Left/right are the VEHICLE'S perspective while facing forward, not the viewer's.
+The older R02 ID-to-face and uniform 0.100 m size assumptions are superseded.
+Do not use R02 software metadata with R03 tags.
+
+The paired front/rear tags have different IDs and separate white quiet zones.
+Their center spacing is 160 mm at the front and 120 mm at the rear.
+Small front detection centers are 97.5 above assumed ground; larger targets 147.5.
+All tag planes remain vertical and flat, not wrapped across curves or the slope.
+The front 50 mm markers are a proposed appearance/close-range tradeoff; they
+are NOT certified to work at 1.5 m with the delivered cameras and streaming mode.
+The 80 mm tags may be preferable for the primary rear-following view. Test both.
+
+ONE LARGE TAG VERSUS TWO SMALLER TAGS
+A larger individual tag produces larger cells in the image at the same distance.
+Two separated tags provide spatial coverage/redundancy when one is obscured or
+outside the view, provided the remaining tag is independently detectable.
+When both are detected, known relative geometry can support a combined pose fit.
+This requires software integration; simply adding a second tag does not implement it.
+Do not promise better accuracy or twice the detection range from tag count alone.
+For a fixed camera/image scale, apparent edge pixels are approximately f_px * L / Z.
+Thus each 50 mm tag has 62.5% of the edge pixels of an 80 mm tag at the same range.
+This geometric ratio is not a measured detection threshold or error estimate.
+
+SOFTWARE HANDOFF
+tag_layout.json contains every ID, its individual size in meters, face, center
+and rotation. Use 0.050 m or 0.080 m for the appropriate ID; never one global size.
+CAD: +X toward vehicle left, +Y rearward, +Z up; origin at base underside center.
+Robot frame: x forward, y left, z up; origin at drive-axle midpoint projected onto
+assumed ground. The JSON supplies R_robot_from_CAD and t_robot_from_CAD_m.
+AprilTag frame: x right, y down, z into the printed tag viewed from outside.
+Use calibrated camera intrinsics and known tag corners for pose estimation.
+For a joint pose, transform all visible-tag corners into one vehicle frame and
+solve a calibrated PnP problem with suitable outlier rejection and ambiguity checks.
+Do not directly average raw tag tvec values: each tag has a different origin.
+Phone inversion and any stream rotation/resizing require consistent intrinsics
+and a measured camera-to-robot transform. Calibrate after final mechanical assembly.
+No detector/firmware has been changed by this mechanical revision.
+
+INTERNAL LAYOUT
+Chassis remains 224 x 254 x 4, axle centers (+/-90,-52,-15), 65 x 25 tires.
+FIT0450 motor strap cradles and FIT0007 23.5 mm caster spacer are retained.
+The 36 mm motor-center to wheel-center offset remains provisional until measured.
+Front half: v0.4 PCB, 140 x 120, PCB bottom Z=14, mounting spacing 132 x 112.
+Rear large tray: NP-F970/750 and battery plate, 104 x 82 usable nominal footprint,
+two straps plus insulating non-slip pad. Exact plate and cable dimensions unmeasured.
+Beside tray: DFR0946 reference 39 x 70 x 32, retained using base strap slots.
+Phone: inverted at front inside, reference 163.64 x 74.29 x 8.87; phone bottom Z=9.
+Actual variant/case and lens offset remain unmeasured. Center reference offset is 23.
+Reference lens is 74.14 above assumed ground. Check buttons and add a retention strap.
+Front ToFs move to two openings ABOVE the central camera baffle, with soft strap
+brackets on the front fascia. Two purchased board variants are not hole-compatible.
+Rear ESP32-CAM and its bracket move rearward by 12 from R02 to the new rear wall.
+Rear lens center is 80.5 above ground. Actual header depth/lens location needs fitting.
+Two UWB boards remain high at the rear corners, on the corner-post brackets.
+Keep antenna clearances and test RF with the populated shell and actual batteries.
+The master switch moves outward with the negative-X side panel (vehicle right).
+Its 6.8 clearance is for the recorded 6.35 bushing; use the supplied switch nut.
+Reference hardware envelopes are not vendor-accurate component or cable models.
+
+TAG PRINT AND ASSEMBLY
+White carrier 3.2 thick; black pieces 1.2 thick; recessed floor 2.0 thick.
+Pockets have 0.15 lateral clearance per edge. Use a fit coupon with your material.
+Merged black regions avoid seams between edge-adjacent black cells.
+At diagonal-only contacts, a 0.4 square relief removes non-manifold point edges.
+Actual STL faces, including these tiny reliefs, pass digital decoding for all IDs.
+Some codes have separate islands: one white plate plus one or more black pieces.
+Print black and white separately. AMS switching is not required.
+Bond the backs sparingly and keep the finished face flush, matte and unobstructed.
+The BLACK 3MF retains islands in their correct relative XY positions as an assembly
+guide; do not independently auto-arrange them if you want to preserve that guide.
+tag_sources/cad_tag_XX_check.png shows the decoded surface reconstructed from STL.
+
+SERVICE AND SLIDE GUIDES
+Nominal cassette side allowance 0.25; thickness allowance 0.2 each side.
+Remove roof to slide the large side/rear cards upward.
+Front cards slide out after removing the separate sloped panel: remove its two
+M3 screws at the lower feet after opening the roof. Its small fingers retain cards.
+Side/rear card top stops belong to the roof, with 0.4 nominal vertical play.
+Outer panels locate in the existing chassis slots with longer inward tongues.
+Disconnect ToF, ESP and switch cables before lifting their corresponding panels.
+The roof is removable for battery/phone service. Closed-roof phone charging cable
+clearance is not established; test the actual plug, especially a straight USB plug.
+
+FRONT CAMERA BAFFLE
+74 x 58 outer flange around a 64 x 48 mouth; flares to a 22 x 20 inner opening.
+The inner end stays clear of the R02 phone cradle in the modeled nominal pose.
+It conceals the phone body; it is not a lens, mirror, glass or light filter.
+It moves the external aperture forward: check actual wide-angle corners, exposure
+and minimum following range with the assembled fascia. Enlarge or shorten if needed.
+Do not tune camera alignment using the cosmetic windshield; align the actual lens.
+
+FILES
+ECE445_R03_Complete_Model.zip: STLs, print plates, editable source, checks and guide.
+ECE445_R03_First_Fit.zip: interface coupons, inherited fit parts, plus one 50 mm
+and one 80 mm tag for actual camera range testing BEFORE printing the full shell.
+print_plates/STRUCTURE*: one robot's light/neutral structural parts.
+print_plates/DARK_TRIM*: one robot's windshield, side inlays, bumper and baffle.
+print_plates/A_WHITE,A_BLACK etc: all six tags for one specific robot.
+print_plates/FIRST_FIT* and FIRST_TAG*: one initial fit/range test set.
+All 3MF files are GEOMETRY ONLY, no G-code, material profile or support settings.
+Use the actual A2L printer/material profile. Nominal A2L volume 330 x 320 x 325.
+Individual parts are already oriented and translated onto Z=0 for printing.
+Not all parts belong on one build plate. No job has been submitted to a printer.
+
+PRINT ORIENTATIONS
+Base, tray, standoffs, motor/caster parts retain R02 broad-base-down orientations.
+Walls: exterior face down; printed slide guides face upward. Check bridge lips.
+Roof: outer top down. Tall card-stop fingers and locating features need slice review.
+Sloped panel: its broad sloped outer face down, not upright; support lower feet
+or fingers only if required by your slicer/material. It is a separate printed part.
+Camera baffle: wide mouth down; review wall attachment through the tapered section.
+Black side-window inserts: broad flat back down. Bond into their shallow recesses.
+Tall rear corner posts: on side; UWB brackets may need supports.
+Phone parts, rear ESP seat and front ToF brackets: broad back down.
+Tags: white back down/pockets up; black pieces back down.
+For an indoor PLA fit trial, provisional starting values are 0.4 nozzle, 0.20 layers,
+4 walls, 5 top/bottom layers, about 25% infill; 5 walls on motor/phone fixtures.
+Material remains unconfirmed. These are unvalidated starting values, not a preset.
+Verify slices and dimensions; do not scale the full robot to compensate one tight fit.
+
+HARDWARE ESTIMATES PER ROBOT
+Actual bolt length depends on washers/nuts and supplied component thicknesses.
+- Posts to base/roof: 8 x M3 x12, 8 side-loaded captive M3 nuts.
+- PCB: 4 x M3 x20, insulating washers and nuts, four 10 mm printed standoffs.
+- Tray: 4 x M3 x10 and two 20 mm hook-and-loop straps plus insulating pad.
+- Motor cradles: 4 x M3 x40, nuts/washers, two soft straps per motor.
+- Wheel arches: 4 x M3 x12. Caster: 2 x M4 x35, adjust for measured stack.
+- Phone spine: 2 x M3 x12. Cradle: 2 x M3 x20. Jaws: 4 x M3 x12.
+- UWB: 4 x M3 x12 with insulating washers and nuts.
+- Front ToF brackets: 4 x M3 x16 plus small straps; inspect low-profile heads.
+- Rear ESP bracket: 2 x M3 x20 plus small straps and insulating pads.
+- Sloped front panel to fascia: 2 x M3 x12 and nuts, assembled before closing roof.
+- Bumper: 2 x M3 x12 and nuts. Camera baffle: 2 x M3 x12 nominal with nuts.
+- Tag and side-window inlays: compatible adhesive on backs only.
+Screw access/stack-up is not physically verified. Avoid over-tightening plastic.
+
+REQUIRED FIRST FIT AND RANGE CHECKS
+1. Slide/card and inlay/pocket coupons with actual printer/material.
+2. Motor, encoder, hub, tire and caster: shaft engagement, track, axle height/runout.
+3. Actual phone/case and main lens, NP-F plates and headers/cable bend radii.
+4. Print and assemble one 50 and one 80 mm tag from FIRST_TAG plates. Use actual
+   phone and ESP camera stream resolutions, detector settings and lighting.
+5. Test at 0.5, 1.0 and 1.5 m, then expected oblique angles and turning motion.
+   Record missed detections, ID errors, pose jumps and error against measured range.
+   Check each tag alone and the pair, rather than requiring both visible at all times.
+6. If 50 mm fails the required front view, increase front targets or adjust the
+   camera/stream/detector. Do not infer success from the ideal STL raster checks.
+7. Assemble one complete robot and check stability, stopping, clearances, heat,
+   hardware access and RF before repeating structural parts for three robots.
+
+VERIFICATION SCOPE
+Included: STL closure, winding, connected components, positive volume and A2L bounds;
+neutral printed-part CSG overlap; modeled hardware envelope overlap; all 18 tag
+STL faces decoded and six projected assembly-facing tags decoded; print plate
+footprints/bounds; interactive viewer operation and mobile layout.
+Pending: physical printing, strength, real lens FOV/range/accuracy, fastener access,
+full adjustment sweeps, cable/hub envelopes, payload mass, thermal/RF and stability.
+Nominal no-overlap is not a claim of mechanical qualification or camera performance.
+
+SOURCES AND REBUILD
+Project evidence and confirmed hardware inherited from preserved R02; current PCB
+and UWB board dimensions remain unchanged. R02/r01 component source copies are
+included locally for reproducibility; this folder has no dependency on old folders.
+Official tag images and hashes are retained in tag_patterns.json and tag_sources/.
+https://github.com/AprilRobotics/apriltag (tag size and calibrated pose definitions)
+https://docs.opencv.org/4.x/db/da9/tutorial_aruco_board_detection.html
+(Known relative marker geometry and combined-corner pose estimation.)
+Node: manifold-3d 3.5.4; node run_export.mjs. MANIFOLD_MODULE may specify its path.
+Python checks: numpy, trimesh, Pillow, opencv-contrib-python-headless; packaging also
+uses Shapely. Run check_model.py, then package_models.py after inspecting previews.
+No firmware, PCB, external service, printer job or purchase was modified/submitted.

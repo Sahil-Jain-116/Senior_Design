@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "fusion_build_complete.py", line 184, in run
+  File "fusion_build_complete.py", line 34, in rect
+  File "C:\Users/xpliu/AppData/Local/Autodesk/webdeploy/production/39e8a3d5e919c70b05ef3ebfe9c6bfc8d9ee001e/Api/Python/packages\adsk\fusion.py", line 39391, in add
+    return _fusion.ExtrudeFeatures_add(self, input)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+RuntimeError: 3 : No target body found to cut or intersect!

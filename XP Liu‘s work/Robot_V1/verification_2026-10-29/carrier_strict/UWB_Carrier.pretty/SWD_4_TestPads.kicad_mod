@@ -1,0 +1,118 @@
+(footprint "SWD_4_TestPads"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Four 1.5 mm bare solder test pads at 2.54 mm pitch; no connector required.")
+	(property "Reference" "J2"
+		(at 3.81 1.6 0)
+		(layer "F.SilkS")
+		(uuid "c0159811-952d-4a94-b2b9-5cc1f186c0b5")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "02c2299b-b5c1-42aa-972c-5c2551ea48e0")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8b906f3-c842-4fec-8c92-668587f1940f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "20382c8d-7ba4-4faa-828a-f0e1e7d674c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1 -1)
+		(end 8.62 -1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "360e0753-5546-4df0-9c99-2899507c55e6")
+	)
+	(fp_line
+		(start -1 1)
+		(end -1 -1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "e05c3d52-087e-4c0d-bea1-5b0dfaeea369")
+	)
+	(fp_line
+		(start 8.62 -1)
+		(end 8.62 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "91a42394-1698-4339-b5d3-d53a6a0cd21a")
+	)
+	(fp_line
+		(start 8.62 1)
+		(end -1 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "bf4f2246-e628-480a-8174-5500d9d59257")
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask")
+		(uuid "9fa64447-5d40-440c-b420-4c7bc319058d")
+	)
+	(pad "2" smd circle
+		(at 2.54 0)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask")
+		(uuid "45b324f9-7f5f-441a-bd2a-453a27c2724b")
+	)
+	(pad "3" smd circle
+		(at 5.08 0)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask")
+		(uuid "e160e63a-daaa-4397-8837-eefceddc55a9")
+	)
+	(pad "4" smd circle
+		(at 7.62 0)
+		(size 1.5 1.5)
+		(layers "F.Cu" "F.Mask")
+		(uuid "cc8d6b03-4639-48a8-934e-110c9bb5fe4e")
+	)
+	(embedded_fonts no)
+)

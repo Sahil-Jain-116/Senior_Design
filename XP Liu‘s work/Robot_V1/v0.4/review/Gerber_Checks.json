@@ -1,0 +1,35 @@
+{
+  "status": "PASS - CAP-UNIVERSAL / SBM1040 / shared UWB jumper / PAD-FIT4",
+  "copper_layers": 4,
+  "graphic_layers": [
+    "('top', 'copper')",
+    "('top', 'mask')",
+    "('top', 'silk')",
+    "('bottom', 'copper')",
+    "('bottom', 'mask')",
+    "('bottom', 'silk')",
+    "('inner_1', 'copper')",
+    "('inner_2', 'copper')",
+    "('mechanical', 'outline')"
+  ],
+  "plated_holes_including_slots": 421,
+  "plated_slots": 7,
+  "capacitor_slots_0p8_by_1p8_mm": 3,
+  "nonplated_holes": 6,
+  "outline_centerline_mm": [
+    140,
+    120
+  ],
+  "default_stencil_aperture_objects": 252,
+  "DNP_apertures_found": 0,
+  "power_module_paste_apertures": 0,
+  "power_module_assembly": "Hand-solder after reflow",
+  "reader": "gerbonara",
+  "parser_notes": [
+    "Aperture definition using macro RoundRect has more parameters than the macro uses.",
+    "G90 header statement found after end of header",
+    "top copper, top mask, top silk, bottom copper, bottom mask, bottom silk, inner_1 copper, inner_2 copper, mechanical outline"
+  ],
+  "native_pcb_sha256": "73cc40b1fcde85fc9acc887fd1e027e753554cc3e495d2883f47ffb35cdd069d",
+  "physical_fit_status": "Module fit confirmed; user reports capacitor D6/P2.5mm, universal lands provided; capacitor series and powered qualification pending"
+}

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1180" viewBox="-12 -19 58 68.44">
+<rect x="-12" y="-19" width="58" height="68.44" fill="#f5f7fa"/>
+<defs><pattern id="hatch" width="1.3" height="1.3" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="1.3" stroke="#e9b45b" stroke-width=".22"/></pattern></defs>
+<text x="16" y="-16" font-family="Arial, sans-serif" font-size="1.5" fill="#14283e" text-anchor="middle">UWB CARRIER</text>
+<text x="16" y="-14.2" font-family="Arial, sans-serif" font-size="0.8" fill="#546478" text-anchor="middle">Top assembly view | 3.3 V direct | PWR + RUN</text>
+<rect x="0" y="0" width="32" height="40" rx="0.35" fill="#1b6557" stroke="#103f37" stroke-width="0.2"/>
+<rect x="5.5" y="-10.5" width="21" height="30" rx="0" fill="#292f36" stroke="#111827" stroke-width="0.15"/>
+<rect x="5.5" y="-10.5" width="21" height="10.2" rx="0" fill="#fbefcf" stroke="#a78139" stroke-width="0.1"/>
+<rect x="5.5" y="-10.5" width="21" height="10.2" rx="0" fill="url(#hatch)" stroke="none" stroke-width="0.1"/>
+<text x="16" y="-6.5" font-family="Arial, sans-serif" font-size="1.15" fill="#14283e" text-anchor="middle">ANTENNA</text>
+<text x="16" y="-4.7" font-family="Arial, sans-serif" font-size="0.8" fill="#14283e" text-anchor="middle">Beyond carrier PCB</text>
+<rect x="7.3" y="1.4" width="17.4" height="15.8" rx="0.5" fill="#c5cbd2" stroke="#8a949e" stroke-width="0.14"/>
+<text x="16" y="7.2" font-family="Arial, sans-serif" font-size="1" fill="#14283e" text-anchor="middle">Makerfabs</text>
+<text x="16" y="9.2" font-family="Arial, sans-serif" font-size="1.2" fill="#14283e" text-anchor="middle">MAUWBM</text>
+<text x="16" y="11" font-family="Arial, sans-serif" font-size="0.8" fill="#14283e" text-anchor="middle">MaUWB-DW3000</text>
+<text x="16" y="14" font-family="Arial, sans-serif" font-size="0.7" fill="#14283e" text-anchor="middle">Shield faces up</text>
+<rect x="25.4" y="0.5500000000000014" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="1.3300000000000014" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">1</text>
+<rect x="25.4" y="2.7499999999999973" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="3.529999999999997" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">2</text>
+<rect x="25.4" y="4.95" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="5.73" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">3</text>
+<rect x="25.4" y="7.150000000000003" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="7.930000000000003" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">4</text>
+<rect x="25.4" y="9.349999999999998" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="10.129999999999999" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">5</text>
+<rect x="25.4" y="11.55" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="12.330000000000002" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">6</text>
+<rect x="25.4" y="13.749999999999996" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="14.529999999999998" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">7</text>
+<rect x="25.4" y="15.95" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="26.5" y="16.73" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">8</text>
+<rect x="4.4" y="0.5500000000000014" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="1.3300000000000014" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">9</text>
+<rect x="4.4" y="2.7499999999999973" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="3.529999999999997" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">10</text>
+<rect x="4.4" y="4.95" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="5.73" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">11</text>
+<rect x="4.4" y="7.150000000000003" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="7.930000000000003" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">12</text>
+<rect x="4.4" y="9.349999999999998" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="10.129999999999999" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">13</text>
+<rect x="4.4" y="11.55" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="12.330000000000002" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">14</text>
+<rect x="4.4" y="13.749999999999996" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="14.529999999999998" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">15</text>
+<rect x="4.4" y="15.95" width="2.2" height="1.1" rx="0.07" fill="#d7b66a" stroke="#907337" stroke-width="0.07"/>
+<text x="5.5" y="16.73" font-family="Arial, sans-serif" font-size="0.65" fill="#192535" text-anchor="middle">16</text>
+<text x="3.5" y="1.4" font-family="Arial, sans-serif" font-size="0.65" fill="#fff1ba" text-anchor="end">RUN</text>
+<text x="29.5" y="0.8" font-family="Arial, sans-serif" font-size="0.7" fill="#fff1ba" text-anchor="middle">3V3</text>
+<circle cx="29.5" cy="1.7374999999999972" r="0.47" fill="#d8c9a3" stroke="none" stroke-width="0.1"/>
+<circle cx="29.5" cy="4.862499999999997" r="0.47" fill="#d8c9a3" stroke="none" stroke-width="0.1"/>
+<rect x="28.7" y="1.699999999999997" width="1.6" height="3.2" rx="0.15" fill="#c6a172" stroke="#e0d9c7" stroke-width="0.1"/>
+<text x="29.5" y="6.399999999999997" font-family="Arial, sans-serif" font-size="0.7" fill="#fff" text-anchor="middle">C3</text>
+<circle cx="8.700000000000003" cy="23.0" r="0.47" fill="#d8c9a3" stroke="none" stroke-width="0.1"/>
+<circle cx="6.700000000000003" cy="23.0" r="0.47" fill="#d8c9a3" stroke="none" stroke-width="0.1"/>
+<rect x="6.700000000000003" y="22.375" width="2" height="1.25" rx="0.15" fill="#252b33" stroke="#e0d9c7" stroke-width="0.1"/>
+<text x="7.700000000000003" y="25.0" font-family="Arial, sans-serif" font-size="0.7" fill="#fff" text-anchor="middle">R1</text>
+<circle cx="8.700000000000003" cy="29.0" r="0.47" fill="#d8c9a3" stroke="none" stroke-width="0.1"/>
+<circle cx="6.700000000000003" cy="29.0" r="0.47" fill="#d8c9a3" stroke="none" stroke-width="0.1"/>
+<rect x="6.700000000000003" y="28.375" width="2" height="1.25" rx="0.15" fill="#252b33" stroke="#e0d9c7" stroke-width="0.1"/>
+<text x="7.700000000000003" y="31.0" font-family="Arial, sans-serif" font-size="0.7" fill="#fff" text-anchor="middle">R2</text>
+<rect x="1.2999999999999985" y="22.2" width="3.2" height="1.6" rx="0.1" fill="#f3ebd9" stroke="#b5a896" stroke-width="0.12"/>
+<rect x="2.1999999999999984" y="22.4" width="1.4" height="1.2" rx="0.12" fill="#c84c4a" stroke="none" stroke-width="0.1"/>
+<text x="2.8999999999999986" y="21.4" font-family="Arial, sans-serif" font-size="0.8" fill="#fff" text-anchor="middle">PWR</text>
+<rect x="1.2999999999999985" y="28.2" width="3.2" height="1.6" rx="0.1" fill="#f3ebd9" stroke="#b5a896" stroke-width="0.12"/>
+<rect x="2.1999999999999984" y="28.4" width="1.4" height="1.2" rx="0.12" fill="#c84c4a" stroke="none" stroke-width="0.1"/>
+<text x="2.8999999999999986" y="27.4" font-family="Arial, sans-serif" font-size="0.8" fill="#fff" text-anchor="middle">RUN</text>
+<circle cx="14.25" cy="25.0" r="4" fill="#1f2a37" stroke="#d9e1e8" stroke-width="0.2"/>
+<circle cx="14.25" cy="25.0" r="3.4" fill="#455263" stroke="none" stroke-width="0.1"/>
+<line x1="12.75" y1="25.0" x2="15.75" y2="25.0" stroke="#95a1af" stroke-width="0.12" stroke-dasharray=""/>
+<line x1="14.25" y1="23.5" x2="14.25" y2="26.5" stroke="#95a1af" stroke-width="0.12" stroke-dasharray=""/>
+<text x="14.25" y="30.3" font-family="Arial, sans-serif" font-size="0.8" fill="#fff" text-anchor="middle">C4 100 uF</text>
+<text x="9.55" y="23.5" font-family="Arial, sans-serif" font-size="1" fill="#fff1ba" text-anchor="middle">+</text>
+<rect x="22.5" y="26.5" width="6" height="6" rx="0.2" fill="#d5dce2" stroke="#b3bbc5" stroke-width="0.1"/>
+<circle cx="25.5" cy="29.5" r="1.8" fill="#222c38" stroke="#626e7e" stroke-width="0.1"/>
+<text x="25.5" y="34.1" font-family="Arial, sans-serif" font-size="0.75" fill="#fff" text-anchor="middle">RESET</text>
+<circle cx="10.0" cy="32.3" r="0.75" fill="#dabf7e" stroke="none" stroke-width="0.1"/>
+<text x="10.0" y="34.099999999999994" font-family="Arial, sans-serif" font-size="0.7" fill="#fff" text-anchor="middle">V</text>
+<circle cx="12.54" cy="32.3" r="0.75" fill="#dabf7e" stroke="none" stroke-width="0.1"/>
+<text x="12.54" y="34.099999999999994" font-family="Arial, sans-serif" font-size="0.7" fill="#fff" text-anchor="middle">G</text>
+<circle cx="15.079999999999998" cy="32.3" r="0.75" fill="#dabf7e" stroke="none" stroke-width="0.1"/>
+<text x="15.079999999999998" y="34.099999999999994" font-family="Arial, sans-serif" font-size="0.7" fill="#fff" text-anchor="middle">C</text>
+<circle cx="17.620000000000005" cy="32.3" r="0.75" fill="#dabf7e" stroke="none" stroke-width="0.1"/>
+<text x="17.620000000000005" y="34.099999999999994" font-family="Arial, sans-serif" font-size="0.7" fill="#fff" text-anchor="middle">D</text>
+<circle cx="3.5" cy="36.5" r="3.1" fill="none" stroke="#93b6a8" stroke-width="0.12"/>
+<circle cx="3.5" cy="36.5" r="1.6" fill="#f5f7fa" stroke="#b8c6cf" stroke-width="0.1"/>
+<circle cx="28.5" cy="36.5" r="3.1" fill="none" stroke="#93b6a8" stroke-width="0.12"/>
+<circle cx="28.5" cy="36.5" r="1.6" fill="#f5f7fa" stroke="#b8c6cf" stroke-width="0.1"/>
+<rect x="8.45" y="34.8" width="2.4" height="2.4" rx="0" fill="#1c2630" stroke="#a6b2ba" stroke-width="0.07"/>
+<rect x="9.349999999999998" y="35.7" width="0.6" height="0.6" rx="0" fill="#ddbf76" stroke="none" stroke-width="0.1"/>
+<text x="9.649999999999999" y="36.2" font-family="Arial, sans-serif" font-size="0.48" fill="#162635" text-anchor="middle">1</text>
+<rect x="10.989999999999998" y="34.8" width="2.4" height="2.4" rx="0" fill="#1c2630" stroke="#a6b2ba" stroke-width="0.07"/>
+<rect x="11.889999999999997" y="35.7" width="0.6" height="0.6" rx="0" fill="#ddbf76" stroke="none" stroke-width="0.1"/>
+<text x="12.189999999999998" y="36.2" font-family="Arial, sans-serif" font-size="0.48" fill="#162635" text-anchor="middle">2</text>
+<rect x="13.530000000000005" y="34.8" width="2.4" height="2.4" rx="0" fill="#1c2630" stroke="#a6b2ba" stroke-width="0.07"/>
+<rect x="14.430000000000003" y="35.7" width="0.6" height="0.6" rx="0" fill="#ddbf76" stroke="none" stroke-width="0.1"/>
+<text x="14.730000000000004" y="36.2" font-family="Arial, sans-serif" font-size="0.48" fill="#162635" text-anchor="middle">3</text>
+<rect x="16.069999999999997" y="34.8" width="2.4" height="2.4" rx="0" fill="#1c2630" stroke="#a6b2ba" stroke-width="0.07"/>
+<rect x="16.969999999999995" y="35.7" width="0.6" height="0.6" rx="0" fill="#ddbf76" stroke="none" stroke-width="0.1"/>
+<text x="17.269999999999996" y="36.2" font-family="Arial, sans-serif" font-size="0.48" fill="#162635" text-anchor="middle">4</text>
+<rect x="18.610000000000003" y="34.8" width="2.4" height="2.4" rx="0" fill="#1c2630" stroke="#a6b2ba" stroke-width="0.07"/>
+<rect x="19.51" y="35.7" width="0.6" height="0.6" rx="0" fill="#ddbf76" stroke="none" stroke-width="0.1"/>
+<text x="19.810000000000002" y="36.2" font-family="Arial, sans-serif" font-size="0.48" fill="#162635" text-anchor="middle">5</text>
+<rect x="21.149999999999995" y="34.8" width="2.4" height="2.4" rx="0" fill="#1c2630" stroke="#a6b2ba" stroke-width="0.07"/>
+<rect x="22.049999999999994" y="35.7" width="0.6" height="0.6" rx="0" fill="#ddbf76" stroke="none" stroke-width="0.1"/>
+<text x="22.349999999999994" y="36.2" font-family="Arial, sans-serif" font-size="0.48" fill="#162635" text-anchor="middle">6</text>
+<text x="16" y="39" font-family="Arial, sans-serif" font-size="0.8" fill="#fff" text-anchor="middle">J1  MAIN BOARD</text>
+<line x1="0" y1="-12.2" x2="32" y2="-12.2" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<line x1="0" y1="-12.8" x2="0" y2="-11.6" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<line x1="32" y1="-12.8" x2="32" y2="-11.6" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<text x="16" y="-12.7" font-family="Arial, sans-serif" font-size="0.8" fill="#14283e" text-anchor="middle">32 mm</text>
+<line x1="-3" y1="0" x2="-3" y2="40" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<line x1="-3.6" y1="0" x2="-2.4" y2="0" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<line x1="-3.6" y1="40" x2="-2.4" y2="40" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<text x="-4.7" y="19.5" font-family="Arial, sans-serif" font-size="0.85" fill="#14283e" text-anchor="middle">40</text>
+<text x="-4.7" y="20.7" font-family="Arial, sans-serif" font-size="0.65" fill="#14283e" text-anchor="middle">mm</text>
+<line x1="35" y1="-10.5" x2="35" y2="40" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<line x1="34.4" y1="-10.5" x2="35.6" y2="-10.5" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<line x1="34.4" y1="40" x2="35.6" y2="40" stroke="#697483" stroke-width="0.08" stroke-dasharray=""/>
+<text x="37.2" y="14.5" font-family="Arial, sans-serif" font-size="0.85" fill="#14283e" text-anchor="middle">50.5</text>
+<text x="37.2" y="15.7" font-family="Arial, sans-serif" font-size="0.65" fill="#14283e" text-anchor="middle">mm</text>
+<text x="16" y="43" font-family="Arial, sans-serif" font-size="0.7" fill="#14283e" text-anchor="middle">J1: 1=3V3  2=GND  3=Module RX  4=Module TX  5=RESET  6=NC</text>
+<text x="16" y="44.5" font-family="Arial, sans-serif" font-size="0.7" fill="#14283e" text-anchor="middle">2 x M3 holes: 25 mm center spacing | All indicators optional</text>
+<text x="16" y="46" font-family="Arial, sans-serif" font-size="0.64" fill="#765c2d" text-anchor="middle">CAD checks passed. Size/direction accepted; power and hardware qualification remain open.</text>
+<text x="16" y="47.4" font-family="Arial, sans-serif" font-size="0.63" fill="#667789" text-anchor="middle">Module illustration is a dimensioned outline, not a manufacturer 3D model.</text>
+</svg>

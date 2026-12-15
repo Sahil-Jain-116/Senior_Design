@@ -1,0 +1,22 @@
+{"firmware":"ECE445-BENCH-v2-UART","uptime_ms":8088,"reset":"POWER_ON","heartbeat":7,"ip":"0.0.0.0","mac":"70:04:1D:AF:76:C0","bssid":"","rssi_dbm":0,"bssid_locked":false,"wifi_connected":false,"joins":0,"free_heap":233460,"min_heap":230800,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"9e2db9083abe91580fd815ae89a3e73b","adc_pin_mv":1485,"bat_sw_est_mv":7425,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+TOF side=0 mm=58 status=0 err=0
+JOG_TOKEN JDDFCBF0C ready=1 healthy=1
+MEASURE_START mode=0 max_ms=15000
+MEASURE_ACTIVE ms=1000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=2000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=3000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=4000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=5000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=6000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=7000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=8000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=9000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=10000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=11000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=12000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=13000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_ACTIVE ms=14000 run=1 duty=0 enc12=0 enc13=0
+MEASURE_STOP mode=0 ms=15000 reason=timeout run=0 pwm_l=0 pwm_r=0 fault_l=1 fault_r=1
+HB count=8 uptime_ms=23195 wifi=1 heap=234648 reset=POWER_ON adc_mv=1486
+TOF side=0 mm=59 status=0 err=0
+{"firmware":"ECE445-BENCH-v2-UART","uptime_ms":23219,"reset":"POWER_ON","heartbeat":8,"ip":"0.0.0.0","mac":"70:04:1D:AF:76:C0","bssid":"","rssi_dbm":0,"bssid_locked":false,"wifi_connected":false,"joins":0,"free_heap":233472,"min_heap":230800,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"9e2db9083abe91580fd815ae89a3e73b","adc_pin_mv":1486,"bat_sw_est_mv":7430,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}

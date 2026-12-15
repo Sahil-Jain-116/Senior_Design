@@ -1,0 +1,315 @@
+[
+  {
+    "file": "R08_CHASSIS_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "01_chassis",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R08_SHELL_LEFT_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_side_panel_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R08_SHELL_RIGHT_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "20_side_panel_1",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R08_SHELL_FRONT_REAR_01.3mf",
+    "parts": 2,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "23_rear_panel",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "22_front_panel",
+        "x_mm": 8,
+        "y_mm": 186
+      }
+    ]
+  },
+  {
+    "file": "R08_ROOF_01.3mf",
+    "parts": 1,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "21_flat_roof_windshield",
+        "x_mm": 8,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R08_HOOD_CAPS_01.3mf",
+    "parts": 3,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "24_uwb_cap_-95",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "24_uwb_cap_95",
+        "x_mm": 64,
+        "y_mm": 8
+      },
+      {
+        "part": "26_flat_hood",
+        "x_mm": 8,
+        "y_mm": 62
+      }
+    ]
+  },
+  {
+    "file": "R08_BRACKETS_01.3mf",
+    "parts": 7,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "17_uwb_straight_post_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "17_uwb_straight_post_1",
+        "x_mm": 58,
+        "y_mm": 8
+      },
+      {
+        "part": "16_front_flat_plate",
+        "x_mm": 108,
+        "y_mm": 8
+      },
+      {
+        "part": "16_front_planar_rib",
+        "x_mm": 195,
+        "y_mm": 8
+      },
+      {
+        "part": "05_phone_wide_cheek_-94",
+        "x_mm": 8,
+        "y_mm": 151
+      },
+      {
+        "part": "05_phone_wide_cheek_30",
+        "x_mm": 112,
+        "y_mm": 151
+      },
+      {
+        "part": "06_phone_band_cradle",
+        "x_mm": 8,
+        "y_mm": 193.4
+      }
+    ]
+  },
+  {
+    "file": "R08_POWER_01.3mf",
+    "parts": 5,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "03_flat_power_tray",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "04_power_foot_-88",
+        "x_mm": 196,
+        "y_mm": 8
+      },
+      {
+        "part": "04_power_foot_74",
+        "x_mm": 220.6,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_power_-88",
+        "x_mm": 245.2,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_power_74",
+        "x_mm": 280.2,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R08_RUNNING_01.3mf",
+    "parts": 3,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "02_flat_wheel_guard_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "02_flat_wheel_guard_1",
+        "x_mm": 51,
+        "y_mm": 8
+      },
+      {
+        "part": "11_caster_tie_spacer",
+        "x_mm": 94,
+        "y_mm": 8
+      }
+    ]
+  },
+  {
+    "file": "R08_LOCAL_SUPPORT_FITTINGS_01.3mf",
+    "parts": 14,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "09_motor_saddle_-1",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "09_motor_saddle_1",
+        "x_mm": 56,
+        "y_mm": 8
+      },
+      {
+        "part": "16_rear_esp_bridge",
+        "x_mm": 104,
+        "y_mm": 8
+      },
+      {
+        "part": "19_shell_latch_-1",
+        "x_mm": 151,
+        "y_mm": 8
+      },
+      {
+        "part": "19_shell_latch_1",
+        "x_mm": 173.3,
+        "y_mm": 8
+      },
+      {
+        "part": "16_switch_cradle",
+        "x_mm": 195.60000000000002,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_switch",
+        "x_mm": 234.60000000000002,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_shell_latch_-1",
+        "x_mm": 251.60000000000002,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_shell_latch_1",
+        "x_mm": 268.6,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_-1_-90",
+        "x_mm": 285.6,
+        "y_mm": 8
+      },
+      {
+        "part": "KEY_motor_-1_-8",
+        "x_mm": 8,
+        "y_mm": 106
+      },
+      {
+        "part": "KEY_motor_1_-90",
+        "x_mm": 45,
+        "y_mm": 106
+      },
+      {
+        "part": "KEY_motor_1_-8",
+        "x_mm": 82,
+        "y_mm": 106
+      },
+      {
+        "part": "KEY_rear_esp",
+        "x_mm": 119,
+        "y_mm": 106
+      }
+    ]
+  },
+  {
+    "file": "R08_PIN_AND_CORNER_TRIAL_01.3mf",
+    "parts": 7,
+    "fits_A2L": true,
+    "footprint_overlap": false,
+    "layout": [
+      {
+        "part": "FIT_phone_root_tenon",
+        "x_mm": 8,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_shell_mortise",
+        "x_mm": 35,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_phone_root_socket",
+        "x_mm": 62,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_shell_tenon",
+        "x_mm": 90,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_pin_bore_gauge",
+        "x_mm": 128,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_phone_clevis",
+        "x_mm": 196,
+        "y_mm": 8
+      },
+      {
+        "part": "FIT_phone_clevis_tongue",
+        "x_mm": 244,
+        "y_mm": 8
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "name": "ece445-vehicle-r04",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Parametric fit prototype for three ECE445 differential-drive robots",
+  "scripts": { "build": "node run_export.mjs" },
+  "dependencies": { "manifold-3d": "3.5.4" }
+}

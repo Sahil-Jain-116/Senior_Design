@@ -1,0 +1,193 @@
+{
+  "status": "M11 candidate; four uniform 65 mm tags, pending user review",
+  "family": "tag36h11",
+  "detection_edge_mm": 65,
+  "carrier_mm": [
+    87.25,
+    87.25,
+    3.2
+  ],
+  "white_field_mm": 81.25,
+  "tags": [
+    {
+      "robot": "A",
+      "id": 0,
+      "face": "right",
+      "black_face_center_mm": [
+        14.0,
+        251.875,
+        46.775
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "robot": "B",
+      "id": 6,
+      "face": "right",
+      "black_face_center_mm": [
+        14.0,
+        251.875,
+        46.775
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "robot": "C",
+      "id": 12,
+      "face": "right",
+      "black_face_center_mm": [
+        14.0,
+        251.875,
+        46.775
+      ],
+      "outward_normal": [
+        -1,
+        0,
+        0
+      ]
+    },
+    {
+      "robot": "A",
+      "id": 3,
+      "face": "rear_right",
+      "black_face_center_mm": [
+        60.875,
+        301.75,
+        46.775
+      ],
+      "outward_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "robot": "B",
+      "id": 9,
+      "face": "rear_right",
+      "black_face_center_mm": [
+        60.875,
+        301.75,
+        46.775
+      ],
+      "outward_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "robot": "C",
+      "id": 15,
+      "face": "rear_right",
+      "black_face_center_mm": [
+        60.875,
+        301.75,
+        46.775
+      ],
+      "outward_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "robot": "A",
+      "id": 4,
+      "face": "rear_left",
+      "black_face_center_mm": [
+        193.125,
+        301.75,
+        46.775
+      ],
+      "outward_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "robot": "B",
+      "id": 10,
+      "face": "rear_left",
+      "black_face_center_mm": [
+        193.125,
+        301.75,
+        46.775
+      ],
+      "outward_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "robot": "C",
+      "id": 16,
+      "face": "rear_left",
+      "black_face_center_mm": [
+        193.125,
+        301.75,
+        46.775
+      ],
+      "outward_normal": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "robot": "A",
+      "id": 1,
+      "face": "left",
+      "black_face_center_mm": [
+        240.0,
+        251.875,
+        46.775
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "robot": "B",
+      "id": 7,
+      "face": "left",
+      "black_face_center_mm": [
+        240.0,
+        251.875,
+        46.775
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "robot": "C",
+      "id": 13,
+      "face": "left",
+      "black_face_center_mm": [
+        240.0,
+        251.875,
+        46.775
+      ],
+      "outward_normal": [
+        1,
+        0,
+        0
+      ]
+    }
+  ]
+}

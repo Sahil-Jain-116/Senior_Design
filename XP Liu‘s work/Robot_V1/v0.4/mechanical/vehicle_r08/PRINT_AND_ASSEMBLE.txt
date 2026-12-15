@@ -1,0 +1,154 @@
+ECE445 R08 - KEYED CHASSIS / SPLIT PHONE CRADLE / FUSION MODEL
+2026-11-02 | PLA fit prototype | Units: mm
+
+START HERE
+Print R08_PIN_AND_CORNER_TRIAL_01.3mf first: seven small samples of the phone
+root, phone clevis, shell corner, and filament bores. Use real 1.75 mm filament
+as the pin. The bore gauge has 1.9, 2.0, 2.1, and 2.2 mm holes from left to
+right (both vertical and horizontal). Nominal new joints use 2.1 mm bores and
+0.3 mm per-side slot clearance. The retained cap bores are 2.0 mm. Test the
+actual filament; horizontal holes can print smaller. Never force a tight PLA
+joint. Check that the shoulders seat before the pin holes align.
+
+The 3MF files contain oriented, arranged geometry, not qualified slicer presets
+or G-code. Choose the actual A2L, 0.4 mm nozzle and PLA profile in Bambu Studio.
+All STL files are already in their intended print orientations, at Z=0.
+No print job was started for R08. Existing white tag carriers remain compatible.
+Each structural plate set is for ONE robot; print three after the first is fit
+tested. The tag STLs cover all three robots, with different IDs.
+
+PRINT ORIENTATION AND SUPPORTS
+Phone cheeks: broad flat side down. Phone cradle: bottom down; rear clevis ears
+have 45-degree gussets. UWB posts: broad rear face down. Front sensor plate:
+front face down, thick sockets upward. Four shell panels: exterior face down.
+Roof and hood: top face down. UWB caps and wheel guards: closed top face down.
+Power tray: flat bottom down. Chassis: underside down.
+
+Suggested starting point: 0.20 mm layers, 4 walls, 5 top/bottom layers, 25%
+infill; use 5 walls for motor fittings and load-bearing joints where practical.
+These are starting settings, not strength qualification. Review brim needs on
+large flat parts. Print mechanical pieces in one color. Tags use separate white
+carriers and black inlays; AMS changes are unnecessary.
+
+Broad supports replace thin cantilevers and irregular support-heavy shapes.
+Short slot roofs, bores, shell mortise closures and latch ledges still bridge.
+Begin with the trial coupons and inspect sliced paths. Selective local support
+may be needed, particularly on retained motor saddles, rear ESP foot, switch
+foot and shell latches. Do not fill every tag channel or pin bore with support.
+Layer screening is not a slicer support-volume estimate or a support-free print
+guarantee. Fit, layer adhesion and vehicle loads require physical testing.
+
+STRUCTURAL CONNECTION PRINCIPLE
+Wide tenons, enclosing mortises and seated shoulders carry the load and prevent
+rotation. Filament passes through aligned holes IN BOTH members. Pins do not
+substitute for the load-bearing joint and do not merely block an exposed tongue.
+Nylon ties clamp accessible joints and capture pin ends. Slots generally allow
+2.5 mm ties; check the actual tie head and routing before tightening. Pins are
+cut filament stock, never printed cylinders. See pin_stock.csv for each length.
+
+PHONE
+Two 8 mm broad cheeks fit into enclosed chassis sockets. Seat the shoulders,
+then insert each 17 mm root pin. The shallow belt groove around each socket
+locates a 2.5 mm tie across both flush pin ends. The collar and shoulder carry
+the phone load; the tie keeps the joint seated and retains the pin.
+
+The cradle rests on the two wide supports. Four rear clevis joints (two per
+support) use 20 mm pins through ear--support--ear. The pin entrances are behind
+the backplate and accessible during assembly. Tie through each pair of nearby
+backplate slots around the rear support and ears; route the tie over the pin
+ends. Do not pull so hard that PLA ears distort. The lower seating surfaces and
+wide clevis engagement carry the load.
+
+Add thin compliant pads. Retain the landscape phone with two soft rubber bands,
+hook-and-loop straps, or padded reusable ties through the cradle passages. Edge
+stops locate it; there are no thin spring jaws. Keep buttons, USB and the lens
+clear. Check the actual phone/case before clamping. Do not place a hard bare tie
+against the screen. Camera offset is nominally +30 mm from vehicle centre.
+
+UWB
+Each 8 mm straight plate combines stem and board seat. Seat it in its chassis
+socket, insert a 19 mm root pin, and wrap a tie in the socket belt groove to
+capture the flush ends. Tie the PCB using its mounting holes and the seat's
+matching holes; keep wires and ties below the antenna extension. Lower stem
+slots restrain cables. No dogleg is needed; the left switch moved forward 70 mm.
+Board positions and orientations are retained. Board-centre spacing of 190 mm
+is not an antenna phase-centre measurement or an RF accuracy guarantee.
+
+CHASSIS ASSEMBLY ORDER
+1. Fit-test the seven coupons and stock pins. Gently remove edge burrs.
+2. Fit the purchased motors, hubs, wheels and caster with motor saddles, printed
+   keys, ties and caster spacer. Existing purchased hub hardware is unchanged.
+3. Seat each wheel guard's two feet in the chassis. At each end, tie through the
+   guard wall bore and adjacent chassis ear slot. Feet/shoulders carry the load.
+4. Fit phone and UWB roots, pins and collar ties as above. Fit the phone cradle.
+5. Seat the front sensor rib and tie its root through the paired chassis slots.
+   Join its plate through the two broad sockets and two 20 mm transverse pins.
+   These pins go through plate socket and rib. Secure short pin ends after fit;
+   do not rely on loose friction alone. Retain the front ESP/ToF boards with ties
+   through their passages. Preserve the nominal ToF plane with approximately
+   2.2 mm nonconductive pads; check actual optics and connectors.
+6. Fit power feet in the chassis T slots using their printed cross-keys. Seat
+   the power tray on the broad tongues. Two pairs of tray/chassis slots allow
+   ties to clamp it down. Cut these accessible ties to remove the whole carrier.
+   Strap the battery plate and DFR0946 separately, side by side. Battery plate
+   is 84 x 43 mm; measured installed battery/plate height is 71 mm. DFR0946
+   nominal envelope is 70 x 39 x 32 mm. Color in the CAD view is only a legend.
+7. Fit the mainboard, rear ESP mount and relocated switch on the chassis. Route
+   cables along the guard walls and chassis lacing slots. Keep loops clear of
+   wheels, shell catches, camera apertures and UWB antennas. Confirm connector
+   insertion space and bend radius with actual wiring before closing.
+8. Assemble the four shell panels: seat the side tenons inside the front/rear
+   enclosing mortises, then insert two 75 mm front and two 114 mm rear corner
+   pins vertically. The wide interfaces establish the corner angle. Lower
+   stops and the fitted hood/roof capture the pin ends. Long pins stay removable.
+9. Fit the two passive antenna caps into the roof. Four 52 mm transverse pins
+   pass through the roof socket cheeks AND cap walls. Secure short pin ends
+   after fit, e.g. small formed heads made before installing electronics; these
+   pins are sacrificial and are cut/replaced to dismantle. This same option
+   applies to the two front sensor-plate pins. Do not rely on friction alone.
+10. Slide in the tags, fit hood and roof, and seat the shell on its two chassis
+    latches. All electronics remain on the chassis when the shell lifts off.
+    Do not lift the robot by the passive outer shell.
+
+TAG COMPATIBILITY
+All 46 printable tag pieces are geometry-identical to R07. There are 18 unique
+tag36h11 IDs: A = 0-5, B = 6-11, C = 12-17. Each robot uses two 50 mm front
+detection squares and four 80 mm rear/side detection squares. The larger white
+carrier is 106 mm overall; the smaller is 68.5 mm. Keep the black and white
+faces flush, matte and correctly oriented. Previously printed white pieces do
+not need to be replaced. Print each ID's corresponding black inlay pieces.
+
+FUSION CONTENTS
+ECE445_R08_Fusion.f3d is a native editable solid assembly, not an imported STL
+mesh. Retained geometry uses native BaseFeatures. Nineteen changed components
+have additional sketches, extrusions, placements and Boolean feature history.
+Global user parameters record key source dimensions; they are not all linked
+to every feature. Do not expect a single parameter edit to regenerate the whole
+vehicle. Use direct edits/features for local changes and the retained source
+recipe to regenerate coupled layout changes. STEP is also provided.
+The archive opens assembled; reference hardware is marked REF_ and is not for
+printing. Gray = mechanical structure, orange = phone mount, teal = UWB mount,
+ochre = power carrier, dark blue-gray = hardware reference envelopes.
+
+VALIDATION AND REMAINING FIT WORK
+All 91 STL meshes are closed, consistently wound, single-component positive
+volumes inside the A2L envelope. Nominal printed-part, stock-pin, hardware and
+reserved-cable-volume overlap checks pass. Sampled shell-lift and tag-slide
+paths pass with latches released. All 18 tag faces decode from their STL meshes.
+These checks exclude actual flexible cables, tie heads, formed pin heads and
+physical material behaviour. They do not qualify camera field of view or UWB.
+The exported Fusion archive is reopened and checked separately.
+
+Phone bottom is now Z40 (17 mm lower) and body centre Y-103 (29 mm forward).
+Nominal main lens is [30, -108, 100.145] in CAD coordinates. X is across the
+axle, -Y is forward, Z=0 is chassis underside; ground is Z=-47.5. Update camera
+extrinsics and check full image corners with the actual phone. Bare phone and
+lens positions are provisional; phone case, power plug extension, alternate
+NP-F battery/plate, populated connectors and real wire bends need dry fitting.
+Print and validate one vehicle before producing three complete structures.
+
+BACKGROUND
+https://help.prusa3d.com/article/cut-tool_1779
+https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135
+The joint design is an engineering adaptation, not a published load rating for
+1.75 mm filament pins. Broad interlocking geometry is the primary load path.

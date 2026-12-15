@@ -1,0 +1,92 @@
+[
+  {
+    "id": 0,
+    "robot": "A",
+    "face": "front_left",
+    "origin_legacy_mm": [
+      75,
+      -108
+    ],
+    "angle_deg": 0,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": false
+  },
+  {
+    "id": 6,
+    "robot": "B",
+    "face": "front_left",
+    "origin_legacy_mm": [
+      75,
+      -108
+    ],
+    "angle_deg": 0,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": false
+  },
+  {
+    "id": 12,
+    "robot": "C",
+    "face": "front_left",
+    "origin_legacy_mm": [
+      75,
+      -108
+    ],
+    "angle_deg": 0,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": false
+  },
+  {
+    "id": 1,
+    "robot": "A",
+    "face": "front_right",
+    "origin_legacy_mm": [
+      -75,
+      -108
+    ],
+    "angle_deg": 0,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": false
+  },
+  {
+    "id": 7,
+    "robot": "B",
+    "face": "front_right",
+    "origin_legacy_mm": [
+      -75,
+      -108
+    ],
+    "angle_deg": 0,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": false
+  },
+  {
+    "id": 13,
+    "robot": "C",
+    "face": "front_right",
+    "origin_legacy_mm": [
+      -75,
+      -108
+    ],
+    "angle_deg": 0,
+    "detection_square_mm": 50,
+    "carrier_mm": 68.5,
+    "new_small_print_needed": false,
+    "extrinsics_status": "Nominal placement, not calibration",
+    "installed": false
+  }
+]

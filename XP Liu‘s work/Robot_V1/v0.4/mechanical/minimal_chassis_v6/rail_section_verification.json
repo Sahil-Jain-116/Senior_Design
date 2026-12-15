@@ -1,0 +1,35 @@
+[
+  {
+    "size": 50,
+    "angle": 0,
+    "actual_section_mm2": 57.83118862487979,
+    "formula_symmetric_difference_mm2": 1.0034460061791368e-05,
+    "pass": true
+  },
+  {
+    "size": 80,
+    "angle": 90,
+    "actual_section_mm2": 57.83114018501409,
+    "formula_symmetric_difference_mm2": 5.4626732950353014e-05,
+    "pass": true
+  },
+  {
+    "size": 80,
+    "angle": 180,
+    "actual_section_mm2": 57.83114229558376,
+    "formula_symmetric_difference_mm2": 5.854451757218976e-05,
+    "pass": true
+  },
+  {
+    "size": 80,
+    "angle": 270,
+    "actual_section_mm2": 57.831185834255486,
+    "formula_symmetric_difference_mm2": 1.0996628392052048e-05,
+    "pass": true
+  },
+  {
+    "name": "Original R07 coupon versus locked formula",
+    "symmetric_difference_mm2": 3.892402728353705e-06,
+    "pass": true
+  }
+]

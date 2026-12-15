@@ -1,0 +1,5 @@
+Battery and PCB now share centerlineX127; PCB aft65; rear camera centered and lowered6
+Rebuilt25.7-degree front struts, rear posts and UWB sockets
+Centered battery locators and low centered rear camera built
+Phone vertical strap holes removed; four horizontal14x3 backrest slots built
+Final centered layout exported and reopened

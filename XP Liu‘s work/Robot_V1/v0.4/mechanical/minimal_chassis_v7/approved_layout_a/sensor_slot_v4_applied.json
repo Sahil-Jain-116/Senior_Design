@@ -1,0 +1,42 @@
+{
+  "native_applied": true,
+  "mounts": [
+    {
+      "mount": "ToF right",
+      "board_width_mm": 25.4,
+      "pcb_thickness_mm": 1.5,
+      "slot_gap_mm": 1.6000000000000003,
+      "old_slot_gap_mm": 2.8,
+      "grip_height_mm": 12,
+      "inward_edge_overlap_mm": 0.5
+    },
+    {
+      "mount": "ToF left",
+      "board_width_mm": 25.4,
+      "pcb_thickness_mm": 1.5,
+      "slot_gap_mm": 1.6000000000000003,
+      "old_slot_gap_mm": 2.8,
+      "grip_height_mm": 12,
+      "inward_edge_overlap_mm": 0.5
+    },
+    {
+      "mount": "Front ESP",
+      "board_width_mm": 27,
+      "pcb_thickness_mm": 1.5,
+      "slot_gap_mm": 1.6000000000000003,
+      "old_slot_gap_mm": 2.8,
+      "grip_height_mm": 8,
+      "inward_edge_overlap_mm": 4
+    },
+    {
+      "mount": "Rear ESP",
+      "board_width_mm": 27,
+      "pcb_thickness_mm": 1.5,
+      "slot_gap_mm": 1.6000000000000003,
+      "old_slot_gap_mm": 2.8,
+      "grip_height_mm": 8,
+      "inward_edge_overlap_mm": 4
+    }
+  ],
+  "physical_fit_validated": false
+}

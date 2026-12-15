@@ -1,0 +1,1223 @@
+stderr Warning: can't find the initialization file spinit.
+stdout ******
+stdout ** ngspice-46 shared library
+stdout ** Creation Date: Aug 29 2026   10:57:41
+stdout ******
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_00
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1983
+stdout uwb                                     3.1983
+stdout bulk                                    3.1983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_01
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1983
+stdout uwb                                     3.1983
+stdout bulk                                    3.1983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_02
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1983
+stdout uwb                                     3.1983
+stdout bulk                                    3.1983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_03
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1983
+stdout uwb                                     3.1983
+stdout bulk                                    3.1983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_04
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1932
+stdout uwb                                     3.1932
+stdout bulk                                    3.1932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_05
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1932
+stdout uwb                                     3.1932
+stdout bulk                                    3.1932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_06
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1932
+stdout uwb                                     3.1932
+stdout bulk                                    3.1932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_07
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                    3.1932
+stdout uwb                                     3.1932
+stdout bulk                                    3.1932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_08
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                     3.183
+stdout uwb                                      3.183
+stdout bulk                                     3.183
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_09
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                     3.183
+stdout uwb                                      3.183
+stdout bulk                                     3.183
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_10
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                     3.183
+stdout uwb                                      3.183
+stdout bulk                                     3.183
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_11
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout lead                                     3.183
+stdout uwb                                      3.183
+stdout bulk                                     3.183
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_12
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2983
+stdout uwb                                     3.2983
+stdout bulk                                    3.2983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_13
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2983
+stdout uwb                                     3.2983
+stdout bulk                                    3.2983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_14
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2983
+stdout uwb                                     3.2983
+stdout bulk                                    3.2983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_15
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2983
+stdout uwb                                     3.2983
+stdout bulk                                    3.2983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_16
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2932
+stdout uwb                                     3.2932
+stdout bulk                                    3.2932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_17
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2932
+stdout uwb                                     3.2932
+stdout bulk                                    3.2932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_18
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2932
+stdout uwb                                     3.2932
+stdout bulk                                    3.2932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_19
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2932
+stdout uwb                                     3.2932
+stdout bulk                                    3.2932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_20
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                     3.283
+stdout uwb                                      3.283
+stdout bulk                                     3.283
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_21
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                     3.283
+stdout uwb                                      3.283
+stdout bulk                                     3.283
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_22
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                     3.283
+stdout uwb                                      3.283
+stdout bulk                                     3.283
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+ Reference value :  2.06905e-03
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_23
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                     3.283
+stdout uwb                                      3.283
+stdout bulk                                     3.283
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_24
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3983
+stdout uwb                                     3.3983
+stdout bulk                                    3.3983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_25
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3983
+stdout uwb                                     3.3983
+stdout bulk                                    3.3983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_26
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3983
+stdout uwb                                     3.3983
+stdout bulk                                    3.3983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_27
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3983
+stdout uwb                                     3.3983
+stdout bulk                                    3.3983
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_28
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3932
+stdout uwb                                     3.3932
+stdout bulk                                    3.3932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_29
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3932
+stdout uwb                                     3.3932
+stdout bulk                                    3.3932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_30
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3932
+stdout uwb                                     3.3932
+stdout bulk                                    3.3932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_31
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                    3.3932
+stdout uwb                                     3.3932
+stdout bulk                                    3.3932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_32
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                     3.383
+stdout uwb                                      3.383
+stdout bulk                                     3.383
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_33
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                     3.383
+stdout uwb                                      3.383
+stdout bulk                                     3.383
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_34
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                     3.383
+stdout uwb                                      3.383
+stdout bulk                                     3.383
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: power_35
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout lead                                     3.383
+stdout uwb                                      3.383
+stdout bulk                                     3.383
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 4020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: cap_omitted
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2932
+stdout uwb                                     3.2932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 30020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: cap_fitted
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.3
+stdout lead                                    3.2932
+stdout uwb                                     3.2932
+stdout bulk                                    3.2932
+stdout lcable#branch                            0.034
+stdout vs#branch                               -0.034
+ Reference value :  0.00000e+00
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 30020
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_00
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout reset                                      3.2
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.2e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 754
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_01
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout reset                                      3.2
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.2e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 758
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_02
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout reset                                      3.2
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.2e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 754
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_03
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout reset                                      3.2
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.2e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 758
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_04
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout reset                                      3.2
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.2e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 753
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_05
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.2
+stdout reset                                      3.2
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.2e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 757
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_06
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout reset                                      3.4
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.4e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 754
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_07
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout reset                                      3.4
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.4e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 758
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_08
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout reset                                      3.4
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.4e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 754
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_09
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout reset                                      3.4
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.4e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 758
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_10
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout reset                                      3.4
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.4e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 753
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: reset_11
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout Initial Transient Solution
+stdout --------------------------
+stdout Node                                   Voltage
+stdout ----                                   -------
+stdout src                                        3.4
+stdout reset                                      3.4
+stdout ctl                                          0
+stdout vctrl#branch                                 0
+stdout vs#branch                             -3.4e-12
+tran init
+tran
+--ready--
+stdout No. of Data Rows : 757
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_00
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_01
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_02
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_03
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_04
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_05
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_06
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1
+Source Deck
+stdout Note: No compatibility mode selected!
+stdout Circuit: led_07
+Prepare Deck
+Parse
+stdout Doing analysis at TEMP = 27.000000 and TNOM = 27.000000
+Device Setup
+stdout Using SPARSE 1.3 as Direct Linear Solver
+op
+stdout No. of Data Rows : 1

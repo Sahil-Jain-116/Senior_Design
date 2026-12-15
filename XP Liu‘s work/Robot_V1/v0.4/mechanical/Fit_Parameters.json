@@ -1,0 +1,26 @@
+{
+  "units": "mm",
+  "revision": "FIT-DRAFT1",
+  "not_a_production_footprint": true,
+  "modules": [
+    {
+      "name": "DFR0570",
+      "width": 22.0,
+      "depth": 16.5,
+      "dimension_source": "DFRobot specified 16.5 x 22 mm",
+      "pad_coordinates": null,
+      "measured_height": null
+    },
+    {
+      "name": "DFR0753",
+      "width": 18.0,
+      "depth": 22.0,
+      "dimension_source": "APPROXIMATE from official ruler photograph; await caliper measurement",
+      "pad_coordinates": null,
+      "measured_height": null
+    }
+  ],
+  "frame_clearance_per_side": 0.2,
+  "frame_wall": 2.0,
+  "frame_height": 2.4
+}

@@ -1,0 +1,30 @@
+{
+  "status": "printer_received_download_100_percent",
+  "observed_at": "2026-11-03T20:14:50.063995-06:00",
+  "job_name": "SENSOR_FIT_V6_A2L",
+  "printer": "A2L LAN",
+  "parts": 2,
+  "removed_tie_holes": true,
+  "tof_slot_mm": [
+    25.9,
+    1.5
+  ],
+  "cam_slot_mm": [
+    27.3,
+    1.0
+  ],
+  "filament": "Q3 white PLA",
+  "layer_height_mm": 0.2,
+  "walls": 4,
+  "infill_percent": 25,
+  "support": false,
+  "brim": false,
+  "estimated_seconds": 1806,
+  "estimated_filament_g": 8.33,
+  "layers": 160,
+  "auto_bed_leveling": true,
+  "flow_calibration": "Auto",
+  "timelapse": false,
+  "gcode_sha256": "7088579084071fce3037ee95bb9b2b4ac43dd612445ee11dd2ae8c212a95f474",
+  "physical_fit_validated": false
+}

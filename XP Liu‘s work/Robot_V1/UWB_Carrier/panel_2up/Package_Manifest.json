@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "archives": [
+    {
+      "path": "C:\\Users\\xpliu\\ECE445\\ECE445\\Robot_V1\\UWB_Carrier_2up_Fabrication.zip",
+      "bytes": 95525,
+      "sha256": "ac8e963456b28184fcc005e9b08cf7e85877a26a1c3bd0676849c59e9be1ec62"
+    },
+    {
+      "path": "C:\\Users\\xpliu\\ECE445\\ECE445\\Robot_V1\\UWB_Carrier_2up_KiCad_Project.zip",
+      "bytes": 2511253,
+      "sha256": "e2041ca3612fb03dce0d1f2d00c73dcca4412f0592326acc7302ca8f1d518c6d"
+    }
+  ],
+  "panel_size_mm": [
+    66,
+    40
+  ],
+  "quantity_instruction": "5 full panels = 10 bare carriers; populate 6.",
+  "submitted": false
+}

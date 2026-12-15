@@ -1,0 +1,7 @@
+current_filter
+* Extracted passives; all active models are explicit approximations.
+Vsource CURRENT_L 0 PULSE(0 1.65 1m 1u 1u 10m 20m)
+R26 CURRENT_L CURRENT_L_ADC 1000
+C25 CURRENT_L_ADC 0 1e-07
+.tran 1u 3m 0 1u
+.end

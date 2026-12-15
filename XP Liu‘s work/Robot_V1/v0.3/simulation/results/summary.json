@@ -1,0 +1,161 @@
+{
+  "engine": [
+    "stderr Warning: can't find the initialization file spinit.",
+    "stdout ******",
+    "stdout ** ngspice-46 shared library",
+    "stdout ** Creation Date: Apr 14 2026   05:15:29",
+    "stdout ******",
+    "stdout ******",
+    "stdout ** ngspice-46 : Circuit level simulation program",
+    "stdout ** Compiled with KLU Direct Linear Solver",
+    "stdout ** The U. C. Berkeley CAD Group",
+    "stdout ** Copyright 1985-1994, Regents of the University of California.",
+    "stdout ** Copyright 2001-2025, The ngspice team.",
+    "stdout ** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html",
+    "stdout ** Please file your bug-reports at https://ngspice.sourceforge.io/bugrep.html",
+    "stdout ** Creation Date: Apr 14 2026   05:15:29",
+    "stdout ******"
+  ],
+  "source_sha256": {
+    "Robot_V1.kicad_sch": "2c678fab850e6abf2de284d8ef42c8eec41e78a4ea764e6817cbcec931966a89",
+    "V03_01_Power.kicad_sch": "932826a6cd5ccc348b1e0bdd917d9d6a899d7dbe8a3a4cc8d229d0c803b11596",
+    "V03_02B_USB.kicad_sch": "18b36d21c5247012839cee22e339c70aed3ab1d80a840f1643e878d7bc2693c7",
+    "V03_02_Controller.kicad_sch": "5f5cc8acabdc3db373cc56a8174f1cc1f1dfecf82f5c3775fbef02f4edb41766",
+    "V03_03B_Right_Driver.kicad_sch": "292a9fbc5196e1fb9f653c7560569f4f97f3423b280c9f9039d02eb54eff4916",
+    "V03_03_Drivers.kicad_sch": "4851317095bb8ec9cae1723415db7d13fa066a5e56965945326b9eda069e7bca",
+    "V03_04_Safety.kicad_sch": "01a51114d9455b35ae2507d9c55bcec2ecb83c890c38f4dff32561e5a5ef6848",
+    "V03_05B_Camera.kicad_sch": "73eb7c478c699110e32d83ee577f6f127fc98ced2256f79e4bcab08a8e74af4f",
+    "V03_05_Expansion.kicad_sch": "c85ab3a4cdd4bd4501a2420b4e7c66e790e09cc9977aea3407e7e7c8f1166fa8",
+    "V03_06B_ADC.kicad_sch": "396d8499d78ea8f501538959f92b9c3a03089a475bb0f1d273da05cf50a829aa",
+    "V03_06_Feedback.kicad_sch": "0824206a23f69c791619007dfd7804099365b65b9ea899153e5c0b3a5daace56"
+  },
+  "results": {
+    "battery_1_1": {
+      "status": "PASS: unloaded RC response only",
+      "final_V": 2.084193027062893,
+      "analytical_V": 2.0842105263157893
+    },
+    "battery_0.99_0.99": {
+      "status": "PASS: unloaded RC response only",
+      "final_V": 2.084194975720983,
+      "analytical_V": 2.0842105263157893
+    },
+    "battery_0.99_1.01": {
+      "status": "PASS: unloaded RC response only",
+      "final_V": 2.1156919040495827,
+      "analytical_V": 2.11571072319202
+    },
+    "battery_1.01_0.99": {
+      "status": "PASS: unloaded RC response only",
+      "final_V": 2.053009876347844,
+      "analytical_V": 2.0530261090745867
+    },
+    "battery_1.01_1.01": {
+      "status": "PASS: unloaded RC response only",
+      "final_V": 2.0841908802000293,
+      "analytical_V": 2.0842105263157893
+    },
+    "current_filter": {
+      "status": "PASS: unloaded RC response only",
+      "tau_s": 0.0001
+    },
+    "usb_0_0_1": {
+      "status": "PASS: generic static model only",
+      "gate_V": 0.0,
+      "gpio_V": -9.999999899999958e-11
+    },
+    "usb_0_0_2.5": {
+      "status": "PASS: generic static model only",
+      "gate_V": 0.0,
+      "gpio_V": -9.99999990000016e-11
+    },
+    "usb_0_4.75_1": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.3181818181818175,
+      "gpio_V": -1.505956174257762e-21
+    },
+    "usb_0_4.75_2.5": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.3181818181818175,
+      "gpio_V": -2.7470048643741003e-21
+    },
+    "usb_0_5.25_1": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.772727272727273,
+      "gpio_V": -1.3246118057053312e-21
+    },
+    "usb_0_5.25_2.5": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.772727272727273,
+      "gpio_V": -2.198086939304191e-21
+    },
+    "usb_3.3_0_1": {
+      "status": "PASS: generic static model only",
+      "gate_V": 0.0,
+      "gpio_V": 3.299999966900001
+    },
+    "usb_3.3_0_2.5": {
+      "status": "PASS: generic static model only",
+      "gate_V": 0.0,
+      "gpio_V": 3.299999966900001
+    },
+    "usb_3.3_4.75_1": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.3181818181818175,
+      "gpio_V": 0.001988438376290164
+    },
+    "usb_3.3_4.75_2.5": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.3181818181818175,
+      "gpio_V": 0.003629630316053143
+    },
+    "usb_3.3_5.25_1": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.772727272727273,
+      "gpio_V": 0.0017488758276601448
+    },
+    "usb_3.3_5.25_2.5": {
+      "status": "PASS: generic static model only",
+      "gate_V": 4.772727272727273,
+      "gpio_V": 0.002903299508965315
+    },
+    "injection_1000": {
+      "status": "RISK: assumed live sense sources with MCU off",
+      "assumed_off_load_ohm": 1000,
+      "unwanted_rail_V": 0.3026501349104413,
+      "warning": "Hypothetical clamp/source behavior; not measured device behavior."
+    },
+    "injection_10000": {
+      "status": "RISK: assumed live sense sources with MCU off",
+      "assumed_off_load_ohm": 10000,
+      "unwanted_rail_V": 0.9765865821802509,
+      "warning": "Hypothetical clamp/source behavior; not measured device behavior."
+    },
+    "injection_100000": {
+      "status": "RISK: assumed live sense sources with MCU off",
+      "assumed_off_load_ohm": 100000,
+      "unwanted_rail_V": 1.3901118906403274,
+      "warning": "Hypothetical clamp/source behavior; not measured device behavior."
+    },
+    "battery_only_off_1000": {
+      "status": "RISK: battery divider alone, assumed input protection diode",
+      "unwanted_rail_V": 0.06410669310508924,
+      "warning": "ESP32 internal protection and off-state load are not characterized."
+    },
+    "battery_only_off_10000": {
+      "status": "RISK: battery divider alone, assumed input protection diode",
+      "unwanted_rail_V": 0.4785915014609001,
+      "warning": "ESP32 internal protection and off-state load are not characterized."
+    },
+    "battery_only_off_100000": {
+      "status": "RISK: battery divider alone, assumed input protection diode",
+      "unwanted_rail_V": 1.3736738386595422,
+      "warning": "ESP32 internal protection and off-state load are not characterized."
+    },
+    "safety": {
+      "status": "PASS: functional model, 51 events",
+      "limitations": "Watchdog output is a supplied stimulus, not TPS3431 simulation. No propagation, setup/hold, metastability or brownout model."
+    }
+  },
+  "release": "NOT APPROVED. Subsystem models only; power sequencing risks remain open."
+}

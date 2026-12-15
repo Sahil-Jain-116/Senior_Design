@@ -1,0 +1,162 @@
+ECE445 R05 MEASURED-BATTERY / ROOF-UWB FIT PROTOTYPE
+2026-11-02 | Units: mm | Three identical two-wheel vehicles
+
+REVISION AND SIZE
+R04 is preserved. R05 is a complete set; use matching R05 base, power carrier,
+posts, wheel enclosures and roof. Maximum nominal envelope is 250 W x 298.8 L x
+213.5 H including wheels and UWB caps. Main roof height remains 189.5 above ground;
+the removable UWB pods add 24. These are utility-vehicle styling cues, not an
+off-road suspension or a four-wheel drivetrain.
+
+MEASURED POWER COMBINATION
+User measurements, converted from cm: plate footprint 84 x 43; battery 71 x 38 x
+65; installed combined height 71. Battery model (970 versus 750) was not specified.
+The modeled plate's effective installed rise is 6 = 71 - 65; this is inferred,
+not a measured free-standing plate thickness. Check the other battery separately.
+Blue in the preview is the battery. The grey plate is a separate hardware reference.
+Yellow is DFR0946, the adjustable buck-boost module used for 6V; its published
+70 x 39 x 32 envelope is unchanged. These are NOT printed boxes or filament colors.
+
+03_power_cassette is one removable printed frame with two side-by-side bays.
+Battery floor is 98 x 57, with low corner stops and two independent strap routes.
+Use hook-and-loop plus compliant pads. No unmeasured plate bolt pattern is assumed.
+DFR0946 sits on four pads with a 3 mm under-body gap and independent straps.
+Keep terminals, adjustment access and heat sink open. Verify loaded temperature;
+the air gap is a provision, not thermal qualification. Do not clamp hot surfaces.
+Carrier mounts to the 4 mm base with six M3 x10 nominal bolts/nuts/washers at:
+(-12,44), (74,44), (-12,110), (74,110), (-88,37), (-88,114), in CAD X/Y.
+Actual plug direction and protrusion remain unknown. A rear-facing 24 x24 x18
+clearance reserve is shown; rotate/rework the plate mounting if its plug differs.
+Leave enough measured service slack to lift out the whole power assembly.
+
+UWB MOUNTS AND RF LIMITS
+Two 32 x1.6 x50.5 carrier references are centered at CAD X=+/-95,Y=70,Z=134.75.
+Their bottoms are Z=109.5, tops Z=160. The upper antenna strip is above the phone.
+Board-center separation is 190; actual antenna phase centers are NOT calibrated.
+17_uwb_mount parts are removable and reversible 180 degrees in plan for front/rear
+orientation trials. 18_uwb_cap parts have a 1.6 mm plastic wall and are removable.
+Two M3 x16 roof bolts/nuts per pod join cap, mount and roof. Each carrier uses
+two M3 x10 nominal bolts with insulating washers; confirm actual stack and holes.
+No fasteners are placed above the upper antenna strip. Do not add metal coating,
+foil, carbon-filled filament, or wiring there. Cap air space is provisional
+mechanical clearance, not a vendor-certified RF keepout.
+
+The purchased Makerfabs MAUWBM is a ranging module, not direct angle-of-arrival.
+Vendor experiments found the face-to-face case better than 90/180 degree cases;
+this does not establish a complete radiation pattern or guarantee robot accuracy.
+The left/right baseline gives stronger geometric sensitivity to forward/rear
+bearing changes than near its left/right end directions. Front/back ambiguity and
+relative heading still require vision/other information. No software baseline or
+calibration was changed. Existing simulator baseline values are not measurements.
+Test 0.5/1/1.5 m with front/rear/side headings, caps on/off, battery and wiring
+installed. Log bias, spread, dropouts and ground truth for each link. Calibrate
+antenna delay using a fixed documented pose. Treat vendor results as vendor tests.
+
+WIRING
+Translucent shapes in the routing view are reserves, excluded from printable files:
+- Per UWB: provisional component region 30 x10 x30 and plug region 22 x24 x16.
+- Each side: 8 mm square route descending to Z=40 above the wheel enclosure,
+  then forward to the mainboard edge. Tie points are built into the wheel arches.
+- Main PCB J14 starts at native (54,81), J15 at (186,68), corresponding to CAD
+  (-66,-49) and (66,-62). Routes approach these edges. The actual mating plugs and
+  final connections are not modeled; inspect the populated PCB before termination.
+- Battery rear plug reserve is 24 x24 x18; actual direction/bend still unmeasured.
+Secure slack outside tire sweep, motor shafts and converter heat sink. Use separate
+ties for UWB/sensor and motor/power bundles where practical. Add service loops based
+on actual harness length, without filling antenna clearance. Illustrated routes
+and checks represent the forward-facing UWB configuration. A reversed mount needs
+its local connector branch rerouted; an assembled reversal sweep is not qualified.
+
+PHONE, CAMERAS AND RUNNING GEAR
+Reference phone: Redmi Note 12T Pro 163.64 x74.29 x8.87, landscape. Actual variant,
+case and lens position need fitting. Reference lens offset is 30 mm from center,
+accepted in principle, not calibrated. Phone top Z=131.29; roof underside Z=138.
+Phone bridge clears the simplified mainboard component envelope by about 4.4 mm;
+actual headers and bent cables still require a dry fit. Pad and strap the phone,
+keep buttons clear, and use flush countersunk M3 heads on the four jaw screws.
+The open sloped-panel aperture is 40 x26; verify actual field of view and USB plug.
+
+Centered front and rear ESP seats are both provided. Lens reference heights above
+ground: front 97.5, rear 55.5. Both windows are 26 x22. Fit received headers/lenses.
+OPTION_camera_blank closes either unused opening; print only for empty positions.
+Procurement recorded three ESP cameras, so a dual-camera robot does not imply two
+additional fully populated robots. PCB J23 is optional/default unpopulated; follow
+Engineering.txt to check its branch before use. The 6V converter is not ESP supply.
+No PCB, firmware, harness, purchase or printer job was changed by this CAD revision.
+
+Base 224 x254 x4. Measured tires 65 diameter x25 width; centers (+/-90,-52,-15).
+Ground Z=-47.5 is inferred from tire radius; fitted hub/axle height needs checking.
+FIT0450 saddles and FIT0007 caster spacer (23.5 high) retained. Mainboard is
+140 x120, bottom Z=14, mount spacing 132 x112. Two front ToFs use adjustable soft
+strap mounts because bought board variants may differ. Switch hole diameter 6.8.
+
+TAGS AND COLOR
+Family tag36h11. Each robot: front two 50 mm detection edges, rear two and sides
+one each 80 mm detection edges. Front white field 62.5/carrier 68.5; others 100/106.
+IDs by front-left, front-right, right, rear-right, rear-left, left:
+A: 0 1 2 3 4 5; B: 6 7 8 9 10 11; C: 12 13 14 15 16 17.
+Use tag_layout.json for each ID's size and transform. Never use outside carrier
+width as detector size. Camera intrinsics/extrinsics require calibration.
+Print white carriers and black inlays separately; insert/glue flush, then slide
+the cards into side/rear guides from above. Remove hood for front tags and roof
+for larger tags. Use matte colors. AMS switching is unnecessary.
+White carrier thickness 3.2; inlay 1.2; lateral pocket allowance .15 per edge;
+guide .25 per side and .2 per thickness side. Print fit coupons first.
+Black islands preserve their arrangement in the BLACK plates and check images.
+All non-tag body/chassis/bracket/pod parts may be the SAME filament/color.
+DARK_TRIM grouping is optional appearance, not a required second filament.
+Test real recognition at 0.5/1/1.5 m with both camera streams and oblique views;
+digital decoding does not prove range or accuracy.
+
+PRINTING AND SERVICE
+STLs are oriented on Z=0; all fit A2L 330 x320 x325. 3MF plates are geometry-only;
+select actual printer/material, inspect supports and slice. No G-code is included.
+STRUCTURE and DARK_TRIM together are one robot; print three sets for three robots.
+A/B/C white/black plates each provide that robot's unique six tags. FIRST_FIT and
+FIRST_TAG are duplicate trial subsets, not additional mandatory assembly parts.
+FIRST_FIT includes one UWB mount/cap, measured power carrier, phone fixture, both
+ESP seats, running-gear interfaces and coupons. References/reserves are excluded.
+Trial these interfaces, then print ONE vehicle before repeating the full fleet.
+
+Walls: exterior down; roof/hood/caps: top down; phone seats/posts: broad side down;
+carrier: floor down; white tags: pockets up; black inlays: backs down. UWB mounts
+print roof-foot face down. Review supports on bridge, feet, clips and hanging bars.
+Material remains unconfirmed. Provisional indoor PLA trial: matching printer
+profile, 0.4 nozzle, .20 layers, 4 walls, 5 top/bottom layers, ~25% infill; use
+5 walls around structural phone/motor parts. These settings are not qualified.
+
+Roof: rear 2 x M3 x12 into posts, front 2 x M3 x8 into sloped-panel nut pockets.
+Remove roof to access phone, battery, tags and carrier bolts. Keep longer roof
+screws away from the phone. Disconnect pod wiring before lifting roof away.
+Hood: 2 post screws at X+/-102,Y-117; 2 fascia screws at X+/-25,Y-145.
+Sloped-panel feet: 2 screws at X+/-80,Y-110. Disconnect sensor/switch leads before
+removing wall panels. No waterproof or outdoor impact rating is established.
+
+OTHER FASTENER STARTING ESTIMATES (verify actual stacks and hardware)
+Base/posts 4 x M3 x12; hood/posts 2 x M3 x12; PCB 4 x M3 x20 plus insulation.
+Motors 4 x M3 x40; wheel arches 4 x M3 x12; caster 2 x M4 x35.
+Phone foot 2 x M3 x12; carriage 2 x M3 x20; jaws 4 x countersunk M3 x12.
+ToF seats 4 x M3 x16. ESP seats 2 x M3 x20 each; blanks 2 x M3 x10 each.
+Hood/fascia 2 x M3 x12; cabin/hood 2 x M3 x16; bumper 2 x M3 x12.
+Straps/pads required for phone, battery, converter and universal sensor seats.
+
+VALIDATION LIMITS
+Checked: all printable meshes closed, connected, positive volume and consistent
+winding; printer bounds; nominal printed-part and hardware overlaps; explicit
+clearance reserves against modeled objects; 18 STL tag faces and six projected
+assembly faces decode; plate footprints and bounds; preview controls/mobile size.
+Not established: physical print/fit, screw access and adjustment sweeps, actual
+populated connectors/harness, loads/stability, thermal/RF and optical performance.
+Unmeasured geometry is labeled, not treated as a final manufacturing measurement.
+
+SOURCES AND REBUILD
+User measurements and decisions in this conversation; project Engineering.txt,
+procurement records and native v0.4 PCB/UWB carrier files.
+https://www.makerfabs.com/blog/post/mauwb-accuracy-antenna-delay-calibration
+https://www.makerfabs.com/mauwb-dw3000-chipset.html
+https://www.dfrobot.com/product-2539.html
+https://github.com/AprilRobotics/apriltag
+Tag image sources/hashes are retained in tag_patterns.json.
+Node: manifold-3d 3.5.4; run_export.mjs (optional MANIFOLD_MODULE path).
+Python: numpy, trimesh, Pillow, opencv-contrib-python-headless, Shapely.
+Run check_model.py then package_models.py after inspecting the preview.

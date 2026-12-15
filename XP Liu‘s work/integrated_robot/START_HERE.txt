@@ -1,0 +1,178 @@
+Group55 robot | Legacy single-tag station
+For the current four-tag convoy, start with DEMO_HANDOFF.md.
+
+1. Prepare the Windows PC (once, while online)
+
+Install Arduino IDE 2 and Python 3.12 with the Python launcher and Tcl/Tk.
+In Arduino IDE, open File > Preferences > Additional Boards Manager URLs and add
+https://espressif.github.io/arduino-esp32/package_esp32_index.json
+In Boards Manager, install "esp32 by Espressif Systems" version 3.3.12.
+
+In PowerShell, run all commands from integrated_robot (beside station.py).
+
+  py -3.12 -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+
+For Auto, print the AprilRobotics tag36h11 ID 4 below with a white margin.
+Size it so the outer black square measures 80 mm across.
+https://github.com/AprilRobotics/apriltag-imgs/blob/master/tag36h11/tag36_11_00004.png
+
+2. Flash each board once
+
+Use the configured 2.4 GHz router. For a new firmware build, copy the example
+Wi-Fi header into each sketch folder and set the local network credentials.
+Open each .ino in its supplied folder.
+
+Motor PCB (v0.4 ESP32-S3) -> esp32bot/esp32bot.ino
+  Raise the wheels, power the board and connect a USB-C data cable. Select
+  Tools > Board > ESP32S3 Dev Module and the board's COM port.
+  USB Mode = Hardware CDC and JTAG. USB CDC On Boot = Enabled.
+  Upload Mode = UART0 / Hardware CDC. Flash Size = 16MB. Flash Mode = DIO 80MHz.
+  Partition Scheme = 16M Flash (3MB APP/9.9MB FATFS). PSRAM = Disabled.
+  Click Upload. If stuck at "Connecting", hold BOOT, tap RESET/EN, release
+  BOOT, reselect the COM port and upload. Tap RESET/EN after the upload.
+
+Forward camera (AI Thinker ESP32-CAM) -> esp32cam/esp32cam.ino
+  Connect the camera's USB programmer base. Select Tools > Board > AI Thinker
+  ESP32-CAM, keep its defaults (PSRAM enabled) and select its COM port.
+  Click Upload and reset the camera.
+  For a bare module, use a USB-to-serial adapter with 3.3 V UART signals.
+  Connect adapter TX to U0R, RX to U0T, and GND to GND. Use one regulated 5 V
+  supply on the camera's 5V pin. Connect GPIO0 to GND and reset to upload.
+  Remove that jumper and reset again to run.
+
+3. Connect and launch
+
+Power both boards and join Group55 on the PC. Allow devices to reach each other
+on the router. This works offline. Look up group55-bot and group55-camera in
+the router's client list, or reset each board with Serial Monitor open at
+115200 baud to see its IP. Substitute those two IPs in both commands below.
+
+Check the installation. This command prints results and exits.
+
+  .\.venv\Scripts\python.exe station.py --check --bot 192.168.31.35 --camera 192.168.31.107
+
+Look for "Motor telemetry OK", "Motor firmware provides front ToF quality data"
+and "Camera status OK". Connect the Xbox controller to the PC. Launch the live
+video and controls with this command on each run.
+
+  .\.venv\Scripts\python.exe station.py --bot 192.168.31.35 --camera 192.168.31.107
+
+4. Drive
+
+Manual starts by default. Release both triggers and center the left stick once.
+RT drives forward, LT reverses, and left-stick X steers. With both triggers
+released, left-stick X pivots in place. Center all three to ramp to a stop.
+For the first check, lift the wheels and tap RT. Both wheels should drive
+forward and the raw encoders should count up on the left and down on the right.
+
+A toggles Manual / Auto. Place the robot on the floor with a clear path and
+show the whole tag. A green outline and bearing confirm detection. Auto follows
+to 20 cm of forward camera depth (Z). If it loses the tag, it uses encoders to
+approach the last known position, then pauses for a fresh image at 0, 60, 120,
+180, 240, 300 and 360 degrees. Auto can also scan before seeing a tag. It resumes tracking
+on reacquisition or stays still after the seventh look.
+
+In Auto, a trusted front ToF reading of 150 mm or less triggers straight
+reverse. Every sensor that triggered must report a trusted reading over 150 mm
+to resume. TOF_WAIT_CLEAR means the robot is waiting for that confirmation.
+Manual control uses the triggers and stick without automatic obstacle backup.
+After a brief Wi-Fi drop, Manual resumes from the current controller position.
+Stop halts and keeps the GUI open. Resume manual returns control to the pad.
+Esc stops and exits. Keep the controller connected in either mode.
+
+5. Tune movement (defaults below)
+
+Motion tuning... in the GUI changes Auto for this session. Apply stops the
+current maneuver. Press A for Auto or click Resume manual afterward. For
+persistent defaults, edit Tuning in navigation.py and restart the station.
+Duty is a fraction here (0.55 = 55%). Names below match the GUI labels.
+
+  Tag following
+  forward start       0.20 m  Desired stop depth from the camera.
+  forward full        0.50 m  At or beyond this depth, use full wheel duty.
+  approach duty       0.55    Nearer than forward full, hold this duty until braking.
+  turn start          0.30 deg  Bearing error that starts steering.
+  steer full deg     15 deg   Moving turn reaches full correction at this bearing.
+  steer diff          0.65    Maximum duty subtracted from the inside wheel.
+  steer diff min      0.00    Minimum subtraction while actively steering.
+  turn min / turn max 0.35 / 0.90  Nominal duty limits for a stationary tag pivot.
+  turn full          30 deg   Bearing at which the stationary pivot reaches full effort.
+
+  Encoder control and search
+  yaw kp / yaw kd      0.95 / 0.14   Turn effort per radian of error / damping
+                                     per radian per second of measured turn rate.
+  distance kp / distance kd  1.60 / 0.40  Recovery effort per metre of error /
+                                          damping per metre per second of speed.
+  turn tolerance deg   2 deg    Encoder turn deadband and fine tag alignment.
+  distance tolerance m 0.005 m  Extra stand-off tolerance in lost-tag recovery.
+  encoder min duty     0.23     Minimum encoder pivot request near rest, before
+                                the shared wheel floor below.
+  search enable        1        Use 1 for recovery and scanning, 0 to wait for a tag.
+  search duty          0.60     Scan turn ceiling. Recovery turns use the lower
+                                of this setting and 0.55. Recovery drive caps at 0.50.
+  search wait          1.0 s    Initial stationary wait (at least search pause).
+  search pause         0.50 s   Stationary time per look, then a fresh exposure.
+  search tolerance deg 5 deg    Accept a settled scan heading within this error.
+                                Crossing the target adds 3 deg for that stop.
+
+Append launch options to the GUI command in step 3.
+
+  --full-throttle-diff 50    Manual left/right difference at full trigger, in
+                            percentage points (0-200). At rest it allows 200.
+                            Use 200 to keep full steering throughout.
+  --wheel-diameter-mm 65   --track-mm 140   --counts-per-rev 3840
+    Estimated loaded wheel diameter, effective wheel spacing and raw ticks per
+    wheel turn. For accurate travel, measure wheel rollout and ticks per turn.
+    For search angles, use new track = old track x displayed angle / measured angle.
+  --camera-forward-mm 0   --camera-right-mm 0
+    Camera offset from the axle midpoint, positive forward and right.
+  --camera-bearing-sign -1   If Auto turns away from an off-center tag, try 1.
+  --tag-id 4   --tag-size 0.080   Target ID and outer black width in metres.
+  --calibration camera.json   Optional measured camera intrinsics for accurate
+    tag depth and bearing. Default uses an estimated 616 px focal length at VGA.
+    The default view flips vertically. Use --native-video for the sensor view
+    or --rotate180 for a half turn. Match calibration to the chosen orientation.
+  --controller N selects a gamepad index (first is 0). --raw-axes selects
+    LT/RT/X axes 4/5/0. For a raw pad, --a-button 0 selects the toggle button.
+
+Camera and detection
+  Video settings... starts at VGA (640x480), target 12 fps. Select VGA, XGA or
+  UXGA and 5-30 fps. Gain accepts auto or 0-30, exposure auto or 0-1200, and
+  AE level, brightness and contrast each accept -2 to 2. Changing resolution
+  stops Auto. Wait for fresh video and press A to restart it.
+  Detector launch options include --min-side 10 (shortest tag edge in pixels),
+  --max-reprojection 8 (pose fit error in pixels), --max-bit-errors 2 (0-2),
+  --decimate 1 (quad detection downsampling), --subpix (subpixel corner
+  refinement, off by default) and --threads 2 (OpenCV worker threads).
+
+Shared limits and obstacle response (edit Python defaults, then restart)
+  motor_output.py   MAX_PERCENT = 90 per wheel in Manual and Auto.
+                    BREAKAWAY_PERCENT = 30 skips directly from zero to +/-30%.
+                    SECONDS_PER_100_POINTS = 0.4 limits rise and fall above the
+                    floor (250 percentage points/s). Explicit Stop cuts power.
+  gamepad.py        Manual dead zones are 3% trigger travel and 5% stick X.
+  front_tof.py      OBSTACLE_MM = 150, BACKUP_PERCENT = 45 (Auto reverse).
+                    Trusted range is 1-1200 mm with status 0, signal at least
+                    MIN_SIGNAL_KCPS = 3000, sigma at most MAX_SIGMA_MM = 10,
+                    signal at least MIN_SIGNAL_AMBIENT_RATIO = 25 times ambient,
+                    and combined sample age at most MAX_AGE_MS = 250 ms.
+  navigation.py     SCAN_STOPS = 7 includes the starting and final headings.
+                    SCAN_KP_SCALE = 0.80 scales yaw kp during search turns.
+                    SCAN_NUDGE_DEG = 18 starts pulsed corrections near a goal.
+                    SCAN_NUDGE_SETTLE = 0.22 s spaces the pulses.
+                    SCAN_OVERSHOOT_ALLOWANCE_DEG = 3 adds tolerance after crossing.
+                    SCAN_NO_MOTION_S = 2.5 and SCAN_NO_GAIN_S = 10 are commanded
+                    turn timeouts for less than 1 deg of motion or improvement.
+                    FRAME_MAX_AGE = 0.350 s and ODOM_MAX_AGE = 0.300 s pause
+                    Auto on stale feedback. VIDEO_MEMORY = 1.5 s expires the scan.
+                    STANDOFF_HYSTERESIS_M = 0.005 lets a stopped tag move 5 mm
+                    past the stop distance before forward drive resumes.
+                    SETTLE = 0.100 s is the tracking settle delay. Fine alignment
+                    attempts last up to FINE_PIVOT_ATTEMPT = 0.5 s and end when
+                    encoder turning reaches BREAKAWAY_YAW_RATE (2 deg/s).
+
+The settings in esp32bot/drive.cpp require a motor PCB flash to change.
+maxDuty = 255 (8-bit PWM), driverSettleMs = 12, and dutyRampMs = 80 govern
+motor startup and reversal. commandTimeoutMs = 450 stops the board if commands
+lapse. The board also stops below minBatteryMv = 6300 (6.3 V) or on a driver fault.

@@ -1,0 +1,47 @@
+[
+  {
+    "module": "DFR0570_REV4_01",
+    "pad": "1",
+    "max_boundary_error_mm": 7.629394538355427e-07
+  },
+  {
+    "module": "DFR0570_REV4_01",
+    "pad": "2",
+    "max_boundary_error_mm": 3.8146972514141453e-07
+  },
+  {
+    "module": "DFR0570_REV4_01",
+    "pad": "3",
+    "max_boundary_error_mm": 7.629394538355427e-07
+  },
+  {
+    "module": "DFR0570_REV4_01",
+    "pad": "4",
+    "max_boundary_error_mm": 1.9073486257070726e-07
+  },
+  {
+    "module": "DFR0753_CK1408_V2",
+    "pad": "1",
+    "max_boundary_error_mm": 7.629394538355427e-07
+  },
+  {
+    "module": "DFR0753_CK1408_V2",
+    "pad": "2",
+    "max_boundary_error_mm": 7.629394538355427e-07
+  },
+  {
+    "module": "DFR0753_CK1408_V2",
+    "pad": "4",
+    "max_boundary_error_mm": 7.629394538355427e-07
+  },
+  {
+    "module": "DFR0753_CK1408_V2",
+    "pad": "3",
+    "max_boundary_error_mm": 7.629394538355427e-07
+  },
+  {
+    "module": "DFR0753_CK1408_V2",
+    "pad": "FIX",
+    "max_boundary_error_mm": 7.629394502828291e-07
+  }
+]

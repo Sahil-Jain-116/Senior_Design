@@ -1,0 +1,26 @@
+USER FIT FEEDBACK / 2026-10-22
+
+User report: sizes are suitable; the printed pattern and numbers are mirrored;
+PCB interface locations and corresponding voltage markings are correct.
+Source: user message and supplied photo 115a85c55e36cc5d5ff9febe765887a1.jpg.
+
+Recorded as: module dimensions and PCB pad/voltage mapping accepted by user.
+This is not evidence of solderability, electrical testing, measured module
+height, underside flatness, thermal performance or power-rail compatibility.
+
+Root cause: STL builder used image/KiCad Y-down coordinates as 3D Y-up. Its
+custom preview repeated that error. PAD-FIT4 converts Y exactly once, including
+the digits, and checks all nine land bounds against the PCB coordinate data.
+The new top-view preview is rendered from actual STL triangles with Y-up.
+Native PS1/PS2 land coordinates, pad dimensions and net assignments are unchanged.
+Original print meshes remain under pad_fit3_thin for traceability, not reuse.
+
+ASSEMBLY PRESENTATION UPDATE
+SW1 RESET moved from (59,62) to (100.6,69.3) mm, below SW2 BOOT. Only its
+RESET branch was rerouted; one 0.7/0.3 mm through via added. USB protection,
+USB data pair, ESP32 bypass capacitors and reset supervisor remain local.
+All 77 R/C/U/Q/D devices have readable nominal value/model text on front silk.
+Reference variables remain linked to each footprint; electrical Value fields
+are unchanged. Full ordering suffixes, capacitor voltage ratings/tolerances
+and resistor tolerances remain authoritative in BOM and assembly documents.
+USB remains data-only by explicit user choice, with external main power.

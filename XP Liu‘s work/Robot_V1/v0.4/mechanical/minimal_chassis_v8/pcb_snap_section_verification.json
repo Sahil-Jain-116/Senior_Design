@@ -1,0 +1,30 @@
+[
+  {
+    "side": -1,
+    "section_y_mm": 165,
+    "seat_to_lip_mm": 1.7000007629394531,
+    "obsolete_arm_area_mm2": 0.0,
+    "hook_tip_x_mm": 58.5
+  },
+  {
+    "side": -1,
+    "section_y_mm": 273,
+    "seat_to_lip_mm": 1.7000007629394531,
+    "obsolete_arm_area_mm2": 0.0,
+    "hook_tip_x_mm": 58.5
+  },
+  {
+    "side": 1,
+    "section_y_mm": 165,
+    "seat_to_lip_mm": 1.7000007629394531,
+    "obsolete_arm_area_mm2": 0.0,
+    "hook_tip_x_mm": 195.5
+  },
+  {
+    "side": 1,
+    "section_y_mm": 273,
+    "seat_to_lip_mm": 1.7000007629394531,
+    "obsolete_arm_area_mm2": 0.0,
+    "hook_tip_x_mm": 195.5
+  }
+]

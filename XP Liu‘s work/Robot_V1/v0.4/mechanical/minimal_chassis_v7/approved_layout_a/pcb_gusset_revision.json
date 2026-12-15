@@ -1,0 +1,9 @@
+{
+  "count": 4,
+  "width_mm": 8,
+  "floor_run_mm": 12,
+  "rise_mm": 26,
+  "post_top_unchanged_mm": 52,
+  "part_count_unchanged": 14,
+  "sensor_and_power_interfaces_unchanged": true
+}

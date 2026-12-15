@@ -1,0 +1,174 @@
+{
+  "tested_body_pairs": 421,
+  "component_pair_candidates": 2256,
+  "interferences": [
+    {
+      "a": "01_BASE_compact_flat_integral",
+      "b": "REF_TOF_5396_-32.8",
+      "body_a": "01_BASE_compact_flat_integral",
+      "body_b": "Body1",
+      "volume_mm3": 2.380231259005469,
+      "bbox_mm": [
+        [
+          81.5,
+          10.25,
+          20.0
+        ],
+        [
+          106.9,
+          11.75,
+          32.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_compact_flat_integral",
+      "b": "REF_TOF_5396_32.8",
+      "body_a": "01_BASE_compact_flat_integral",
+      "body_b": "Body1",
+      "volume_mm3": 2.3802312590057886,
+      "bbox_mm": [
+        [
+          147.1,
+          10.25,
+          20.0
+        ],
+        [
+          172.5,
+          11.75,
+          32.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_compact_flat_integral",
+      "b": "REF_CAMERA_front_outline",
+      "body_a": "01_BASE_compact_flat_integral",
+      "body_b": "Body1",
+      "volume_mm3": 31.99999999999916,
+      "bbox_mm": [
+        [
+          113.5,
+          10.25,
+          12.000000000000002
+        ],
+        [
+          140.5,
+          11.75,
+          20.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    },
+    {
+      "a": "01_BASE_compact_flat_integral",
+      "b": "REF_CAMERA_rear_outline",
+      "body_a": "01_BASE_compact_flat_integral",
+      "body_b": "Body1",
+      "volume_mm3": 31.999999999995413,
+      "bbox_mm": [
+        [
+          119.3,
+          288.25,
+          12.000000000000002
+        ],
+        [
+          146.3,
+          289.75,
+          20.0
+        ]
+      ],
+      "scope": "printed part vs hardware/service/pin"
+    }
+  ],
+  "feature_errors": [],
+  "suppressed_obsolete_features": [
+    "ToF right front vertical tie path",
+    "ToF right rear tie return",
+    "ToF right front vertical tie path (1)",
+    "ToF right rear tie return (1)",
+    "Front ESP front vertical tie path",
+    "Front ESP rear tie return",
+    "Front ESP front vertical tie path (1)",
+    "Front ESP rear tie return (1)",
+    "ToF left front vertical tie path",
+    "ToF left rear tie return",
+    "ToF left front vertical tie path (1)",
+    "ToF left rear tie return (1)",
+    "Rear camera band return",
+    "Rear camera band return (1)",
+    "Rear camera band return (2)",
+    "Rear camera band return (3)",
+    "front_left bottom stop",
+    "front_left rail wall -1",
+    "front_left back lip -1",
+    "front_left front seating face -1",
+    "front_left exact R07 lip chamfer -1",
+    "front_left rail wall 1",
+    "front_left back lip 1",
+    "front_left front seating face 1",
+    "front_left exact R07 lip chamfer 1",
+    "front_left Tag elastic keeper anchor",
+    "front_left Tag elastic keeper anchor (1)",
+    "front_right bottom stop",
+    "front_right rail wall -1",
+    "front_right back lip -1",
+    "front_right front seating face -1",
+    "front_right exact R07 lip chamfer -1",
+    "front_right rail wall 1",
+    "front_right back lip 1",
+    "front_right front seating face 1",
+    "front_right exact R07 lip chamfer 1",
+    "front_right Tag elastic keeper anchor",
+    "front_right Tag elastic keeper anchor (1)",
+    "Front Tag rail deck relief",
+    "Front Tag rail deck relief (1)",
+    "Side Tag lower carrier beam clearance",
+    "Side Tag lower carrier beam clearance (1)"
+  ],
+  "printed_parts": 13,
+  "printed_body_counts": {
+    "01_BASE_compact_flat_integral": 1,
+    "02_MOTOR_right_vendor_tray": 1,
+    "07_MOTOR_right_pinned_cover": 1,
+    "02_MOTOR_left_vendor_tray": 1,
+    "07_MOTOR_left_pinned_cover": 1,
+    "03_CASTER_replaceable_saddle": 1,
+    "04_PHONE_right_adjustable_tall_shoe": 1,
+    "04_PHONE_left_adjustable_tall_shoe": 1,
+    "08_BATTERY_V4_tested83p8x43p5_frame": 1,
+    "06_SHELL_one_piece_all_small_tags": 1,
+    "05_UWB_right_straight_support": 1,
+    "05_UWB_left_straight_support": 1,
+    "09_CONVERTER_V4_integral_dual_end_clips": 1
+  },
+  "pcb_substrate_bounds_mm": [
+    [
+      [
+        56.99999999999999,
+        94.0,
+        52.0
+      ],
+      [
+        197.0,
+        214.0,
+        53.51
+      ]
+    ]
+  ],
+  "timeline": 1750,
+  "parameters": 26,
+  "exclusions": [
+    "Nominal converter full enclosure vs its own edge clamp and lock; metal plate checked separately",
+    "Motor shafts vs purchased wheel mating envelope",
+    "PCB service volumes vs own populated connectors"
+  ],
+  "limits": [
+    "Physical cable bends, unmodeled PS1/PS2/D1 population",
+    "Caster flange not measured or represented",
+    "Ground contact, mass distribution and strength not validated",
+    "Phone lens/optical FOV not modeled"
+  ]
+}

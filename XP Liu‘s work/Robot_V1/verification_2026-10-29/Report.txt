@@ -1,0 +1,149 @@
+TEAM 55 - MAIN PCB AND MAUWBM CARRIER ELECTRICAL REVIEW
+2026-10-29 / Active main board: v0.4 / Carrier: 32 x 40 mm
+
+RESULT
+No connection error was found within the checks performed. This is not a
+guarantee that assembled hardware will work. Power compatibility, physical
+assembly, thermal behavior, firmware and RF operation remain unqualified.
+No original PCB, schematic, library, fabrication archive or circuit was changed.
+The main/, carrier/ and *_strict/ folders are AUDIT SNAPSHOTS, NOT new releases.
+
+NEW CHECKS ON CURRENT FILES
+- Fresh KiCad 10.0.7 ERC and DRC: both native projects have zero reported
+  violations, zero unconnected items and zero schematic/PCB parity findings
+  under their existing settings. Copper was refilled in memory for DRC.
+- All 406 main-board and 42 carrier numbered physical pads match fresh
+  schematic netlists. Values, optional population and connection tables agree.
+- Main GPIO assignments, both UWB harnesses, reset NMOS direction, UWB manual
+  pin assignment, capacitor/LED polarity, power-module ports, supervisor,
+  driver pins, charge-pump capacitors and encoder buffer were checked.
+- UWB TX/RX are correctly crossed by function: host TX reaches module RX15;
+  module TX14 reaches host RX. Cable wiring itself is pin-number straight-through.
+- Module 11 is RESET/WAKEUP in the documented firmware. Module 10 is reserved;
+  module 3/4/10/12/13 and header pin 6 remain unconnected as intended.
+- The 66 x 40 mm two-up carrier panel also has zero DRC/unconnected findings.
+- Both PCB fabrication ZIPs match their released individual files (14 main,
+  11 carrier-panel entries). Main CAD matches the previous release manifest.
+- All original input hashes remained unchanged; see Input_Hashes.json.
+
+CHECK SETTINGS AND WARNINGS
+The normal ERC reports still list four default ignored categories: a global
+label appearing only once, four-way junctions, simulation-model issues, and
+footprint filters. ERC is not SPICE-model validation.
+All ignored PCB rule categories were restored on separate strict snapshots.
+This exposed 89 main-board and 2 carrier footprint-name filter warnings: local
+library names differ from generic symbol naming patterns. They do not indicate
+pin-map differences; all actual pad nets were checked independently.
+Five main-board track-to-via endpoint warnings have offsets of 0.0005 mm
+(four) and 0.000001 mm (one), against 0.7 mm via diameter and 0.25 mm track
+width. Copper remains connected. No other strict PCB-rule category was raised.
+Details: Connectivity_Audit.json, main_strict/review/DRC.json and carrier_strict/.
+
+SIMULATION ACTUALLY RUN
+Engine: ngspice 46 supplied with KiCad 10.0.7.
+1. Main-board verification rerun against freshly exported netlist: 38 scoped
+   checks passed. Includes battery ADC resistor corners and settling, motor
+   command truth table, reset loading and interface power-state checks.
+   ADC at 8.4 V battery: 1.6533 to 1.7070 V across the modeled resistor corners.
+   Nominal settling time constant is about 4 ms; 50 ms settles this model.
+   RUN=0 or asserted reset disables commanded motor drive at valid logic rails.
+   A motor fault or low battery does NOT by itself latch the board off.
+2. Carrier: 36 supply sensitivity runs, 12 open-drain reset topology runs,
+   8 LED operating-point cases and 2 capacitor comparisons completed.
+   Existing C3=100 nF, C4=100 uF and LED resistors=2.2 kohm came from the netlist.
+   Supply, wiring, load pulse, ESR, pullup, switch resistance and LED drop are
+   explicit assumed parameters. See carrier_simulation/Summary.json.
+   Example: ideal 3.3 V source, 0.2 ohm/1 uH wiring, assumed 34-to-150 mA pulse
+   with 1 us edges. With 100 uF/0.1 ohm ESR plus 100 nF, voltage spans about
+   3.270-3.293 V; with only 100 nF, this model spans about 3.050-3.514 V.
+   These values illustrate the capacitor's role, NOT measured module behavior.
+   The 150 mA stimulus is not a claimed MAUWBM rated peak current.
+   Estimated LED branch current is 0.36-0.83 mA for the assumed drop corners.
+   Reset simulations test pull-down/release topology, not the UWB firmware's
+   three-second reset recognition or actual transistor/input thresholds.
+
+LIMITS OF SIMULATION
+No validated DFR0570 control-loop model, complete UWB model, actual firmware,
+USB/RF signal-integrity model, thermal model or complete robot simulation was
+used. Logic and switch blocks are explicitly simplified behavioral models.
+The prior TI DRV8874 PSpice transient failed to converge; it remains INCOMPLETE,
+not a pass. This review did not convert that failed run into a successful one.
+Original failure record: ../v0.4/review/preflight/Vendor_Model_Status.json.
+
+OPEN ITEMS THAT MATTER BEFORE POPULATING ALL BOARDS
+1. UWB voltage: DFR0570 permits 3.3 +/-0.1 V, while the saved MAUWBM manual
+   warns against more than 3.3 V. The owner approved direct supply for prototype
+   use with this issue retained. Capacitors do not fix this mismatch. Measure
+   held power modules and obtain a confirmed allowed UWB supply range or review
+   a regulator/interface solution before claiming compatibility. A single
+   successful measurement or the earlier 3.4 V trial does not close the spec gap.
+2. Reset margin: worst calculated supervisor release threshold is 3.188724 V,
+   only 11.276 mV below the converter's 3.2 V minimum. Load steps, wiring loss
+   and ripple can matter. Measure 3.3 V and RESET_OK together. No deterministic
+   AND-gate behavior is claimed below its specified supply range.
+3. Motor power/heat: D1 and driver heating, loaded battery dropout and motor
+   bus rise during braking remain bench items. The prior 5.31 A screening case
+   gives approximately 2.71 W in D1 at an assumed 0.51 V drop; it is not an
+   approved continuous operating current. No autonomous component change made.
+4. Parts/assembly: verify exact connector polarity and pin numbering, actual
+   capacitor body/height/lead size, and actual module fit. C4 accepts the approved
+   2.5/3.5 mm pitch arrangement, but the exact capacitor series is not confirmed.
+   The 3D module is absent and the capacitor model is representative only.
+5. Firmware: correct GPIO/UART mapping, fresh START after reset/fault/timeout,
+   battery cutoff and controlled motor start must be implemented and tested.
+   User-facing RUN lamp does not prove successful ranging or correct firmware.
+
+INTERBOARD WIRING - SAME PIN NUMBERS, DO NOT ADD A SECOND TX/RX CROSSOVER
+Main J14 or J15 -> carrier J1:
+  1 -> 1: UWB_VCC to V_MODULE (main 3.3 V through fitted JP4)
+  2 -> 2: GND
+  3 -> 3: host TX to module U1.15 RX
+  4 -> 4: host RX from module U1.14 TX
+  5 -> 5: open-drain reset to module U1.11 and SW1
+  6 -> 6: NC, no electrical function
+Fit JP4 for the approved direct-supply configuration. Leave J24 EMPTY.
+Do not connect 5 V to the carrier. Removing JP4 only disconnects power;
+direct UART remains connected. It is not a qualified independent-power mode.
+Use Interboard_Pin_Map.csv to check both harnesses with power off.
+
+PRACTICAL CHECK SEQUENCE
+BEFORE PCB ARRIVES:
+Use a multimeter, current-limited bench supply and oscilloscope; a suitable
+electronic load helps. School equipment can be used without changing the BOM.
+Test the held 3.3 V module at intended input/load conditions; capture power-on,
+load increase and unloading at its output. Record DC and peak voltage. Repeat
+with the intended power leads. Do this without risking UWB as the dummy load.
+Compare actual parts against a 1:1 PCB footprint print: module pad spacing,
+connector pin 1, capacitor pitch, switch orientation and mounting holes.
+
+BARE BOARDS / POWER OFF:
+Separate and deburr carrier panels before populating them. Inspect copper,
+holes and solder mask. Check carrier J1.1 to U1.1/2, J1.2 to U1.7/8/16,
+J1.3 to U1.15, J1.4 to U1.14, and J1.5 to U1.11/SW1. Check no unintended
+adjacent-pin connection. After population, capacitor charging and semiconductor
+paths affect resistance/beeper readings; a brief beep alone is not a short test.
+
+POPULATE ONE MAIN BOARD AND ONE CARRIER FIRST:
+Verify all polarities and inspect solder joints under magnification. Bring up
+main-board power first with motors/cameras/UWB disconnected and a controlled
+current limit. Check rails at TP7 (3.3 V), TP3 (5 V), TP2 (motor rail), GND TP6,
+and RESET_OK TP8. Confirm D1 direction and absence of abnormal current/heating.
+Then boot/program the MCU and test GPIO/reset without motors. USB is data-only;
+the main board still needs its intended external supply for programming.
+Resolve UWB voltage compatibility before connecting it. Connect one carrier,
+verify AT response on UART1, long-press reset behavior, then ranging against
+another known-good module. Add the second carrier only after the first works.
+Add motors last, initially one motor with wheels raised/secured and low PWM.
+Observe supply/reset and current. Expand load only after reviewing measurements.
+Once one assembly passes, reproduce the remaining assemblies and retest each.
+Detailed existing bench plan: ../v0.4/review/preflight/Bench_Test_Plan.txt.
+
+PRIMARY REFERENCES REVIEWED
+DFR0570: https://www.dfrobot.com/product-1767.html
+TLV803E: https://www.ti.com/lit/ds/symlink/tlv803e.pdf
+DRV8874: https://www.ti.com/lit/ds/symlink/drv8874.pdf
+SN74LVC125A: https://www.ti.com/lit/ds/symlink/sn74lvc125a.pdf
+TMUX1511: https://www.ti.com/lit/ds/symlink/tmux1511.pdf
+ESP32-S3-WROOM-1: https://www.espressif.com/sites/default/files/documentation/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf
+MAUWBM saved manual: ../procurement/sources/MaUWB_manual.pdf, sections 2.1-2.6.
+SBM1040 saved source: ../v0.4/review/sources/Diodes_SBM1040_DS30255.pdf.

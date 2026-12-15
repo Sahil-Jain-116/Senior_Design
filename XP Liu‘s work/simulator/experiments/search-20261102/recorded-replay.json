@@ -1,0 +1,38 @@
+[
+  {
+    "profile": "baseline",
+    "collision": false,
+    "latched": false,
+    "state": "COMPLETE",
+    "reason": "Estimated pose settled for 1 s",
+    "position_error": 0.036614792729462914,
+    "heading_error": 0.7452444444266177,
+    "shell_gap": 0.1068974564978181,
+    "lateral_error": 0.035866502424824975,
+    "estimate_error": 0.0033359557161880115,
+    "uncertainty_2sigma": 0.0066313985878127075,
+    "parking_pass": true,
+    "parking_time": 20.72,
+    "stopped_hold": 9.219999999999892,
+    "stop_elapsed": 30.560000000000002,
+    "moving_legacy_fraction": 0.05303030303030303
+  },
+  {
+    "profile": "candidate",
+    "collision": true,
+    "latched": true,
+    "state": "SAFE_STOP",
+    "reason": "Physical collision: simulation halted",
+    "position_error": 0.4347866852817274,
+    "heading_error": 135.74812101989656,
+    "shell_gap": -0.26512009699806066,
+    "lateral_error": 0.08569734106066007,
+    "estimate_error": 0.005026619713362502,
+    "uncertainty_2sigma": 0.006922399121320753,
+    "parking_pass": false,
+    "parking_time": null,
+    "stopped_hold": 0,
+    "stop_elapsed": 1.2800000000000011,
+    "moving_legacy_fraction": 0.05194805194805195
+  }
+]

@@ -1,0 +1,259 @@
+{
+  "units": "mm and mm3",
+  "service_and_hardware": {
+    "REF_BATTERY_fit_inferred83p6x43_height71": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "REF_CAMERA_front_outline": {
+      "chassis": 32.0,
+      "lid": 0.0
+    },
+    "REF_CAMERA_rear_outline": {
+      "chassis": 32.0,
+      "lid": 0.0
+    },
+    "REF_CONVERTER_metal_70x39x1": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "REF_FIT0450_OFFICIAL_-1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_FIT0450_OFFICIAL_1": {
+      "chassis": 0.0007,
+      "lid": 0.0
+    },
+    "REF_PCB_ACTUAL_v04_incomplete_population": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_TOF_5396_-32.8": {
+      "chassis": 2.3806,
+      "lid": 0.0
+    },
+    "REF_TOF_5396_32.8": {
+      "chassis": 2.3806,
+      "lid": 0.0
+    },
+    "REF_UWB_-1_antenna": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_UWB_-1_carrier": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_UWB_1_antenna": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_UWB_1_carrier": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_WHEEL_-1_D65_W25_hub_offset_provisional": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_WHEEL_1_D65_W25_hub_offset_provisional": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J17": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J18": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J8": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J21": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J14": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J12": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J15": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J13": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J20": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J22": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J23": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J24": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP3": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_JP4": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_SW1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_SW2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J3": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J9": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOOL_J10": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_ESP32_ANTENNA": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_MOTOR_PLUG_right": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_MOTOR_PLUG_left": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOF_right_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_TOF_left_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_CAM_front_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_CAM_rear_headers": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J1": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J10": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J2": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J3": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "REF_CLEAR_J9": {
+      "chassis": 0.0,
+      "lid": 0.0
+    },
+    "03_CASTER": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "05_UWB_left": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "05_UWB_right": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "M12_tag_rear_right": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "M12_tag_right": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "M12_tag_rear_left": {
+      "chassis": 0,
+      "lid": 0.0
+    },
+    "M12_tag_left": {
+      "chassis": 0,
+      "lid": 0.0
+    }
+  },
+  "increased_over_M10": {},
+  "lid_release_samples_mm": {
+    "0": {},
+    "0.2": {},
+    "0.5": {},
+    "1": {},
+    "2": {},
+    "3": {},
+    "4": {},
+    "5": {},
+    "6": {},
+    "10": {},
+    "20": {},
+    "40": {},
+    "65": {},
+    "90": {},
+    "100": {}
+  },
+  "tag_continuous_100mm_extraction": {
+    "rear_right": {},
+    "right": {},
+    "rear_left": {},
+    "left": {}
+  },
+  "base_to_lid_brep_overlap_mm3": 0.0,
+  "limits": "Nominal CAD assembly and populated-board proxies. Static interference-fit values retained for cameras and ToF. No RF, motion, thermal or as-printed qualification."
+}

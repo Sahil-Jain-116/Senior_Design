@@ -1,0 +1,12 @@
+{
+  "battery_trial_long_play_mm": 1,
+  "cavity_reduction_mm": 0.6,
+  "new_inner_length_mm": 84,
+  "target_remaining_trial_play_mm": 0.4,
+  "effective_hardware_length_inferred_mm": 83.6,
+  "converter_capture_gap_mm": 1.2,
+  "converter_nominal_plate_mm": 1,
+  "converter_cap_pins": 2,
+  "printed_parts": 14,
+  "physical_V3_fit": "not yet tested"
+}

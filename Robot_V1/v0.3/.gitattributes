@@ -1,0 +1,3 @@
+# Preserve the exact inspected native manufacturing export bytes and hashes.
+manufacturing_PROTO1/* -text whitespace=cr-at-eol
+stencil_PROTO1/* -text whitespace=cr-at-eol

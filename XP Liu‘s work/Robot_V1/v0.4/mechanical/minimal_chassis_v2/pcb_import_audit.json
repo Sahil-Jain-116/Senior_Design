@@ -1,0 +1,39 @@
+{
+  "source_substrate_body": "Body1",
+  "source_substrate_min_mm": [
+    -70.0,
+    -120.0,
+    0.0
+  ],
+  "source_substrate_max_mm": [
+    70.0,
+    0.0,
+    1.5100000000000002
+  ],
+  "transform": [
+    -1.0,
+    0.0,
+    0.0,
+    13.5,
+    0.0,
+    -1.0,
+    0.0,
+    16.1,
+    0.0,
+    0.0,
+    1.0,
+    1.8,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "source_body_count": 175,
+  "missing_models": [
+    "PS1",
+    "PS2",
+    "D1 VRML omitted by STEP exporter"
+  ],
+  "board_bottom_target_mm": 18,
+  "note": "Native PCB source only; no claim of measured population or cable geometry"
+}

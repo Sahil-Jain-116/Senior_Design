@@ -1,0 +1,71 @@
+[
+  {
+    "part": "08_BATTERY_V3_tighter_removable_frame",
+    "watertight": true,
+    "components": 1,
+    "volume_mm3": 9137.060775886901,
+    "assembly_bounds_mm": [
+      [
+        23.999996185302734,
+        235.1999969482422,
+        3.0
+      ],
+      [
+        116.60000610351562,
+        292.79998779296875,
+        11.0
+      ]
+    ],
+    "print_dimensions_mm": [
+      92.60000991821289,
+      57.59999084472656,
+      8.0
+    ]
+  },
+  {
+    "part": "09_CONVERTER_V3_rigid_base",
+    "watertight": true,
+    "components": 1,
+    "volume_mm3": 5152.072862844504,
+    "assembly_bounds_mm": [
+      [
+        151.0,
+        240.0,
+        3.0
+      ],
+      [
+        230.5,
+        288.0,
+        14.399999618530273
+      ]
+    ],
+    "print_dimensions_mm": [
+      79.5,
+      48.0,
+      11.399999618530273
+    ]
+  },
+  {
+    "part": "10_CONVERTER_V3_rigid_end_lock",
+    "watertight": true,
+    "components": 1,
+    "volume_mm3": 977.7230391035531,
+    "assembly_bounds_mm": [
+      [
+        222.0,
+        246.0,
+        6.400000095367432
+      ],
+      [
+        227.79998779296875,
+        282.0,
+        14.399999618530273
+      ]
+    ],
+    "print_dimensions_mm": [
+      7.999999523162843,
+      36.0,
+      5.79998779296875
+    ]
+  }
+]

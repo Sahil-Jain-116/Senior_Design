@@ -1,0 +1,249 @@
+{"firmware":"ECE445-BENCH-v4-USB","uptime_ms":33143,"reset":"OTHER","heartbeat":32,"ip":"0.0.0.0","mac":"70:04:1D:AF:76:C0","bssid":"","rssi_dbm":0,"bssid_locked":false,"wifi_connected":false,"joins":0,"free_heap":235296,"min_heap":232628,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"fc8136fec7ee266701bb948968a8eef9","adc_pin_mv":1517,"bat_sw_est_mv":7585,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":0,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+J14 TX AT?
+J14 RX OK
+J14 TX AT+GETCFG?
+J14 RX AT+GETCFG=7,1,1,1
+J14 TX AT+GETPAN?
+J14 RX AT+GETPAN=1111
+HB count=33 uptime_ms=33300 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+J14 TX AT+GETRPT?
+J14 RX AT+GETRPT=1
+J15 TX AT?
+J15 RX OK
+J15 TX AT+GETCFG?
+J15 RX AT+GETCFG=0,1,1,1
+J15 TX AT+GETPAN?
+J15 RX AT+GETPAN=1111
+J15 TX AT+GETRPT?
+J15 RX AT+GETRPT=1
+J15 TX AT+SETCFG=0,0,1,1
+J15 RX OK
+J15 TX AT+GETCFG?
+J15 RX AT+GETCFG=0,0,1,1
+HB count=34 uptime_ms=34301 wifi=1 heap=236460 reset=OTHER adc_mv=1517
+HB count=35 uptime_ms=35302 wifi=1 heap=236460 reset=OTHER adc_mv=1517
+HB count=36 uptime_ms=36304 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+HB count=37 uptime_ms=37305 wifi=1 heap=236280 reset=OTHER adc_mv=1517
+HB count=38 uptime_ms=38305 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+HB count=39 uptime_ms=39306 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+HB count=40 uptime_ms=40308 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+HB count=41 uptime_ms=41310 wifi=1 heap=236472 reset=OTHER adc_mv=1516
+HB count=42 uptime_ms=42312 wifi=1 heap=236472 reset=OTHER adc_mv=1516
+HB count=43 uptime_ms=43313 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+HB count=44 uptime_ms=44315 wifi=1 heap=236280 reset=OTHER adc_mv=1517
+HB count=45 uptime_ms=45316 wifi=1 heap=236472 reset=OTHER adc_mv=1516
+HB count=46 uptime_ms=46317 wifi=1 heap=236472 reset=OTHER adc_mv=1516
+HB count=47 uptime_ms=47318 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+HB count=48 uptime_ms=48320 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+HB count=49 uptime_ms=49321 wifi=1 heap=236460 reset=OTHER adc_mv=1517
+HB count=50 uptime_ms=50323 wifi=1 heap=236460 reset=OTHER adc_mv=1517
+HB count=51 uptime_ms=51324 wifi=1 heap=236472 reset=OTHER adc_mv=1516
+HB count=52 uptime_ms=52326 wifi=1 heap=236472 reset=OTHER adc_mv=1516
+HB count=53 uptime_ms=53327 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+HB count=54 uptime_ms=54327 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+HB count=55 uptime_ms=55329 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+HB count=56 uptime_ms=56331 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J14 TX AT?
+J14 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+HB count=57 uptime_ms=57332 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+HB count=58 uptime_ms=58332 wifi=1 heap=236472 reset=OTHER adc_mv=1517
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+HB count=59 uptime_ms=59332 wifi=1 heap=236472 reset=OTHER adc_mv=1516
+J15 TX AT?
+J15 RX OK
+J15 TX AT?
+J15 RX OK
+{"firmware":"ECE445-BENCH-v4-USB","uptime_ms":59443,"reset":"OTHER","heartbeat":59,"ip":"0.0.0.0","mac":"70:04:1D:AF:76:C0","bssid":"","rssi_dbm":0,"bssid_locked":false,"wifi_connected":false,"joins":0,"free_heap":235296,"min_heap":232628,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"fc8136fec7ee266701bb948968a8eef9","adc_pin_mv":1516,"bat_sw_est_mv":7580,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":0,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}

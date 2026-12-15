@@ -1,0 +1,89 @@
+ROBOT V1 v0.3 - ASSEMBLY AND BRING-UP PROTO1
+Date: 2026-10-08 | No physical tests have been performed by this CAD task.
+
+Assembly
+Use the current v0.3 native files, BOM, assembly layer and Harness_Pinout.csv.
+Square copper pads identify connector pin 1; read numbering from the top of
+the PCB, not from the mating cable face. Verify every custom harness by meter.
+Keep R11..R14 and R44/R45 unpopulated. Fit J22/J23, JP1/JP2/JP3 and C34/C40,
+but leave all power/selector shunt caps off by default. Test pads are
+copper features; no purchased test loops are required. Four M3 spacers and
+fasteners are mechanical hardware, not electronic BOM placements.
+
+Reflow exposed pads on U2/U3/U9/U10. Inspect package pin 1, ESP orientation,
+D1 cathode, D2/D3 series-diode mapping and all electrolytic polarities. Check
+EP solder quality with an appropriate assembly process; lead continuity alone
+does not prove exposed-pad attachment. Inspect fine-pitch bridges under a
+microscope. Use stencil_PROTO1/Robot_V1_Default_F_Paste.gtp for the default BOM;
+its 12 DNP resistor openings are omitted. The full native paste artwork is
+retained only as a reference. No bottom stencil is required.
+The watchdog's 3D envelope is a preview only; use TI's DRB drawing for dimensions.
+
+Initial setup
+Raise the wheels off the bench. Disconnect motors, sensor modules, camera and
+battery. Use current-limited bench sources and a real off-board fuse before J1.
+Never connect battery voltage to a regulated return pin. Check J3/J4/J19:
+1=BAT_SW to converter input, 2=GND, 3=regulated output to board, 4=GND.
+Check the converter independently before connecting its output to the board.
+USB is data/VBUS detection only; it must not power the MCU or motor rails.
+
+Recommended sequence and recorded measurements
+1. Unpowered inspection: resistance from every rail to ground, polarity,
+   connector continuity, fitted/DNP state and no copper short. Record results.
+2. Bring up MCU 3.3 V alone with a conservative current limit, motors unplugged.
+   Confirm U9 supply, RESET_OK threshold/release, BOOT and idle MOTOR_ENABLE low.
+   Then add 5 V/PER supply and verify IO_READY only goes high when both rails are
+   valid. Confirm LDO output and load/temperature before adding external sensors.
+3. Qualify all independent power combinations: MCU only, PER only, motor only,
+   USB only, each pair, and all rails. Repeat rising/falling ramps, abrupt removal
+   and brownout. Scope MCU rail, ADC pins, UART/I2C pins, RESET_OK and IO_READY.
+   Record maximum off-rail pin/rail voltage and leakage. Do not accept a reset
+   or boot loop as proof that injection is harmless.
+4. Program the N16-specific firmware and check native USB enumeration, download
+   and repeated reconnect/reset. External UART debug requires MCU and PER power;
+   adapter reset/boot outputs must be open-drain and UART levels 3.3 V.
+5. Hold ARM low, RUN_REQUEST low and PWM zero. Check NC-loop continuity. Enable
+   heartbeat only from the healthy control task. With all stop inputs valid,
+   issue a new ARM rising edge; an already-high ARM signal must not rearm after
+   a fault. Open the NC loop and stop heartbeat independently: both nSLEEP pins
+   must fall and remain disabled until explicit valid rearm. Test reset and
+   stale commands. Record detection time separately from mechanical coast time.
+6. Set motor converter to 6.0 V, initially one motor and low PWM. Verify direction
+   and encoder phase. Confirm the nominal ~1.49 A current limit by measurement;
+   do not reuse the earlier revision's current constants. Nominal ADC scales
+   are approximately 0.47865 V/A and 0.24975 V/V for battery sensing. Calibrate
+   with measured references and actual resistor tolerances/ADC characteristics.
+7. Test start, stop, reversals, brief controlled stall and simultaneous motors.
+   Scope VMOTOR for regeneration/overshoot and measure diode, LDO, drivers and
+   power copper/via temperatures. Stop before exceeding component limits.
+   Decide whether the selected converter/wiring needs an additional clamp.
+8. Attach one UWB adapter, then the second. Use short UART/ground harnesses,
+   board PER supply, adapter-local 100uF + 100nF and documented antenna clearance.
+   Verify current draw and baud-rate margin. No 5 V UART signaling is allowed.
+9. Attach each ToF carrier, keep both XSHUT controls asserted at reset, then
+   release one at a time to assign addresses. Begin I2C at 100 kHz and measure
+   SDA/SCL rise time with all pull-ups and final harness capacitance present.
+10. Repeat electrical and stopping tests in the final enclosure with actual
+    battery, fuse, wiring, fasteners and radio operation. Keep metal and wiring
+    out of the ESP/UWB antenna clearances. Log results and owners before release.
+
+Dual camera option
+J22 and J23 support two independent ESP camera modules, each sending its own
+video over Wi-Fi. Header pins: 1=5V, 2=GND, 3=camera RX, 4=camera TX, 5=NC.
+These are custom harness connections, not raw sensor FFC interfaces. Confirm
+5 V module input and 3.3 V UART levels from the actual module documentation.
+JP1 powers A and JP2 powers B. Qualify both peak loads and supply droop before
+fitting both power shunts. Fit/remove jumpers only while powered off.
+R44/R45 and JP3 UART shunts remain open until camera power sequence, ROM UART
+output and shared debug behavior are reviewed. U16 protects the MCU/PER power
+boundary; it does not qualify an independently unpowered camera. Disconnect
+UART before switching camera power, and prevent camera USB power backfeeding.
+JP3 selection: A = 1-3 plus 2-4; B = 3-5 plus 4-6. Move both shunts together.
+Disconnect the J20 external UART adapter while selecting a camera UART.
+Both cameras can stream with JP3 open and R44/R45 DNP. GPIO36 is NC.
+See Directional_Layout_Review.txt and Harness_Pinout.csv for complete wiring.
+
+Release
+Zero ERC/DRC is necessary but does not replace these tests. Mark each test with
+date, unit serial, configuration, measured results and reviewer. Revise native
+files and regenerate all fabrication evidence after any corrective change.

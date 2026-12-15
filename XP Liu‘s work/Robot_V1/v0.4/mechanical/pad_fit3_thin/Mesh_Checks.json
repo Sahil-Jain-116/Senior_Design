@@ -1,0 +1,74 @@
+[
+  {
+    "file": "DFR0570_REV4_01_Raised_Pads_NO_PEGS.stl",
+    "watertight": true,
+    "consistent_winding": true,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        34.0,
+        28.0,
+        1.0
+      ]
+    ],
+    "volume_mm3": 613.9305229652822,
+    "module_outline_mm": [
+      22,
+      16
+    ],
+    "base_thickness_mm": 0.6,
+    "pad_relief_mm": 0.4,
+    "locating_pegs": 0,
+    "pad_count": 4,
+    "status": "Photo-derived fit coupon; not physically validated"
+  },
+  {
+    "file": "DFR0753_CK1408_V2_Raised_Pads_NO_PEGS.stl",
+    "watertight": true,
+    "consistent_winding": true,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        36.5,
+        32.0,
+        1.0
+      ]
+    ],
+    "volume_mm3": 721.0812765671311,
+    "module_outline_mm": [
+      24.5,
+      20
+    ],
+    "base_thickness_mm": 0.6,
+    "pad_relief_mm": 0.4,
+    "locating_pegs": 0,
+    "pad_count": 5,
+    "status": "Photo-derived fit coupon; not physically validated"
+  },
+  {
+    "file": "Calibration_20x20x2_mm.stl",
+    "watertight": true,
+    "consistent_winding": true,
+    "bounds_mm": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        20.0,
+        20.0,
+        2.0
+      ]
+    ],
+    "volume_mm3": 800.0
+  }
+]

@@ -1,0 +1,11 @@
+Test_ID,Date,Module_or_board_ID,Input_V_at_module,Input_current_limit_A,Input_CV_or_CC,Load_A_or_step,Load_slew,Output_min_V,Output_max_V,Ripple_pp_mV,Duration_s,Ambient_C,Measured_surface_C,Probe_and_bandwidth,Waveform_file,Status,Observations
+A_3V3_startup,,,,,,,,,,,,,,,,NOT TESTED,
+A_3V3_0p93A,,,,,,,,,,,,,,,,NOT TESTED,
+A_3V3_step_0p3_to_1p2,,,,,,,,,,,,,,,,NOT TESTED,
+B_5V_step,,,,,,,,,,,,,,,,NOT TESTED,
+C_6V_step,,,,,,,,,,,,,,,,NOT TESTED,
+D_reset_sequence,,,,,,,,,,,,,,,,NOT TESTED,
+D_D1_thermal,,,,,,,,,,,,,,,,NOT TESTED,
+E_motor_bus,,,,,,,,,,,,,,,,NOT TESTED,
+F_I2C,,,,,,,,,,,,,,,,NOT TESTED,
+F_UWB_voltage,,,,,,,,,,,,,,,,NOT TESTED,

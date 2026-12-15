@@ -1,0 +1,3 @@
+Removed obsolete separate motor trays/caps and caster saddle
+Integral quick-install motor cradles built
+Caster bearing plane set to Z6.15 for measured 20 mm hardware

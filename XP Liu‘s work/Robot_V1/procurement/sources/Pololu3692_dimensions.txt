@@ -1,0 +1,59 @@
+Connector callouts (bottom view)
+Scale 3:12 Isometric view
+Scale 3:13
+Scale 1:15 Actual sizeProfile
+Scale 3:14
+Board dimensions (top view)1 Scale 3:1
+ 
+350
+8.9 
+ 6.9
+270
+ 
+R®
+https://www.pololu.com/category/306
+30 July 2024
+Name:
+Units:
+Drawing date:
+mm[mil]
+Material:
+Voltage Regulator
+mixed
+Dev code:
+4.
+VL53L0X/VL53L1X/VL53L3CX/VL53L4CD 
+© 2024 Pololu Corporation
+Item number:
+2490, 3415, 3416, 3692Time-of-Flight Distance Sensor Carrier with 
+Intended for #2 and M2 screws.1. To get the specified scale, select 100% in print settings.2. Drill location tolerance: ±0.1 [±5].3. Board edge tolerance: ±0.3 [±10].
+irs11a
+100
+ 
+ 
+700
+17.8
+12.7  
+500
+ 
+ 2.5 
+100
+ 2.5 
+100
+ 2.5
+2× 2.2
+86
+1.
+1.
+100
+ 
+ 1.27 
+50  1.27 
+50
+ 2.54
+7× 1.02
+40
+40
+ 1.02  1.2
+47
+ 

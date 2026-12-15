@@ -1,0 +1,38 @@
+V0.4 / CAP-UNIVERSAL / 2026-10-22
+
+USER EVIDENCE
+The user verified a fit in the P2.5mm holes of a PCB design ruler, superseding
+an earlier 2.0mm estimate. Body diameter is approximately 6mm, marked 470uF/16V.
+Only P2.5mm and P3.5mm compatibility is now requested.
+Exact manufacturer/series, height, ESR, ripple rating and quantity are unknown.
+The school spreadsheet did not establish stock of the previous 470uF candidate.
+
+NATIVE IMPLEMENTATION
+C1, C8 and C13: unchanged capacitance, polarity, nets and positive-pad anchors.
+Positive hole: 0.8mm round in a 1.6mm pad.
+Negative hole: 0.8 x 1.8mm plated slot in a 1.6 x 2.6mm oval pad, centre at
+3.0mm from positive. Its toolpath ends are at 2.5mm and 3.5mm lead pitch. Use leads <=0.6mm diameter. Nominal annular ring 0.4mm.
+Supported body envelopes: <=6.3mm at 2.5mm pitch; <=8mm at 3.5mm pitch.
+Original D8/P3.5 courtyard is retained. The 3D model depicts that larger option,
+not the user's unmeasured height. Plus/minus polarity is marked on the board.
+Local positive power traces were adjusted for slot clearance; voltage and
+capacitance requirements are unchanged. These are iron-soldered THT parts;
+no paste stencil aperture is used. Do not insert a capacitor in reverse.
+
+FABRICATION
+Three original round negative holes become PLATED slots. Total holes remain
+421 PTH + 6 NPTH; slot count changes from 4 to 7. Do not manufacture these three
+slots as unplated mechanical cutouts. JLCPCB's published capability lists
+plated slots at 0.5mm or less for multilayer; 0.8mm width and 2.25 length/width
+meet the capability-table minimums (0.5mm width, length >= 2x width). Actual DFM preview still must show plating.
+https://jlcpcb.com/capabilities/pcb-capabilities/
+https://jlcpcb.com/blog/reliable-pcb-slot-holes-design
+
+QUALIFICATION
+This resolves mechanical compatibility without inventing a matching stock MPN.
+It does not prove the user's unknown capacitor series has the necessary ESR,
+ripple current or lifetime. EEUFR1C471 remains a possible known-series D8/P3.5
+alternative, not a school-stock or purchase claim. Confirm the actual series
+or perform appropriate powered qualification before sustained motor loading.
+No parts were purchased. Old PCB/native design is preserved in
+../v0.4_history/Before_CAP_UNIVERSAL/.

@@ -1,0 +1,26 @@
+[
+  {
+    "face": "front",
+    "expected_id": 0,
+    "decoded_id": 0,
+    "source": "actual CAD face triangles"
+  },
+  {
+    "face": "right",
+    "expected_id": 1,
+    "decoded_id": 1,
+    "source": "actual CAD face triangles"
+  },
+  {
+    "face": "rear",
+    "expected_id": 2,
+    "decoded_id": 2,
+    "source": "actual CAD face triangles"
+  },
+  {
+    "face": "left",
+    "expected_id": 3,
+    "decoded_id": 3,
+    "source": "actual CAD face triangles"
+  }
+]

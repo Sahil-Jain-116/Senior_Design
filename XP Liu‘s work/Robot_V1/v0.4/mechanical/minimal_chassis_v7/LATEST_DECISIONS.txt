@@ -1,0 +1,100 @@
+2026-11-03, supersedes the initial M07 README and unexecuted build recipe.
+
+User supplied three photographs of the real battery plate and converter underside.
+Black part is the battery plate; white/silver part is the converter.
+Immediate priority: make small independent printed fit-test mounts for these two
+parts, test physical capture, then incorporate successful interfaces into chassis.
+Main PCB MUST retain M06 orientation. Move motors beneath the PCB instead.
+All-small Tags, reduced width/length, transverse rear power and removable power
+mounts remain desired. Printing of the complete chassis remains deferred.
+
+The initial fusion_build_m07.py has NOT been executed and is superseded.
+Do not execute its rotated-PCB layout or treat its dimensions as a final model.
+M06 archives remain unchanged.
+
+Latest user measurements and mounting decisions:
+Both hardware undersides are completely flat; use flat bearing surfaces.
+Battery footprint 84x43 mm remains confirmed. Use a planar locating frame and
+TWO zip ties routed through the chassis, with a cable opening on the short side.
+Converter footprint is 70x39 mm; metal edge approximately 1 mm thick.
+Retain the converter with a short-end latch. Notch geometry is not measured.
+
+Completed independent trial models in power_fit_v1:
+PF01 battery: 84.6x43.6 internal clearance; 16 mm short-end cable opening;
+two tie stations 46 mm apart. Outer size 92.6x57.6x8 mm.
+PF02 converter: fixed short-end lips and opposite in-plane release latch;
+1.5 mm trial capture gap for approximately 1 mm metal. Outer size 79x48x6 mm.
+Both have flat open bearing rims, without raised feet.
+Native Fusion and STEP exports reopened/validated with no feature errors or
+nominal plate interference. Physical fit and spring behavior remain untested.
+A2L offline slice: 0.20 mm PLA, 4 walls, 25% infill, no support or brim;
+36m56s total, 14.76 g. G-code project saved, NOT submitted to printer.
+Full compact chassis has not yet been modeled; integrate after physical fit test.
+
+Unexecuted compact-layout candidate after the latest correction:
+PCB remains 140x120 at center(0,9), undersideZ52, posts(+/-66,-47/65).
+Motor gearbox centers X+/-60, axleY-27 (under PCB), nominal wheel centers+/-86.
+Phone and front sensors move rearward25 mm from M06; sensor spacing needs review.
+Caster can sit behind motors under PCB; power row follows caster.
+This candidate requires collision and service-volume checking before fixing size.
+
+2026-11-03 V2 correction: power_fit_v2 supersedes power_fit_v1 for printing.
+Removed both battery locating-key slots: their inner ligaments were only 0.2 mm.
+Continuous battery inner bearing lands are now 4 mm wide x 2.4 mm thick.
+Tie paths and cable exit retained; converter geometry unchanged.
+Use V2 native/STL/3MF geometry. V1 G-code is obsolete; V2 must be sliced.
+No print submitted. Future battery chassis locators must engage outer frame.
+
+2026-11-03 layout review requested: user explicitly requires sketch approval
+before further chassis3D modeling. See layout_review_a/README.txt and PNGs.
+Target232x300, PCB orientation retained, motors inward26/rearward52 from M06.
+All placements and compact envelope remain proposed, not approved or built.
+V2 power trial parts were sent to A2L in prior turn; no printer changes here.
+
+2026-11-03 user approved layout_review_a and explicitly requested chassis CAD.
+Clean native construction now in approved_layout_a; thirteen printed parts.
+PCB orientation retained; motor centers +/-60, axleY-21. Outer232x300.
+Modeling approval does not authorize a new full-chassis print.
+Use final validation reports in that folder before manufacturing release.
+
+User update: ESP32-CAM27 mm wide; grip bottom8 mm,4 mm each side,
+leave rear ribbon clearance. Front Tag optical overlap raised by user;
+recommend removing two front Tags, retaining side/rear four. Choice pending.
+
+LATEST: User approved NO FRONT TAGS; retain side2 + rear2.
+ESP32-CAM bottom8 mm grip,4 mm each side, rear cable clearance incorporated.
+V2 fit feedback: battery had~1 mm total long play; reduce cavity0.6 to84.0
+(target remaining~0.4). External frame and chassis holes unchanged.
+V2 converter thin flexure weak/loose; V3 rigid end lock with2 short filament
+pins replaces it. New extra lock brings chassis printed part count to14.
+Reuse original front small Tags on sides; rear small IDs remain3/4 per robot.
+New power geometry is unprinted; no new print authorization assumed.
+
+2026-11-03 FIVE-PART V3 FIT PRINT SUBMITTED
+User explicitly requested the revised battery/converter seats and added ToF and ESP32-CAM bases. Five parts were sliced successfully (0.20 mm PLA, 4 walls, 25% infill, no supports/brim) and sent to A2L LAN / Q3. Printer acknowledged POWER_SENSOR_FIT_V3_A2L_OFFLINE_REVIEW and entered heatbed preheating at layer 0/160; estimate 72 minutes, 26.59 g. Sensor coupons are exact Boolean crops of the final native chassis. Physical fit remains untested. Full chassis was NOT submitted. See power_sensor_fit_v3/slicing_status.json.
+
+2026-11-03 SENSOR FIT FEEDBACK - V4 PENDING DESKTOP EXECUTION
+User confirms left/right guide width fits, but PCB-thickness slot is too loose.
+Ruler-measured PCB thickness is approximately1.5 mm. Change net slot2.8 to
+1.7 mm (0.2 total clearance), thickening each inner lip face0.55 mm symmetrically.
+Apply to both front ToF guides and front/rear ESP32-CAM guides. Keep lateral
+widths, ESP bottom8 mm grip,4 mm per edge and cable openings unchanged.
+Clean-build source and a pending native revision script are updated. Fusion
+archive/STL have NOT yet been updated because user paused desktop use while
+gaming. Do not reprint the existing base G-code or V3 sensor coupons. Preserve
+prior trial files and printer state. Run fusion_sensor_slot_v4.py after desktop
+use resumes, verify/export new V4 coupons, and reslice the base.
+
+2026-11-03 LATEST SENSOR SLOT TARGET - SUPERSEDES1.7 MM PROPOSAL
+User requests both ToF and ESP32-CAM thickness slots at1.6 mm for tighter fit.
+Nominal PCB thickness remains~1.5 mm; total nominal clearance0.1 mm.
+Each old2.8 mm slot inner face moves inward0.6 mm symmetrically.
+ESP lateral27 mm board width and bottom8 mm /4 mm-per-side grip unchanged.
+Pending native script and clean-build recipe updated; native Fusion archive,
+STL and slicing remain pending until desktop use resumes. Fit not validated.
+
+2026-11-03 V4 ToF/ESP thickness slots1.6 mm applied to native M07; two exact coupons sliced and submitted to A2L/Q3. Printer acknowledged SENSOR_FIT_V4_A2L, heatbed preheating, estimated35m06s/8.67g. Physical fit pending. No full chassis print submitted.
+
+V5 user revision: ToF lateral net width26.0->25.9 mm; thickness1.6->1.5 mm. ESP lateral27.6->27.3 mm; thickness1.6->1.0 mm. Native V5 trial coupons saved/reopened and mesh-measured; sensor_fit_v5/ECE445_SENSOR_FIT_V5.f3d. No print submitted. Main chassis integration pending physical fit, especially requested CAM1.0 mm vs prior measured PCB~1.5 mm.
+
+2026-11-03 V6: remove both vertical tie holes and matching rear returns from each ToF/ESP fit coupon. Keep V5 widths/thickness: ToF25.9x1.5;CAM27.3x1.0 mm. Exported/reopened/mesh-verified. User authorized printing these two V6 parts. Apply no-tie-hole requirement to sensor mounts when integrating into chassis.

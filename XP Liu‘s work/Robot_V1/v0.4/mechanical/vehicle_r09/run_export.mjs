@@ -1,0 +1,13 @@
+import {createRequire} from 'node:module';
+import {pathToFileURL,fileURLToPath} from 'node:url';
+import path from 'node:path';
+const root=path.dirname(fileURLToPath(import.meta.url));
+const modulePath=process.env.MANIFOLD_MODULE;
+const factory=(await import(modulePath?pathToFileURL(modulePath).href:'manifold-3d')).default;
+globalThis.robotManifold=await factory();globalThis.robotManifold.setup();
+process.env.JSCAD_MODELING=path.join(root,'manifold_adapter.js');
+const require=createRequire(import.meta.url);
+require('./export_model.js');
+require('./check_interference.js');
+require('./check_reference.js');
+require('./check_clearance.js');

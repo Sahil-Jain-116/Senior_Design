@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:/Users/xpliu/ECE445/ECE445/Robot_V1/v0.4/mechanical/vehicle_r09/fusion_repair_base.py", line 17, in run
+    assert native.isSolid and abs(native.volume*1000/expected-1)<.005,(native.volume*1000,expected)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (332936.5516119472, 381477.1040615008)

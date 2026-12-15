@@ -1,0 +1,10 @@
+{
+  "recess_diameter_mm": 3.4,
+  "recess_axis_length_mm": 1.1,
+  "center_review_mm": [
+    36.45,
+    116,
+    6
+  ],
+  "converter_nominal_face_X_mm": 38
+}

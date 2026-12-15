@@ -1,0 +1,42 @@
+[
+  {
+    "name": "FIT_PIN_1p9",
+    "solids": 1
+  },
+  {
+    "name": "FIT_PIN_2",
+    "solids": 1
+  },
+  {
+    "name": "FIT_PIN_2p1",
+    "solids": 1
+  },
+  {
+    "name": "FIT_PIN_2p2",
+    "solids": 1
+  },
+  {
+    "name": "FIT_TENON_12x16",
+    "solids": 1
+  },
+  {
+    "name": "FIT_SOCKET_side_clearance_0p2",
+    "solids": 1
+  },
+  {
+    "name": "FIT_SOCKET_side_clearance_0p3",
+    "solids": 1
+  },
+  {
+    "name": "FIT_SOCKET_side_clearance_0p4",
+    "solids": 1
+  },
+  {
+    "name": "FIT_TAG_50_full_width_rail_30mm",
+    "solids": 1
+  },
+  {
+    "name": "FIT_TAG_80_full_width_rail_30mm",
+    "solids": 1
+  }
+]

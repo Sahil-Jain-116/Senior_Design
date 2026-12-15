@@ -1,0 +1,32 @@
+{
+  "suppressed_obsolete_features": [
+    "front_right Tag elastic keeper anchor (1)",
+    "front_right Tag elastic keeper anchor",
+    "front_right exact R07 lip chamfer 1",
+    "front_right front seating face 1",
+    "front_right back lip 1",
+    "front_right rail wall 1",
+    "front_right exact R07 lip chamfer -1",
+    "front_right front seating face -1",
+    "front_right back lip -1",
+    "front_right rail wall -1",
+    "front_right bottom stop",
+    "front_left Tag elastic keeper anchor (1)",
+    "front_left Tag elastic keeper anchor",
+    "front_left exact R07 lip chamfer 1",
+    "front_left front seating face 1",
+    "front_left back lip 1",
+    "front_left rail wall 1",
+    "front_left exact R07 lip chamfer -1",
+    "front_left front seating face -1",
+    "front_left back lip -1",
+    "front_left rail wall -1",
+    "front_left bottom stop",
+    "Front Tag rail deck relief (1)",
+    "Front Tag rail deck relief"
+  ],
+  "front_tags": 0,
+  "side_tags": 2,
+  "rear_tags": 2,
+  "original_tag_files_modified": false
+}

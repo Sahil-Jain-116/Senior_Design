@@ -1,0 +1,183 @@
+{"firmware":"ECE445-BENCH-v1-UART","uptime_ms":1600158,"reset":"POWER_ON","heartbeat":1594,"ip":"192.168.137.144","mac":"70:04:1D:AF:76:C0","bssid":"EE:F2:3C:CB:A9:97","rssi_dbm":-23,"bssid_locked":false,"wifi_connected":true,"joins":1,"free_heap":230296,"min_heap":222856,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"d4cc36553561d1686ec4c488250b1271","adc_pin_mv":1482,"bat_sw_est_mv":7410,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:132,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+ENC left=-1760 right=983
+JOG_TOKEN J0BD382EC ready=1 healthy=1
+JOG_STOP side=0 dir=0 ms=350 reason=timeout peak=76 encoder_delta=302 run=0 pwm_l=0 pwm_r=0 fault_l=1 fault_r=1
+J15 RX AT+RANGE=tid:0,mask:80,seq:133,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:134,range:(0,0,0,0,0,0,0,107),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=54 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:135,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:136,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=54 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:137,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=53 status=0 err=0
+HB count=1595 uptime_ms=1600806 wifi=3 heap=231464 reset=POWER_ON adc_mv=1482
+J15 RX AT+RANGE=tid:0,mask:80,seq:138,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:139,range:(0,0,0,0,0,0,0,101),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=53 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:140,range:(0,0,0,0,0,0,0,103),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:141,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:142,range:(0,0,0,0,0,0,0,107),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:143,range:(0,0,0,0,0,0,0,107),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:144,range:(0,0,0,0,0,0,0,103),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:145,range:(0,0,0,0,0,0,0,101),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:146,range:(0,0,0,0,0,0,0,102),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:147,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+HB count=1596 uptime_ms=1601807 wifi=3 heap=231464 reset=POWER_ON adc_mv=1482
+J15 RX AT+RANGE=tid:0,mask:80,seq:148,range:(0,0,0,0,0,0,0,107),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:149,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:150,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:151,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+ENC left=-1243 right=983
+{"firmware":"ECE445-BENCH-v1-UART","uptime_ms":1602152,"reset":"POWER_ON","heartbeat":1596,"ip":"192.168.137.144","mac":"70:04:1D:AF:76:C0","bssid":"EE:F2:3C:CB:A9:97","rssi_dbm":-23,"bssid_locked":false,"wifi_connected":true,"joins":1,"free_heap":230296,"min_heap":222856,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"d4cc36553561d1686ec4c488250b1271","adc_pin_mv":1482,"bat_sw_est_mv":7410,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:152,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+ENC left=-1243 right=983
+JOG_TOKEN J7EE9D551 ready=1 healthy=1
+TOF side=0 mm=52 status=0 err=0
+JOG_STOP side=0 dir=1 ms=350 reason=timeout peak=76 encoder_delta=-294 run=0 pwm_l=0 pwm_r=0 fault_l=1 fault_r=1
+J15 RX AT+RANGE=tid:0,mask:80,seq:153,range:(0,0,0,0,0,0,0,109),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:154,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:155,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:156,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:157,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+HB count=1597 uptime_ms=1602808 wifi=3 heap=231464 reset=POWER_ON adc_mv=1481
+J15 RX AT+RANGE=tid:0,mask:80,seq:158,range:(0,0,0,0,0,0,0,113),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:159,range:(0,0,0,0,0,0,0,113),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:160,range:(0,0,0,0,0,0,0,113),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:161,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:162,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:163,range:(0,0,0,0,0,0,0,104),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:164,range:(0,0,0,0,0,0,0,107),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=53 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:165,range:(0,0,0,0,0,0,0,109),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=53 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:166,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:167,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+HB count=1598 uptime_ms=1603810 wifi=3 heap=231464 reset=POWER_ON adc_mv=1481
+J15 RX AT+RANGE=tid:0,mask:80,seq:168,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:169,range:(0,0,0,0,0,0,0,109),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:170,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:171,range:(0,0,0,0,0,0,0,109),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=53 status=0 err=0
+ENC left=-1734 right=983
+{"firmware":"ECE445-BENCH-v1-UART","uptime_ms":1604167,"reset":"POWER_ON","heartbeat":1598,"ip":"192.168.137.144","mac":"70:04:1D:AF:76:C0","bssid":"EE:F2:3C:CB:A9:97","rssi_dbm":-22,"bssid_locked":false,"wifi_connected":true,"joins":1,"free_heap":230296,"min_heap":222856,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"d4cc36553561d1686ec4c488250b1271","adc_pin_mv":1481,"bat_sw_est_mv":7405,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+J15 RX AT+RANGE=tid:0,mask:80,seq:172,range:(0,0,0,0,0,0,0,109),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+ENC left=-1734 right=983
+JOG_TOKEN JFE04D7D2 ready=1 healthy=1
+TOF side=0 mm=50 status=0 err=0
+JOG_STOP side=1 dir=0 ms=350 reason=timeout peak=76 encoder_delta=0 run=0 pwm_l=0 pwm_r=0 fault_l=1 fault_r=1
+J15 RX AT+RANGE=tid:0,mask:80,seq:173,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:174,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:175,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:176,range:(0,0,0,0,0,0,0,107),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:177,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+HB count=1599 uptime_ms=1604810 wifi=3 heap=231464 reset=POWER_ON adc_mv=1483
+J15 RX AT+RANGE=tid:0,mask:80,seq:178,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:179,range:(0,0,0,0,0,0,0,104),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:180,range:(0,0,0,0,0,0,0,104),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:181,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:182,range:(0,0,0,0,0,0,0,103),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:183,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:184,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:185,range:(0,0,0,0,0,0,0,104),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:186,range:(0,0,0,0,0,0,0,105),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=49 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:187,range:(0,0,0,0,0,0,0,104),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+HB count=1600 uptime_ms=1605811 wifi=3 heap=231464 reset=POWER_ON adc_mv=1483
+J15 RX AT+RANGE=tid:0,mask:80,seq:188,range:(0,0,0,0,0,0,0,104),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:189,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:190,range:(0,0,0,0,0,0,0,107),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:191,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+ENC left=-1734 right=983
+TOF side=0 mm=51 status=0 err=0
+{"firmware":"ECE445-BENCH-v1-UART","uptime_ms":1606152,"reset":"POWER_ON","heartbeat":1600,"ip":"192.168.137.144","mac":"70:04:1D:AF:76:C0","bssid":"EE:F2:3C:CB:A9:97","rssi_dbm":-23,"bssid_locked":false,"wifi_connected":true,"joins":1,"free_heap":230296,"min_heap":222856,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"d4cc36553561d1686ec4c488250b1271","adc_pin_mv":1483,"bat_sw_est_mv":7415,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+J15 RX AT+RANGE=tid:0,mask:80,seq:192,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+ENC left=-1734 right=983
+JOG_TOKEN J346BF602 ready=1 healthy=1
+TOF side=0 mm=53 status=0 err=0
+JOG_STOP side=1 dir=1 ms=350 reason=timeout peak=76 encoder_delta=0 run=0 pwm_l=0 pwm_r=0 fault_l=1 fault_r=1
+J15 RX AT+RANGE=tid:0,mask:80,seq:193,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:194,range:(0,0,0,0,0,0,0,106),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:195,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+J15 RX AT+RANGE=tid:0,mask:80,seq:196,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:197,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+HB count=1601 uptime_ms=1606813 wifi=3 heap=231464 reset=POWER_ON adc_mv=1483
+J15 RX AT+RANGE=tid:0,mask:80,seq:198,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:199,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:200,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:201,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:202,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:203,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:204,range:(0,0,0,0,0,0,0,108),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=52 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:205,range:(0,0,0,0,0,0,0,110),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=50 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:206,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:207,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=51 status=0 err=0
+HB count=1602 uptime_ms=1607815 wifi=3 heap=231464 reset=POWER_ON adc_mv=1483
+J15 RX AT+RANGE=tid:0,mask:80,seq:208,range:(0,0,0,0,0,0,0,112),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=54 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:209,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=53 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:210,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+TOF side=0 mm=53 status=0 err=0
+J15 RX AT+RANGE=tid:0,mask:80,seq:211,range:(0,0,0,0,0,0,0,111),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+ENC left=-1734 right=983
+TOF side=0 mm=54 status=0 err=0
+{"firmware":"ECE445-BENCH-v1-UART","uptime_ms":1608166,"reset":"POWER_ON","heartbeat":1602,"ip":"192.168.137.144","mac":"70:04:1D:AF:76:C0","bssid":"EE:F2:3C:CB:A9:97","rssi_dbm":-23,"bssid_locked":false,"wifi_connected":true,"joins":1,"free_heap":230296,"min_heap":222856,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"d4cc36553561d1686ec4c488250b1271","adc_pin_mv":1483,"bat_sw_est_mv":7415,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}
+J15 RX AT+RANGE=tid:0,mask:80,seq:212,range:(0,0,0,0,0,0,0,112),ancid:(-1,-1,-1,-1,-1,-1,-1,7)
+{"firmware":"ECE445-BENCH-v1-UART","uptime_ms":1608236,"reset":"POWER_ON","heartbeat":1602,"ip":"192.168.137.144","mac":"70:04:1D:AF:76:C0","bssid":"EE:F2:3C:CB:A9:97","rssi_dbm":-23,"bssid_locked":false,"wifi_connected":true,"joins":1,"free_heap":230296,"min_heap":222856,"flash_bytes":16777216,"ram_ok":true,"nvs_ok":true,"heap_ok":true,"sketch_md5":"d4cc36553561d1686ec4c488250b1271","adc_pin_mv":1483,"bat_sw_est_mv":7415,"boot_pin":1,"boot_low_samples":0,"vbus_present_n":1,"fault_l_n":1,"fault_r_n":1,"run_request_pin":0,"pwm_l_pin":0,"pwm_r_pin":0,"i2c_sda_idle":1,"i2c_scl_idle":1,"i2c_devices":0,"i2c_errors":0,"http_echoes":0,"udp_echoes":0,"ble_active":false,"ble_writes":0}

@@ -1,0 +1,9 @@
+power_33
+Vs src 0 3.4
+Rcable src lead 0.5
+Lcable lead uwb 1u
+C3 uwb 0 1.0000000000000001e-07
+Resr uwb bulk 0.3
+C4 bulk 0 7.999999999999999e-05
+Iload uwb 0 PULSE(0.034 0.150 1m 1u 1u 1m 4m)
+.end

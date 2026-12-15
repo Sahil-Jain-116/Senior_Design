@@ -1,0 +1,13 @@
+{
+  "name": "ece445-browser-camera",
+  "private": true,
+  "type": "module",
+  "scripts": {"build": "esbuild usb-entry.js --bundle --format=esm --minify --legal-comments=linked --outfile=../static/camera/usb.bundle.js"},
+  "dependencies": {
+    "@yume-chan/adb": "3.0.0-beta.4",
+    "@yume-chan/adb-daemon-webusb": "3.0.0-beta.4",
+    "@yume-chan/adb-credential-web": "3.0.0-beta.4",
+    "@yume-chan/adb-scrcpy": "3.0.0-beta.4"
+  },
+  "devDependencies": {"esbuild": "0.25.12"}
+}

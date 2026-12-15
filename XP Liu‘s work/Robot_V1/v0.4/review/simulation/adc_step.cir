@@ -1,0 +1,9 @@
+adc_step
+Vbat bat 0 PWL(0 0 1u 8.4)
+R22 bat mid 100000.0
+R65 mid raw 100000.0
+R23 raw 0 100000.0
+Rtmux raw adc 2
+R47 adc 0 100000.0
+C22 raw 0 1.0000000000000001e-07
+.end

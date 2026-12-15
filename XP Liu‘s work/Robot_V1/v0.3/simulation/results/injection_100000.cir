@@ -1,0 +1,14 @@
+injection_100000
+* Extracted passives; all active models are explicit approximations.
+Vbat BAT_SW 0 8.4
+R22 BAT_SW VBAT_SENSE 100000
+R23 VBAT_SENSE 0 33000
+Dbat VBAT_SENSE mcu APPROX_D
+Ipropi 0 CURRENT_L 0.0006626506024
+R5 CURRENT_L 0 2490
+R26 CURRENT_L CURRENT_L_ADC 1000
+Dcurrent CURRENT_L_ADC mcu APPROX_D
+Roff mcu 0 100000
+.model APPROX_D D(is=1n n=1.5 rs=1)
+.op
+.end

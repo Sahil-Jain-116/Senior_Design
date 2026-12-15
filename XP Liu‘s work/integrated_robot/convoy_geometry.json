@@ -1,0 +1,22 @@
+{
+  "tag_edge_mm": 65,
+  "mounts": {
+    "0": {"right_mm": 113, "forward_mm": 49.875, "normal_deg": 90},
+    "1": {"right_mm": -113, "forward_mm": 49.875, "normal_deg": -90},
+    "3": {"right_mm": 66.125, "forward_mm": 0, "normal_deg": 180},
+    "4": {"right_mm": -66.125, "forward_mm": 0, "normal_deg": 180}
+  },
+  "length_mm": 289.2, "width_mm": 236.7,
+  "rear_tag_to_rear_bumper_mm": 16.35, "rear_tof_surface_inset_mm": 8.15,
+  "axle_to_front_bumper_mm": 95.1,
+  "camera_forward_of_axle_mm": 76.75, "camera_right_of_axle_mm": 0,
+  "tof_behind_bumper_mm": 18.35, "tof_spacing_mm": 65.6,
+  "rear_tag_center_height_mm": 46.775,
+  "camera_height_mm": 35, "tof_height_mm": 29,
+  "effective_wheel_diameter_mm": 65.868,
+  "rear_camera_reference": {
+    "bumper_gap_mm": 200, "raw_bumper_gap_mm": 168.3,
+    "raw_depth_mm": 203, "tags": [3, 4], "image_size": [640, 480]
+  },
+  "target_gap_mm": 100
+}

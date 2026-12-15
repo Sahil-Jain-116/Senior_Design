@@ -1,0 +1,417 @@
+{
+  "date": "2026-11-03T19:32:12.130371-06:00",
+  "original_status": {
+    "0xd3": 8,
+    "0x111": 0,
+    "0x132": 137,
+    "xclk": 20,
+    "pixformat": 4,
+    "framesize": 5,
+    "quality": 10,
+    "brightness": 0,
+    "contrast": 0,
+    "saturation": 0,
+    "sharpness": 0,
+    "special_effect": 0,
+    "wb_mode": 0,
+    "awb": 1,
+    "awb_gain": 1,
+    "aec": 1,
+    "aec2": 0,
+    "ae_level": 0,
+    "aec_value": 168,
+    "agc": 1,
+    "agc_gain": 0,
+    "gainceiling": 0,
+    "bpc": 0,
+    "wpc": 1,
+    "raw_gma": 1,
+    "lenc": 1,
+    "hmirror": 0,
+    "dcw": 1,
+    "colorbar": 0,
+    "led_intensity": 0,
+    "face_detect": 0
+  },
+  "conditions": "Local Wi-Fi AP, one MJPEG client, JPEG quality 10, existing lighting, 2 s warmup per mode; fully decoded every JPEG. Arrival FPS is throughput, not end-to-end latency.",
+  "results": [
+    {
+      "label": "96x96",
+      "framesize": 0,
+      "expected_resolution": "96x96",
+      "actual_resolutions": [
+        [
+          96,
+          96
+        ]
+      ],
+      "frames": 738,
+      "duration_s": 15.014170400041621,
+      "fps": 49.08696120819016,
+      "sensor_timestamp_fps": 49.02235652263706,
+      "mean_jpeg_bytes": 1692.0474254742549,
+      "payload_mbps": 0.6644597559630963,
+      "gap_median_ms": 18.061499984469265,
+      "gap_p95_ms": 45.11661996366455,
+      "gap_max_ms": 218.89519999967888,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "160x120",
+      "framesize": 1,
+      "expected_resolution": "160x120",
+      "actual_resolutions": [
+        [
+          160,
+          120
+        ]
+      ],
+      "frames": 719,
+      "duration_s": 15.031531399989035,
+      "fps": 47.7662575351786,
+      "sensor_timestamp_fps": 47.82204232490516,
+      "mean_jpeg_bytes": 2669,
+      "payload_mbps": 1.0199051308911335,
+      "gap_median_ms": 18.498049990739673,
+      "gap_p95_ms": 45.87825997150503,
+      "gap_max_ms": 285.66049999790266,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "176x144",
+      "framesize": 2,
+      "expected_resolution": "176x144",
+      "actual_resolutions": [
+        [
+          176,
+          144
+        ]
+      ],
+      "frames": 712,
+      "duration_s": 15.009953000000678,
+      "fps": 47.36856937526506,
+      "sensor_timestamp_fps": 47.35584540973946,
+      "mean_jpeg_bytes": 2945.4901685393256,
+      "payload_mbps": 1.1161889714111193,
+      "gap_median_ms": 19.86400003079325,
+      "gap_p95_ms": 49.738100002286956,
+      "gap_max_ms": 87.12469995953143,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "240x176",
+      "framesize": 3,
+      "expected_resolution": "240x176",
+      "actual_resolutions": [
+        [
+          240,
+          176
+        ]
+      ],
+      "frames": 653,
+      "duration_s": 15.031998899998143,
+      "fps": 43.37413835229063,
+      "sensor_timestamp_fps": 43.31047465822434,
+      "mean_jpeg_bytes": 3977.012251148545,
+      "payload_mbps": 1.3799942468065616,
+      "gap_median_ms": 19.598200015025213,
+      "gap_p95_ms": 50.702880008611764,
+      "gap_max_ms": 223.99379999842495,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "240x240",
+      "framesize": 4,
+      "expected_resolution": "240x240",
+      "actual_resolutions": [
+        [
+          240,
+          240
+        ]
+      ],
+      "frames": 472,
+      "duration_s": 15.003216099983547,
+      "fps": 31.39326907385654,
+      "sensor_timestamp_fps": 31.328185356434748,
+      "mean_jpeg_bytes": 4915.85593220339,
+      "payload_mbps": 1.2345982272441114,
+      "gap_median_ms": 24.70720000565052,
+      "gap_p95_ms": 63.526649988489226,
+      "gap_max_ms": 897.016899951268,
+      "gaps_over_500ms": 2,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "320x240",
+      "framesize": 5,
+      "expected_resolution": "320x240",
+      "actual_resolutions": [
+        [
+          320,
+          240
+        ]
+      ],
+      "frames": 420,
+      "duration_s": 15.082217000017408,
+      "fps": 27.781061630363517,
+      "sensor_timestamp_fps": 27.833158086293007,
+      "mean_jpeg_bytes": 6113,
+      "payload_mbps": 1.3586050379712975,
+      "gap_median_ms": 28.95970002282411,
+      "gap_p95_ms": 87.85870997817253,
+      "gap_max_ms": 221.76459996262565,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "400x296",
+      "framesize": 6,
+      "expected_resolution": "400x296",
+      "actual_resolutions": [
+        [
+          400,
+          296
+        ]
+      ],
+      "frames": 378,
+      "duration_s": 15.010402299987618,
+      "fps": 25.11591578063907,
+      "sensor_timestamp_fps": 25.176956606813846,
+      "mean_jpeg_bytes": 8627.05291005291,
+      "payload_mbps": 1.7334186972471395,
+      "gap_median_ms": 32.498000015039,
+      "gap_p95_ms": 86.92456003045663,
+      "gap_max_ms": 207.48390001244843,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "480x320",
+      "framesize": 7,
+      "expected_resolution": "480x320",
+      "actual_resolutions": [
+        [
+          480,
+          320
+        ]
+      ],
+      "frames": 309,
+      "duration_s": 15.018357399967499,
+      "fps": 20.50823480873258,
+      "sensor_timestamp_fps": 20.432584346438002,
+      "mean_jpeg_bytes": 8681.731391585761,
+      "payload_mbps": 1.4243762769985946,
+      "gap_median_ms": 43.786049995105714,
+      "gap_p95_ms": 91.50834499159826,
+      "gap_max_ms": 233.19790000095963,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "640x480",
+      "framesize": 8,
+      "expected_resolution": "640x480",
+      "actual_resolutions": [
+        [
+          640,
+          480
+        ]
+      ],
+      "frames": 257,
+      "duration_s": 15.051785200019367,
+      "fps": 17.007949329470275,
+      "sensor_timestamp_fps": 17.02793266064584,
+      "mean_jpeg_bytes": 14611.76653696498,
+      "payload_mbps": 1.9881325439032638,
+      "gap_median_ms": 56.813350005541,
+      "gap_p95_ms": 94.82952496910002,
+      "gap_max_ms": 299.90990000078455,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "800x600",
+      "framesize": 9,
+      "expected_resolution": "800x600",
+      "actual_resolutions": [
+        [
+          800,
+          600
+        ]
+      ],
+      "frames": 185,
+      "duration_s": 15.02647679997608,
+      "fps": 12.245052679300905,
+      "sensor_timestamp_fps": 12.239053729579052,
+      "mean_jpeg_bytes": 21989.81081081081,
+      "payload_mbps": 2.1541336955347727,
+      "gap_median_ms": 75.65315000829287,
+      "gap_p95_ms": 144.68584000715055,
+      "gap_max_ms": 277.8987000347115,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "1024x768",
+      "framesize": 10,
+      "expected_resolution": "1024x768",
+      "actual_resolutions": [
+        [
+          1024,
+          768
+        ]
+      ],
+      "frames": 120,
+      "duration_s": 15.022439999971539,
+      "fps": 7.921482795086914,
+      "sensor_timestamp_fps": 7.9589936594911705,
+      "mean_jpeg_bytes": 30910.5,
+      "payload_mbps": 1.9588652708917962,
+      "gap_median_ms": 113.68760000914335,
+      "gap_p95_ms": 204.32294001220714,
+      "gap_max_ms": 352.12749999482185,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "1280x720",
+      "framesize": 11,
+      "expected_resolution": "1280x720",
+      "actual_resolutions": [
+        [
+          1280,
+          720
+        ]
+      ],
+      "frames": 102,
+      "duration_s": 15.04580469999928,
+      "fps": 6.712834708003676,
+      "sensor_timestamp_fps": 6.683697522055534,
+      "mean_jpeg_bytes": 33770.5,
+      "payload_mbps": 1.8135883420048184,
+      "gap_median_ms": 141.7473999899812,
+      "gap_p95_ms": 257.80749996192753,
+      "gap_max_ms": 370.43830001493916,
+      "gaps_over_500ms": 0,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "1280x1024",
+      "framesize": 12,
+      "expected_resolution": "1280x1024",
+      "actual_resolutions": [
+        [
+          1280,
+          1024
+        ]
+      ],
+      "frames": 82,
+      "duration_s": 15.093429600005038,
+      "fps": 5.366573545350684,
+      "sensor_timestamp_fps": 5.304006325518651,
+      "mean_jpeg_bytes": 47237.59756097561,
+      "payload_mbps": 2.027825405565199,
+      "gap_median_ms": 165.53259995998815,
+      "gap_p95_ms": 306.20599997928366,
+      "gap_max_ms": 508.55690002208576,
+      "gaps_over_500ms": 1,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "1600x1200",
+      "framesize": 13,
+      "expected_resolution": "1600x1200",
+      "actual_resolutions": [
+        [
+          1600,
+          1200
+        ]
+      ],
+      "frames": 62,
+      "duration_s": 15.241226300015114,
+      "fps": 4.002302623112388,
+      "sensor_timestamp_fps": 4.1019966165924915,
+      "mean_jpeg_bytes": 67731.16129032258,
+      "payload_mbps": 2.1686653914434184,
+      "gap_median_ms": 190.48720004502684,
+      "gap_p95_ms": 437.1231999830343,
+      "gap_max_ms": 697.8333999868482,
+      "gaps_over_500ms": 2,
+      "invalid_frames": 0,
+      "errors": []
+    },
+    {
+      "label": "320x240-stability",
+      "framesize": 5,
+      "expected_resolution": "320x240",
+      "actual_resolutions": [
+        [
+          320,
+          240
+        ]
+      ],
+      "frames": 1447,
+      "duration_s": 45.00705020001624,
+      "fps": 32.12829975690072,
+      "sensor_timestamp_fps": 32.08909601865318,
+      "mean_jpeg_bytes": 6119,
+      "payload_mbps": 1.5727445296998037,
+      "gap_median_ms": 25.843200011877343,
+      "gap_p95_ms": 67.05274996056687,
+      "gap_max_ms": 1126.2447999906726,
+      "gaps_over_500ms": 1,
+      "invalid_frames": 0,
+      "errors": []
+    }
+  ],
+  "restored_status": {
+    "0xd3": 8,
+    "0x111": 0,
+    "0x132": 137,
+    "xclk": 20,
+    "pixformat": 4,
+    "framesize": 5,
+    "quality": 10,
+    "brightness": 0,
+    "contrast": 0,
+    "saturation": 0,
+    "sharpness": 0,
+    "special_effect": 0,
+    "wb_mode": 0,
+    "awb": 1,
+    "awb_gain": 1,
+    "aec": 1,
+    "aec2": 0,
+    "ae_level": 0,
+    "aec_value": 168,
+    "agc": 1,
+    "agc_gain": 0,
+    "gainceiling": 0,
+    "bpc": 0,
+    "wpc": 1,
+    "raw_gma": 1,
+    "lenc": 1,
+    "hmirror": 0,
+    "dcw": 1,
+    "colorbar": 0,
+    "led_intensity": 0,
+    "face_detect": 0
+  }
+}

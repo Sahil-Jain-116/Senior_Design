@@ -1,0 +1,23 @@
+// Browser mapping regression without requiring a physical controller.
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const context=vm.createContext({navigator:{getGamepads:()=>[]}});
+vm.runInContext(fs.readFileSync('static/browser-input.js','utf8'),context);
+const read=()=>vm.runInContext('readBrowserGamepad()',context);
+assert.equal(read().connected,false);
+const buttons=Array.from({length:10},()=>({value:0}));buttons[7].value=.4;buttons[0].value=1;
+context.navigator.getGamepads=()=>[{connected:true,mapping:'standard',id:'test',axes:[.5,-1,0,0],buttons}];
+const pad=read();assert.equal(pad.triggers[1],.4);assert.equal(pad.buttons.a,true);
+assert.equal(pad.axes[0],.5);assert.equal(pad.axes[1],1);
+context.navigator.getGamepads=()=>[{connected:true,mapping:'',buttons,axes:[]}];
+assert.equal(read().connected,false);
+console.log('Browser input mapping passed');
+const keyboard=codes=>{context.codes=codes;return vm.runInContext('readKeyboard(new Set(codes))',context)};
+assert.equal(keyboard([]).connected,true);
+assert.equal(keyboard(['KeyW']).triggers[1],.65);
+assert.equal(keyboard(['ArrowDown']).triggers[0],.6);
+assert.equal(keyboard(['KeyA']).axes[0],-1);
+assert.equal(keyboard(['KeyD','KeyA']).axes[0],0);
+assert.equal(keyboard(['ArrowLeft']).triggers[1],0);
+assert.equal(keyboard([]).axes[0],0);
+assert.equal(keyboard([]).triggers[1],0);
+console.log('Keyboard mapping and released keys passed');

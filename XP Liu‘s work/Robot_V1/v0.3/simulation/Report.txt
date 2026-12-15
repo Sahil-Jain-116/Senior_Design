@@ -1,0 +1,85 @@
+HISTORICAL SIMULATION - 2026-10-05 SCHEMATIC
+The 2026-10-08 isolation/PCB revision changes this circuit. Old pass counts
+do not validate current hardware. See ../review/PCB_Review_Report.txt and
+../review/Power_Bounds.json. Original report follows unchanged.
+
+Robot V1 v0.3 - Subsystem simulation report
+Date: 2026-10-05
+Disposition: NOT APPROVED FOR FABRICATION
+
+Method
+Executed KiCad's bundled ngspice-46 shared library through its C API.
+run.py exports a fresh netlist from the native schematic, checks relevant
+pin connections and takes passive values from that export. Native schematic
+files were not modified. results/summary.json records their SHA-256 hashes.
+The test decks are bounded subsystem models, not a full-board simulation.
+
+Completed: 24 SPICE cases, plus 51 ideal safety-logic events
+1. Battery divider, five transient cases: nominal plus all 1% resistor corners.
+   8.4 V is applied directly to BAT_SW, conservatively omitting D1 voltage loss.
+   Nominal final ADC voltage: 2.08419 V. Corner range: 2.05301-2.11569 V.
+   RC settling agrees with the analytical unloaded divider. PASS for this
+   limited scope. No ADC sampling capacitor, leakage, calibration, conversion
+   error, temperature drift or full battery operating sweep is included.
+2. Current ADC low-pass: a 1.65 V input step settles to 1.65 V; nominal RC
+   time constant is 100 us. PASS for unloaded R26/C25, not driver dynamics.
+3. USB detector: 12 DC cases, with MCU rail 0/3.3 V, VBUS 0/4.75/5.25 V,
+   and assumed NMOS thresholds 1/2.5 V. The generic model produces the intended
+   inverted logic; powered-board low output is approximately 1.75-3.63 mV.
+   PASS for topology under these assumptions. The model is NOT a manufacturer
+   2N7002 model; parasitics, temperature, switching and USB signaling are absent.
+4. Power-off injection: six DC sensitivity cases. Assumed MCU off-state load
+   is 1k/10k/100k ohms; a generic diode approximates input protection.
+   Battery-divider-only cases lift the simulated MCU rail to approximately
+   0.064/0.479/1.374 V. Combined battery/current-source cases give approximately
+   0.303/0.977/1.390 V. These are RISK INDICATORS, NOT measured rail voltages.
+   Actual ESP32 input protection, regulator reverse behavior and powered-off
+   DRV8874 output behavior are unknown. Combined cases assume a live IPROPI
+   source of 0.663 mA; they do not prove that a disabled driver produces it.
+5. Safety: Python event-driven functional model, separate from SPICE.
+   17 events at each of 170/200/230 ms assumed watchdog timeout: startup,
+   arming, broken loop, ARM while faulted, fault recovery with ARM held high,
+   heartbeat timeout/recovery and reset. All 51 expected states matched.
+   This validates the intended ideal latch behavior against those sequences.
+   WDO_N is a supplied stimulus, not a simulated TPS3431. No real watchdog,
+   supervisor, propagation delay, setup/hold, metastability or motor stopping
+   behavior has been validated. This is not an independent IC proof.
+
+DRV8874 official model attempt
+Downloaded original TI model from https://www.ti.com/lit/zip/slvmcx0
+File: DRV8874_TRANS.lib, internal version Final 1.00, 14MAY2018.
+SHA-256: 4fbf4d1c62df4a473d5b1035f7677cc595901ae89ab77a8d054df5093517f73c
+Original model is unmodified and kept locally in temp/drv8874-model.
+The first compatibility attempt lacked XSPICE code models. After loading the
+bundled code-model libraries, the bounded probe still did not produce a valid
+completed result. See results/driver_compatibility_status.txt. NOT VALIDATED.
+The 4-ohm/1-mH test load is hypothetical, not characterized FIT0450 data.
+TI's model itself excludes thermal behavior, quiescent current and charge-pump
+operation. No motor startup, current-limit or thermal pass is claimed.
+
+Action before PCB release
+- Resolve or characterize battery/current ADC injection when MCU power is off.
+  Consider power sequencing or signal isolation with specified power-off
+  behavior; select a concrete circuit only after checking device limits.
+- Test independent MCU/peripheral power combinations on I2C and UART as well.
+- Bench-test converter load steps, motor startup, current limiting, thermal
+  performance, real emergency stop and explicit rearming.
+- Confirm actual parts and interfaces using ../review/Pre_PCB_Checklist.txt.
+No hardware changes were made merely to make a simplified model pass.
+
+Reproduction (Windows, 64-bit Python)
+  python Robot_V1/v0.3/simulation/run.py
+Optional argument: --kicad-bin PATH_TO_KICAD_BIN
+  python Robot_V1/v0.3/simulation/plot_results.py
+Plotting requires matplotlib; simulation uses the Python standard library.
+  python Robot_V1/v0.3/simulation/try_driver.py PATH_TO_DRV8874_TRANS.lib
+The vendor compatibility probe has a 30-second wall-clock budget.
+results/*.cir, *.csv and *.txt preserve the tested decks, samples and logs.
+The missing optional spinit warning is retained; code models are explicitly
+loaded. No arbitrary user initialization is required for the passive tests.
+
+References
+https://ngspice.sourceforge.io/docs.html
+https://github.com/ngspice/ngspice/blob/master/src/include/ngspice/sharedspice.h
+https://www.ti.com/product/DRV8874
+https://documentation.espressif.com/esp32_s3_datasheet_en.pdf

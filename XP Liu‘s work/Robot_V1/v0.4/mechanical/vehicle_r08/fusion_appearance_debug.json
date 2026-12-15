@@ -1,0 +1,387 @@
+[
+  {
+    "name": "Steel - Satin",
+    "colors": [
+      {
+        "id": "metal_f0",
+        "name": "Color",
+        "rgba": [
+          160,
+          160,
+          160,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 shell",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          180,
+          187,
+          191,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          180,
+          187,
+          191,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          180,
+          187,
+          191,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          180,
+          187,
+          191,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 black",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          12,
+          12,
+          12,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          12,
+          12,
+          12,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          12,
+          12,
+          12,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          12,
+          12,
+          12,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 uwb",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          84,
+          159,
+          173,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          84,
+          159,
+          173,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          84,
+          159,
+          173,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          84,
+          159,
+          173,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 white",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          240,
+          240,
+          235,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          240,
+          240,
+          235,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          240,
+          240,
+          235,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          240,
+          240,
+          235,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 power",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          201,
+          178,
+          103,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          201,
+          178,
+          103,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          201,
+          178,
+          103,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          201,
+          178,
+          103,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 phone",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          219,
+          144,
+          52,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          219,
+          144,
+          52,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          219,
+          144,
+          52,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          219,
+          144,
+          52,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 reference",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          71,
+          88,
+          105,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          71,
+          88,
+          105,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          71,
+          88,
+          105,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          71,
+          88,
+          105,
+          255
+        ]
+      }
+    ]
+  },
+  {
+    "name": "R08 structure",
+    "colors": [
+      {
+        "id": "opaque_albedo",
+        "name": "Color",
+        "rgba": [
+          96,
+          108,
+          118,
+          255
+        ]
+      },
+      {
+        "id": "opaque_luminance_modifier",
+        "name": "Luminance Scale",
+        "rgba": [
+          96,
+          108,
+          118,
+          255
+        ]
+      },
+      {
+        "id": "opaque_mfp_modifier",
+        "name": "Weight",
+        "rgba": [
+          96,
+          108,
+          118,
+          255
+        ]
+      },
+      {
+        "id": "surface_albedo",
+        "name": "Color",
+        "rgba": [
+          96,
+          108,
+          118,
+          255
+        ]
+      }
+    ]
+  }
+]
