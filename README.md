@@ -36,3 +36,16 @@ Two differential-drive robots take turns following each other. A front camera tr
 Xiuping Liu built the PCB and sensor subsystem, integrated them into the chassis and debugged the motor outputs. Sahil Jain worked on Wi-Fi joystick control, encoder experiments and AprilTag distance and bearing tests. Yuxiang Xing worked on host-side control, camera integration and AprilTag steering experiments.
 
 [Board setup and offline checks](docs/setup.md)
+
+# Project Video
+
+This video identifies the problem, shows the project’s hardware and intended use, and includes visible evidence of the final result. Xiuping (XP) Liu identifies the problem and explains the intended use and then Yuxiang Xing explains the hardware. Sahil edited the video using CapCut to combine the audio and video clips given by XP and Yuxiang for their parts and add visuals and on-screen text to make the project understandable.
+
+[![Watch the video](https://youtu.be/9BdAz5xiy68)](https://youtu.be/9BdAz5xiy68)
+
+# Award
+
+At the end of the class, a short awards ceremony is held to honor those who, in the course staff's opinions, have managed to deliver exemplary projects during the semester. Our project won Honorable Mention. 
+
+[Picture at Award Ceremony with Prof. Arne Fliflet (Instructor), XP, Tim Jiang (TA), and Sahil Jain](docs/Award-Ceremony.png)
+[Honorable Mention Certificate](docs\Honorable_Mention_Award.pdf)
